@@ -1,0 +1,11 @@
+{
+  "name": "qr-generator-tools",
+  "private": true,
+  "description": "Checks for index.html: builds test vectors from a reference QR library and decodes codes with independent readers. Not needed to use the page.",
+  "type": "module",
+  "devDependencies": {
+    "@zxing/library": "0.21.3",
+    "jsqr": "1.4.0",
+    "typescript": "5.9.3"
+  }
+}

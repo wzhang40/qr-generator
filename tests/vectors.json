@@ -1,0 +1,3478 @@
+{
+ "about": "QR codes made by Project Nayuki's QR Code generator (https://github.com/nayuki/QR-Code-generator), TypeScript version, commit 9a217d443937f60cc56c1458c39a211d7f2d3af5. Grids are written one row per line, 1 = dark, 0 = light.",
+ "testBytes": "byte i of a fixed test is (i * 37 + seed) % 256",
+ "fixed": [
+  {
+   "level": "L",
+   "version": 1,
+   "utf8Marker": false,
+   "length": 17,
+   "seed": 4,
+   "allMasksSha256": "1a52e8ee62e18ced3b073acc88a9fa51fec64a11cb718347760a48757df2352b"
+  },
+  {
+   "level": "L",
+   "version": 1,
+   "utf8Marker": true,
+   "length": 16,
+   "seed": 164,
+   "allMasksSha256": "38441c869714eb89b29cc0f7b2381b48d1b6eba41ee9239b1c94ecc9e3c38b24"
+  },
+  {
+   "level": "L",
+   "version": 2,
+   "utf8Marker": false,
+   "length": 32,
+   "seed": 8,
+   "allMasksSha256": "2176b2870b8ba94b1f0f5939690d82df6596128e96f3b9b1a0bc3ac49b02fee0"
+  },
+  {
+   "level": "L",
+   "version": 2,
+   "utf8Marker": true,
+   "length": 31,
+   "seed": 168,
+   "allMasksSha256": "56a4ade437406e10a2254139cd03be482a3167c4f74f0577bfe45ba44889f1c6"
+  },
+  {
+   "level": "L",
+   "version": 3,
+   "utf8Marker": false,
+   "length": 53,
+   "seed": 12,
+   "allMasksSha256": "8e5b15c7f51266aa7d9fc28a0e9d384ac22f720e7b48566ce805cbebbdb9241b"
+  },
+  {
+   "level": "L",
+   "version": 3,
+   "utf8Marker": true,
+   "length": 52,
+   "seed": 172,
+   "allMasksSha256": "b2c7364899e85265c61f6fa7f91b1431ab65c8d497e5406481fb458a1a835309"
+  },
+  {
+   "level": "L",
+   "version": 4,
+   "utf8Marker": false,
+   "length": 78,
+   "seed": 16,
+   "allMasksSha256": "0b1ca3a54b08dc580a158b2f32d7eef69ca7ae8edb25753e9de6cb95bb431a7d"
+  },
+  {
+   "level": "L",
+   "version": 4,
+   "utf8Marker": true,
+   "length": 77,
+   "seed": 176,
+   "allMasksSha256": "40f40fbbd526b22c3a941218265a7dc1769e8286d8c24b94b713f3a30b5ba225"
+  },
+  {
+   "level": "L",
+   "version": 5,
+   "utf8Marker": false,
+   "length": 106,
+   "seed": 20,
+   "allMasksSha256": "c09aee60ec31a5da78eac17e197ba28fb7f02acbe26c3c409989ae2ee01bcde0"
+  },
+  {
+   "level": "L",
+   "version": 5,
+   "utf8Marker": true,
+   "length": 105,
+   "seed": 180,
+   "allMasksSha256": "d3f8606cbf116e34374d7355e41822c47d62a110c248242c0cca4fca24ce3483"
+  },
+  {
+   "level": "L",
+   "version": 6,
+   "utf8Marker": false,
+   "length": 134,
+   "seed": 24,
+   "allMasksSha256": "3f8c1071f79e810914211f0cb554c3d0f6f84da8c5f33061463d479d109e437f"
+  },
+  {
+   "level": "L",
+   "version": 6,
+   "utf8Marker": true,
+   "length": 133,
+   "seed": 184,
+   "allMasksSha256": "a3286bfd058cc613468dc100270c857d2c3809cab314c73b4308ce3b8bce305b"
+  },
+  {
+   "level": "L",
+   "version": 7,
+   "utf8Marker": false,
+   "length": 154,
+   "seed": 28,
+   "allMasksSha256": "0bd98aa6748c840c7bcf96182d46b8b2342a68a28c8604e5fae02a3175e5ba74"
+  },
+  {
+   "level": "L",
+   "version": 7,
+   "utf8Marker": true,
+   "length": 153,
+   "seed": 188,
+   "allMasksSha256": "92dcd8ff5ceda02406a152848c8660decfb86093852ad3c401e67a842bcc2739"
+  },
+  {
+   "level": "L",
+   "version": 8,
+   "utf8Marker": false,
+   "length": 192,
+   "seed": 32,
+   "allMasksSha256": "1a64e7d842542ae6f1af48f75813252919e38f9986a755adb262a47595c2ca4b"
+  },
+  {
+   "level": "L",
+   "version": 8,
+   "utf8Marker": true,
+   "length": 191,
+   "seed": 192,
+   "allMasksSha256": "7e2b07de1673f227171e8af26862e1d7249844f9c9bb7fe77e54710ca305719f"
+  },
+  {
+   "level": "L",
+   "version": 9,
+   "utf8Marker": false,
+   "length": 230,
+   "seed": 36,
+   "allMasksSha256": "b6f777f19eef7d721e11d46c6edcd70c782b3907c9aa583116fc69a33af28fef"
+  },
+  {
+   "level": "L",
+   "version": 9,
+   "utf8Marker": true,
+   "length": 229,
+   "seed": 196,
+   "allMasksSha256": "06d080e6a45f9771ebda82857227f0cb08ecc2d3bafcaa06fb113d97a167567d"
+  },
+  {
+   "level": "L",
+   "version": 10,
+   "utf8Marker": false,
+   "length": 271,
+   "seed": 40,
+   "allMasksSha256": "7b0e1f6ee2ce0a3d8d95086adddd9cffae99f1e240cd717b8788f3bf5d736b34"
+  },
+  {
+   "level": "L",
+   "version": 10,
+   "utf8Marker": true,
+   "length": 270,
+   "seed": 200,
+   "allMasksSha256": "9fc367a78a1f5fb1d7399e24a059687ee73d0aba7cd7adbcb7f7c86d216f71a7"
+  },
+  {
+   "level": "L",
+   "version": 11,
+   "utf8Marker": false,
+   "length": 321,
+   "seed": 44,
+   "allMasksSha256": "92c13853c0428e79f29665a99c38e74daf637b28bc2d7049ececf6f362f4bc5a"
+  },
+  {
+   "level": "L",
+   "version": 11,
+   "utf8Marker": true,
+   "length": 320,
+   "seed": 204,
+   "allMasksSha256": "e8183df407bc6bf46542e241a0ca393104d9ffd4c2a9dd1718af16a7f6f1c8e3"
+  },
+  {
+   "level": "L",
+   "version": 12,
+   "utf8Marker": false,
+   "length": 367,
+   "seed": 48,
+   "allMasksSha256": "322f21db14e45784b6f577d9a65bd71fecc942efdad35da2365fdd0b89ecbfff"
+  },
+  {
+   "level": "L",
+   "version": 12,
+   "utf8Marker": true,
+   "length": 366,
+   "seed": 208,
+   "allMasksSha256": "6ef82e780414fe3fac2fb5031d38118edb5ee1716020d66434dd7485fa9b65e7"
+  },
+  {
+   "level": "L",
+   "version": 13,
+   "utf8Marker": false,
+   "length": 425,
+   "seed": 52,
+   "allMasksSha256": "011ff83b461e2fe2d4484614281aad5886d1f2ea931900a877a0984e1921a3b6"
+  },
+  {
+   "level": "L",
+   "version": 13,
+   "utf8Marker": true,
+   "length": 424,
+   "seed": 212,
+   "allMasksSha256": "0c1bc8f29b71e09e649f986a88bb95ace5e0e5a1666f04ce80481c66648b87f8"
+  },
+  {
+   "level": "L",
+   "version": 14,
+   "utf8Marker": false,
+   "length": 458,
+   "seed": 56,
+   "allMasksSha256": "56f6d824a5c0f0101a9bfdf6ed4101803d0bad8c4ab1361dee450d4c0ac02774"
+  },
+  {
+   "level": "L",
+   "version": 14,
+   "utf8Marker": true,
+   "length": 457,
+   "seed": 216,
+   "allMasksSha256": "6bc22e39e87d6efd8563fb73a54d97d50ac685e3f50bcb54d51d07a1c6d993f0"
+  },
+  {
+   "level": "L",
+   "version": 15,
+   "utf8Marker": false,
+   "length": 520,
+   "seed": 60,
+   "allMasksSha256": "b90a58c17bd43b8ada58efa70fa3ce5cd0a1ec54228d951c6dd60a77fcd99a91"
+  },
+  {
+   "level": "L",
+   "version": 15,
+   "utf8Marker": true,
+   "length": 519,
+   "seed": 220,
+   "allMasksSha256": "595038f4c22568436ac572366a8e8d83bf39d2a4c7ee73765168cab4b71b94f0"
+  },
+  {
+   "level": "L",
+   "version": 16,
+   "utf8Marker": false,
+   "length": 586,
+   "seed": 64,
+   "allMasksSha256": "9a8c06c3fb534cfdd44eedd98e157075318ec0f206e22f4b2d1f83c7cff1d28d"
+  },
+  {
+   "level": "L",
+   "version": 16,
+   "utf8Marker": true,
+   "length": 585,
+   "seed": 224,
+   "allMasksSha256": "4f2c835acf92e9fad247478ce4c98b8ec22e6dbf7d4cb39e9a07e26da63b72dd"
+  },
+  {
+   "level": "L",
+   "version": 17,
+   "utf8Marker": false,
+   "length": 644,
+   "seed": 68,
+   "allMasksSha256": "bdc4948aa44f5ff561caf3f7534f12c1114cdef8e5a4cd4694311236f5013833"
+  },
+  {
+   "level": "L",
+   "version": 17,
+   "utf8Marker": true,
+   "length": 643,
+   "seed": 228,
+   "allMasksSha256": "03c3af6706ec9996561affc14652e0e236d0d00a0287ac51a662e0854f3b9555"
+  },
+  {
+   "level": "L",
+   "version": 18,
+   "utf8Marker": false,
+   "length": 718,
+   "seed": 72,
+   "allMasksSha256": "cbf06a140d2745caa9d5dedbcf952e6958a0d4e2987b9754228fcf92c968d2d1"
+  },
+  {
+   "level": "L",
+   "version": 18,
+   "utf8Marker": true,
+   "length": 717,
+   "seed": 232,
+   "allMasksSha256": "27e9a0beb96c454b5a70523c8bb29b0a50a302b9e73c2c9075147903648513ea"
+  },
+  {
+   "level": "L",
+   "version": 19,
+   "utf8Marker": false,
+   "length": 792,
+   "seed": 76,
+   "allMasksSha256": "af5654a75164d79e30417b83a3ae3b28cd3715f39c26734b1cf98391f03aa549"
+  },
+  {
+   "level": "L",
+   "version": 19,
+   "utf8Marker": true,
+   "length": 791,
+   "seed": 236,
+   "allMasksSha256": "ad218f639af5c6cb84c42dc86af3900ac1143d284e9b4c99d43857a062a97110"
+  },
+  {
+   "level": "L",
+   "version": 20,
+   "utf8Marker": false,
+   "length": 858,
+   "seed": 80,
+   "allMasksSha256": "4c9b2762f4c49b9765b1408482b8563c148e551424a7a2587c17c892566f4eb6"
+  },
+  {
+   "level": "L",
+   "version": 20,
+   "utf8Marker": true,
+   "length": 857,
+   "seed": 240,
+   "allMasksSha256": "68302ed2e7b5f2f27cb4f69cc27277b1f23c486d74c1bd0c4148ad35e97f2c15"
+  },
+  {
+   "level": "L",
+   "version": 21,
+   "utf8Marker": false,
+   "length": 929,
+   "seed": 84,
+   "allMasksSha256": "ba5ec7b327227f5a3a0488258ae4b1a4b6adbab7ae79ffc837cb39f021f52fe0"
+  },
+  {
+   "level": "L",
+   "version": 21,
+   "utf8Marker": true,
+   "length": 928,
+   "seed": 244,
+   "allMasksSha256": "8777ea262b704a503808955b9a72ee606790dd883bb6777f68b56556ffaf69c3"
+  },
+  {
+   "level": "L",
+   "version": 22,
+   "utf8Marker": false,
+   "length": 1003,
+   "seed": 88,
+   "allMasksSha256": "aa623c648dcb89c1774fa60e64795f5442381b4d0eddf2ba944d8c15be2cec81"
+  },
+  {
+   "level": "L",
+   "version": 22,
+   "utf8Marker": true,
+   "length": 1002,
+   "seed": 248,
+   "allMasksSha256": "cf94c47374073b49487c067bede03f6170ca016cbb2b479300d7069e3085802f"
+  },
+  {
+   "level": "L",
+   "version": 23,
+   "utf8Marker": false,
+   "length": 1091,
+   "seed": 92,
+   "allMasksSha256": "6935bbb0c664fea2296601e02d489c0aeea268124b51820528b190b2867244f1"
+  },
+  {
+   "level": "L",
+   "version": 23,
+   "utf8Marker": true,
+   "length": 1090,
+   "seed": 252,
+   "allMasksSha256": "b249589c52849c7f705fb93bad8ba11cbd00b36fc2dacdb6e52674455dbadd02"
+  },
+  {
+   "level": "L",
+   "version": 24,
+   "utf8Marker": false,
+   "length": 1171,
+   "seed": 96,
+   "allMasksSha256": "c6ce9b112c1758fc2b5b8caf4fdbd3417c77ca7876308cca8f2c633ebac4e099"
+  },
+  {
+   "level": "L",
+   "version": 24,
+   "utf8Marker": true,
+   "length": 1170,
+   "seed": 256,
+   "allMasksSha256": "7ac5ce24940f471a802c30590a6be320fea3a61661a0779588d6f340326f3a08"
+  },
+  {
+   "level": "L",
+   "version": 25,
+   "utf8Marker": false,
+   "length": 1273,
+   "seed": 100,
+   "allMasksSha256": "9f2b7cb08748fc29bc180bd5a1a8602b39203c824d51e7596a25c89ae834e1b7"
+  },
+  {
+   "level": "L",
+   "version": 25,
+   "utf8Marker": true,
+   "length": 1272,
+   "seed": 260,
+   "allMasksSha256": "886e47327a7dc4ee053fd7614e867e0e1a0eabbe0b7175327f05c04538638197"
+  },
+  {
+   "level": "L",
+   "version": 26,
+   "utf8Marker": false,
+   "length": 1367,
+   "seed": 104,
+   "allMasksSha256": "9e2ff602d9763094e0df542ad86ec76ce80f1cfb2e9bb70b582c306fc2d8443e"
+  },
+  {
+   "level": "L",
+   "version": 26,
+   "utf8Marker": true,
+   "length": 1366,
+   "seed": 264,
+   "allMasksSha256": "511d8c11c1cdefcdac926b2163631b835572c525c1c08c255ad2b1be4656924f"
+  },
+  {
+   "level": "L",
+   "version": 27,
+   "utf8Marker": false,
+   "length": 1465,
+   "seed": 108,
+   "allMasksSha256": "539afda67e0e16d0a15c6151500f591af87e0ee9ce056c9540907688e9897b50"
+  },
+  {
+   "level": "L",
+   "version": 27,
+   "utf8Marker": true,
+   "length": 1464,
+   "seed": 268,
+   "allMasksSha256": "7fad3713a7450a9eb04d6762237a6aa46a07c5900ff3f4b143cd1e46a246bd48"
+  },
+  {
+   "level": "L",
+   "version": 28,
+   "utf8Marker": false,
+   "length": 1528,
+   "seed": 112,
+   "allMasksSha256": "4ede8cc07e5d9e3e2159c58e927908dfe39416101ebf1211a343f61bd80a0f3a"
+  },
+  {
+   "level": "L",
+   "version": 28,
+   "utf8Marker": true,
+   "length": 1527,
+   "seed": 272,
+   "allMasksSha256": "b7a648a26ac37bf8c85fcfb69c7b3fbcc8efe6df64a24f8a40b1b73e85b9f62e"
+  },
+  {
+   "level": "L",
+   "version": 29,
+   "utf8Marker": false,
+   "length": 1628,
+   "seed": 116,
+   "allMasksSha256": "db214cc3d89766b83b6810d597ca8c762aead541c89c885514be87462f3bf42b"
+  },
+  {
+   "level": "L",
+   "version": 29,
+   "utf8Marker": true,
+   "length": 1627,
+   "seed": 276,
+   "allMasksSha256": "a7bab1e298c52c6e82f825ae81176d12f85c77e0d5c01d18f05f405b8dbcc87a"
+  },
+  {
+   "level": "L",
+   "version": 30,
+   "utf8Marker": false,
+   "length": 1732,
+   "seed": 120,
+   "allMasksSha256": "3b095b9b52a21210e39b0dbb0921ac0649202b4a01dfefafc902c63a1c1fbbd1"
+  },
+  {
+   "level": "L",
+   "version": 30,
+   "utf8Marker": true,
+   "length": 1731,
+   "seed": 280,
+   "allMasksSha256": "992de59120d54946858e5b321a573abaa440a6b06f949fa4070762667939b06e"
+  },
+  {
+   "level": "L",
+   "version": 31,
+   "utf8Marker": false,
+   "length": 1840,
+   "seed": 124,
+   "allMasksSha256": "e47e83faa4fe270dd2b0894a1254ae218a01c8b45a91f827de792ac7ad7909ec"
+  },
+  {
+   "level": "L",
+   "version": 31,
+   "utf8Marker": true,
+   "length": 1839,
+   "seed": 284,
+   "allMasksSha256": "c3f1f45c2a275dea57d503c84768e24a64d55ff901e7ed79a62384e3cb4c74a1"
+  },
+  {
+   "level": "L",
+   "version": 32,
+   "utf8Marker": false,
+   "length": 1952,
+   "seed": 128,
+   "allMasksSha256": "e8c52bc2b5234f4262c141845f87e1d2a225515e45371fa2a77b814ee7f8f6dc"
+  },
+  {
+   "level": "L",
+   "version": 32,
+   "utf8Marker": true,
+   "length": 1951,
+   "seed": 288,
+   "allMasksSha256": "a8ebfe70294f9b069399363cc819620538179b5be735bb3ff0e4e3ec8a9d4684"
+  },
+  {
+   "level": "L",
+   "version": 33,
+   "utf8Marker": false,
+   "length": 2068,
+   "seed": 132,
+   "allMasksSha256": "145f619cc36837aa83c5756c9dd71311b7aef993a40a40832ba3b651624b1a74"
+  },
+  {
+   "level": "L",
+   "version": 33,
+   "utf8Marker": true,
+   "length": 2067,
+   "seed": 292,
+   "allMasksSha256": "c0c3f08a2d1acfbc21a361117d17c0fa184a04a2af18361a8ae15215f4a6a1df"
+  },
+  {
+   "level": "L",
+   "version": 34,
+   "utf8Marker": false,
+   "length": 2188,
+   "seed": 136,
+   "allMasksSha256": "80914bbd1aa918cf2ac8a8e7134f25fdfe1fb58c41b7328a11c8b9176360b2f0"
+  },
+  {
+   "level": "L",
+   "version": 34,
+   "utf8Marker": true,
+   "length": 2187,
+   "seed": 296,
+   "allMasksSha256": "c4230888df08f0a773cb842375403d90af7188062111fc7bec9fa890ba74b4f8"
+  },
+  {
+   "level": "L",
+   "version": 35,
+   "utf8Marker": false,
+   "length": 2303,
+   "seed": 140,
+   "allMasksSha256": "cfb5a78de8f9e10e417045a8c505f5b8b75619b41fe0906be6e9901eb271cf6a"
+  },
+  {
+   "level": "L",
+   "version": 35,
+   "utf8Marker": true,
+   "length": 2302,
+   "seed": 300,
+   "allMasksSha256": "3c4461ebcfdf1e650179da325e03aa8fa2a1871d4a796a6e0e2994f33f22e9d2"
+  },
+  {
+   "level": "L",
+   "version": 36,
+   "utf8Marker": false,
+   "length": 2431,
+   "seed": 144,
+   "allMasksSha256": "645c249dff43594801ed04fbe4963b0fcdae87991bf2f9fb6ede6bdfc1ead383"
+  },
+  {
+   "level": "L",
+   "version": 36,
+   "utf8Marker": true,
+   "length": 2430,
+   "seed": 304,
+   "allMasksSha256": "def51628d6455de607bbde32ad63cf604cac285c939c40c97f1fdd08ab1b5507"
+  },
+  {
+   "level": "L",
+   "version": 37,
+   "utf8Marker": false,
+   "length": 2563,
+   "seed": 148,
+   "allMasksSha256": "6d36fafe5403ef72323b9f84f057145cadc61963a79d63b3a109058da6c4854e"
+  },
+  {
+   "level": "L",
+   "version": 37,
+   "utf8Marker": true,
+   "length": 2562,
+   "seed": 308,
+   "allMasksSha256": "bc428dc8cd9d4d23cf7d26e3cf10372c4fb218a7d0b4708ef778c38db4feb4ae"
+  },
+  {
+   "level": "L",
+   "version": 38,
+   "utf8Marker": false,
+   "length": 2699,
+   "seed": 152,
+   "allMasksSha256": "1c6fe928571d9332adf280bb34b14f350a63a2c82fe31ecca4be8f9ae98f52b7"
+  },
+  {
+   "level": "L",
+   "version": 38,
+   "utf8Marker": true,
+   "length": 2698,
+   "seed": 312,
+   "allMasksSha256": "63ff28b66922afe3455cae64c529912a7103502da7f25fc61b49615c0b41c2de"
+  },
+  {
+   "level": "L",
+   "version": 39,
+   "utf8Marker": false,
+   "length": 2809,
+   "seed": 156,
+   "allMasksSha256": "ea5e51202a90c1aff4b997ab7761ab302da837d914810636d5761c3216775fcc"
+  },
+  {
+   "level": "L",
+   "version": 39,
+   "utf8Marker": true,
+   "length": 2808,
+   "seed": 316,
+   "allMasksSha256": "54003794f757676457d82c81c28ea7c91629ca460e3869223f659835ee2bdb66"
+  },
+  {
+   "level": "L",
+   "version": 40,
+   "utf8Marker": false,
+   "length": 2953,
+   "seed": 160,
+   "allMasksSha256": "96f69b7ac9b63fbc8c05647c40b9dde43c9468ffac5677cd1dcb67b53563e686"
+  },
+  {
+   "level": "L",
+   "version": 40,
+   "utf8Marker": true,
+   "length": 2952,
+   "seed": 320,
+   "allMasksSha256": "5d8ef17594de3f8efe6a86180b00a861d24e748cc29d0cf1f157ec6573ffab8e"
+  },
+  {
+   "level": "M",
+   "version": 1,
+   "utf8Marker": false,
+   "length": 14,
+   "seed": 5,
+   "allMasksSha256": "a73574987e72be9f765924e0a6b1932e3a1f7009c88a718df1f848f4b48be9d1"
+  },
+  {
+   "level": "M",
+   "version": 1,
+   "utf8Marker": true,
+   "length": 13,
+   "seed": 165,
+   "allMasksSha256": "5b869d2dc85e6931108c594e43e0c4ce0520a1f552ed2d130a9f4503d429b414"
+  },
+  {
+   "level": "M",
+   "version": 2,
+   "utf8Marker": false,
+   "length": 26,
+   "seed": 9,
+   "allMasksSha256": "00cbcc0ed50bc84a893e19fe88749bab2bdc2db53fd6960b8d4c6bfb8f7fc1fc"
+  },
+  {
+   "level": "M",
+   "version": 2,
+   "utf8Marker": true,
+   "length": 25,
+   "seed": 169,
+   "allMasksSha256": "db816a654f477213f990c3cd747594aacde5cdb4d0ea8840a391450bb456ab33"
+  },
+  {
+   "level": "M",
+   "version": 3,
+   "utf8Marker": false,
+   "length": 42,
+   "seed": 13,
+   "allMasksSha256": "08506bbf84b757c5d5f97c888d26976703e3b3c8bf4279b4c2bfb05de6ce0703"
+  },
+  {
+   "level": "M",
+   "version": 3,
+   "utf8Marker": true,
+   "length": 41,
+   "seed": 173,
+   "allMasksSha256": "fa7c06940baf315e87011ec9c8944ac705735a3704ab1064ffc0f9ee59a5a232"
+  },
+  {
+   "level": "M",
+   "version": 4,
+   "utf8Marker": false,
+   "length": 62,
+   "seed": 17,
+   "allMasksSha256": "8980740ba8f8308cc494eb51c4e10d228f5b6a0f3bdcad3286c32e5a926b4dab"
+  },
+  {
+   "level": "M",
+   "version": 4,
+   "utf8Marker": true,
+   "length": 61,
+   "seed": 177,
+   "allMasksSha256": "a2c642f645093e4a2d43b282dc8fcd6c0d95d0f86edd759aae23c4bfb7cb76e4"
+  },
+  {
+   "level": "M",
+   "version": 5,
+   "utf8Marker": false,
+   "length": 84,
+   "seed": 21,
+   "allMasksSha256": "6721f9750941398682d601aae8a853db998ace78de5ebde5e803d693b505ed1a"
+  },
+  {
+   "level": "M",
+   "version": 5,
+   "utf8Marker": true,
+   "length": 83,
+   "seed": 181,
+   "allMasksSha256": "e412612f22c872dd178eb471075f6524a810e2ca854dd4a9204d9db370aa2843"
+  },
+  {
+   "level": "M",
+   "version": 6,
+   "utf8Marker": false,
+   "length": 106,
+   "seed": 25,
+   "allMasksSha256": "9dc81bd63acba5aca57eb37cc41a48f9ef0802ce1a56dff1691ca90b49b7dad9"
+  },
+  {
+   "level": "M",
+   "version": 6,
+   "utf8Marker": true,
+   "length": 105,
+   "seed": 185,
+   "allMasksSha256": "7f768428391c48040bfdb4dbe78d7ac690f018d828e3d7730a937b865e91c498"
+  },
+  {
+   "level": "M",
+   "version": 7,
+   "utf8Marker": false,
+   "length": 122,
+   "seed": 29,
+   "allMasksSha256": "5bf5d13a7ddd6f1abb5c3d3fb8b79a54977e34740d062eedae108a4118a97c5f"
+  },
+  {
+   "level": "M",
+   "version": 7,
+   "utf8Marker": true,
+   "length": 121,
+   "seed": 189,
+   "allMasksSha256": "92fb72832cb68e9a1f7d567c16aac66aa35901bea2fd3f6dd607d1d710a043e8"
+  },
+  {
+   "level": "M",
+   "version": 8,
+   "utf8Marker": false,
+   "length": 152,
+   "seed": 33,
+   "allMasksSha256": "4da8a577e563f97172218071a6653ee1c205516eb3027cb0f9cb7a48ca69c6e1"
+  },
+  {
+   "level": "M",
+   "version": 8,
+   "utf8Marker": true,
+   "length": 151,
+   "seed": 193,
+   "allMasksSha256": "533d18ed3ed7294416143af4f10a335f8296a0866dbf1f6c0c1243957ef1e128"
+  },
+  {
+   "level": "M",
+   "version": 9,
+   "utf8Marker": false,
+   "length": 180,
+   "seed": 37,
+   "allMasksSha256": "119c1a9705d0ca85b797c26230918e8ac74f04d6cd85e2935c255b956338f85b"
+  },
+  {
+   "level": "M",
+   "version": 9,
+   "utf8Marker": true,
+   "length": 179,
+   "seed": 197,
+   "allMasksSha256": "c04c128326902b7015a5752405cc20662f744e1e294aa41f71b8f267e4c352d8"
+  },
+  {
+   "level": "M",
+   "version": 10,
+   "utf8Marker": false,
+   "length": 213,
+   "seed": 41,
+   "allMasksSha256": "b2d78adea8f62825497c69db44a9bde9b0ab9375b6fb754044dad598c80c8cf6"
+  },
+  {
+   "level": "M",
+   "version": 10,
+   "utf8Marker": true,
+   "length": 212,
+   "seed": 201,
+   "allMasksSha256": "6fa939b6242ed6661cbda9ca3f226c6bbba8ba2e9d4b570b53100fc5c7924a43"
+  },
+  {
+   "level": "M",
+   "version": 11,
+   "utf8Marker": false,
+   "length": 251,
+   "seed": 45,
+   "allMasksSha256": "ddf8d15b80be17a527b68460bf4c3cd20dfd6e7125f1ef0d38806343e1dea86c"
+  },
+  {
+   "level": "M",
+   "version": 11,
+   "utf8Marker": true,
+   "length": 250,
+   "seed": 205,
+   "allMasksSha256": "23a12597faabebf2afef70c463eb5a43692fd4d6879751a83139e8a387527f8b"
+  },
+  {
+   "level": "M",
+   "version": 12,
+   "utf8Marker": false,
+   "length": 287,
+   "seed": 49,
+   "allMasksSha256": "fc25498d9c34fc7daf097b3fd6e161f35da002bcbfc253347ff5f053460bf7d8"
+  },
+  {
+   "level": "M",
+   "version": 12,
+   "utf8Marker": true,
+   "length": 286,
+   "seed": 209,
+   "allMasksSha256": "b6ced080820adf652f8e27e99eb40df34b2d0a4d9c84fcc3785e9e755c109334"
+  },
+  {
+   "level": "M",
+   "version": 13,
+   "utf8Marker": false,
+   "length": 331,
+   "seed": 53,
+   "allMasksSha256": "b80b7c5c5b707ca01e94e513a2d79570880a607f250fbf21734415c2b0ae2550"
+  },
+  {
+   "level": "M",
+   "version": 13,
+   "utf8Marker": true,
+   "length": 330,
+   "seed": 213,
+   "allMasksSha256": "15ab567932336e73c46363bfe2955261ef28694642098cab1aba8a6616ae3f99"
+  },
+  {
+   "level": "M",
+   "version": 14,
+   "utf8Marker": false,
+   "length": 362,
+   "seed": 57,
+   "allMasksSha256": "6f4ddb9248a43d96f4e279aa11c967322d6db34cfa08ab8d09470fe42361053d"
+  },
+  {
+   "level": "M",
+   "version": 14,
+   "utf8Marker": true,
+   "length": 361,
+   "seed": 217,
+   "allMasksSha256": "fb86d557c4fa7b3f9002df460825066ddf72bf5cc630c53d41e5942e3f46e561"
+  },
+  {
+   "level": "M",
+   "version": 15,
+   "utf8Marker": false,
+   "length": 412,
+   "seed": 61,
+   "allMasksSha256": "586b01b978db416123b9c777ed70be3c06235fa36ec47f2776c769fe133b12d4"
+  },
+  {
+   "level": "M",
+   "version": 15,
+   "utf8Marker": true,
+   "length": 411,
+   "seed": 221,
+   "allMasksSha256": "c831fe457da68677dfb7de4bf2febdb639537f83b5fac2b75d03581e3b72b208"
+  },
+  {
+   "level": "M",
+   "version": 16,
+   "utf8Marker": false,
+   "length": 450,
+   "seed": 65,
+   "allMasksSha256": "5803ff29dfd18a4a4c23fb0d6312447db0295441629fb3a8f1bb2b19946101e1"
+  },
+  {
+   "level": "M",
+   "version": 16,
+   "utf8Marker": true,
+   "length": 449,
+   "seed": 225,
+   "allMasksSha256": "b04978ae09fa0a0d9fe6d274adbb38787d483b45c8bdbcc71056f6af601226c2"
+  },
+  {
+   "level": "M",
+   "version": 17,
+   "utf8Marker": false,
+   "length": 504,
+   "seed": 69,
+   "allMasksSha256": "14e592d8c297a696435057cacae8e04d56c4e4232ce3dccf2b9187fe8b77c149"
+  },
+  {
+   "level": "M",
+   "version": 17,
+   "utf8Marker": true,
+   "length": 503,
+   "seed": 229,
+   "allMasksSha256": "a99749d473af179bda897b630825bfd073a5436652e371bc87d40a061aa7ff50"
+  },
+  {
+   "level": "M",
+   "version": 18,
+   "utf8Marker": false,
+   "length": 560,
+   "seed": 73,
+   "allMasksSha256": "29a3f6c90f797642b7ea3b1e8f8c504df7ba9c477f54326b3fcf184ae91a747c"
+  },
+  {
+   "level": "M",
+   "version": 18,
+   "utf8Marker": true,
+   "length": 559,
+   "seed": 233,
+   "allMasksSha256": "641b2efe4063e70c91d77139b02d349d325235d90bc58d611d5cf92701da8cf7"
+  },
+  {
+   "level": "M",
+   "version": 19,
+   "utf8Marker": false,
+   "length": 624,
+   "seed": 77,
+   "allMasksSha256": "808e5bcdcdcd2810fb1ad56230b9918d14dc598eded07f2fb1f11bb823ede5f4"
+  },
+  {
+   "level": "M",
+   "version": 19,
+   "utf8Marker": true,
+   "length": 623,
+   "seed": 237,
+   "allMasksSha256": "b3d4848083dc519dac4d5051c70583751fce69b54c3df20e710446352a335717"
+  },
+  {
+   "level": "M",
+   "version": 20,
+   "utf8Marker": false,
+   "length": 666,
+   "seed": 81,
+   "allMasksSha256": "395cf9af07a412c490057ecfb09ada3fd26090fdcb11929ff1955352131aee3e"
+  },
+  {
+   "level": "M",
+   "version": 20,
+   "utf8Marker": true,
+   "length": 665,
+   "seed": 241,
+   "allMasksSha256": "531b6c4a863a849e794fe56056365d85a1a073e66ab0cc6a01d7ccac5b41d417"
+  },
+  {
+   "level": "M",
+   "version": 21,
+   "utf8Marker": false,
+   "length": 711,
+   "seed": 85,
+   "allMasksSha256": "df347e87e6e2e6fdee2ff6f4302ee12f170d754680ce22d0ee9c0eb4b73f867d"
+  },
+  {
+   "level": "M",
+   "version": 21,
+   "utf8Marker": true,
+   "length": 710,
+   "seed": 245,
+   "allMasksSha256": "a0f26fc9e46d623a8a220959687a89e253617df8ae5a9d0dff866cfc0d5baa2d"
+  },
+  {
+   "level": "M",
+   "version": 22,
+   "utf8Marker": false,
+   "length": 779,
+   "seed": 89,
+   "allMasksSha256": "5b02b7da8d31dd223b824c35b82ee20a70fbe6b86ce5fdc18579bdd5651a1807"
+  },
+  {
+   "level": "M",
+   "version": 22,
+   "utf8Marker": true,
+   "length": 778,
+   "seed": 249,
+   "allMasksSha256": "4a123d318d1a8b753a2fd62650bca88c48e9edc30d2f7d7994c7ebc9ec987795"
+  },
+  {
+   "level": "M",
+   "version": 23,
+   "utf8Marker": false,
+   "length": 857,
+   "seed": 93,
+   "allMasksSha256": "81ec0e7e27d1ea6fa0f7f55fb921b9b644988db4fb81e487322f033cb0dba87c"
+  },
+  {
+   "level": "M",
+   "version": 23,
+   "utf8Marker": true,
+   "length": 856,
+   "seed": 253,
+   "allMasksSha256": "d8a5d3c4bbc13e48fce5e90a810d65c90c6c631348ba1da9ff60b95c1d880091"
+  },
+  {
+   "level": "M",
+   "version": 24,
+   "utf8Marker": false,
+   "length": 911,
+   "seed": 97,
+   "allMasksSha256": "63926de9a3b0d190f3f6fb8c0b6c2ea8ec0a15bb6b5cd2735df5948689a87d98"
+  },
+  {
+   "level": "M",
+   "version": 24,
+   "utf8Marker": true,
+   "length": 910,
+   "seed": 257,
+   "allMasksSha256": "ca9f7b72f980a9c6f2182951ebdded4f198f8b1fe0b8167d583ec6924f45f2ee"
+  },
+  {
+   "level": "M",
+   "version": 25,
+   "utf8Marker": false,
+   "length": 997,
+   "seed": 101,
+   "allMasksSha256": "bc8c49e9f48b23b9927a02d00e95f42c6ee3f7bc6661472dbb0f9acbb6998087"
+  },
+  {
+   "level": "M",
+   "version": 25,
+   "utf8Marker": true,
+   "length": 996,
+   "seed": 261,
+   "allMasksSha256": "43f89e60149bff24c0d64e877a8d13f924bb809555402d98ed11944c12468361"
+  },
+  {
+   "level": "M",
+   "version": 26,
+   "utf8Marker": false,
+   "length": 1059,
+   "seed": 105,
+   "allMasksSha256": "540ba883a9803c3d396e72394fecaec91e2f220caeb81c1455a7aedae60b26fe"
+  },
+  {
+   "level": "M",
+   "version": 26,
+   "utf8Marker": true,
+   "length": 1058,
+   "seed": 265,
+   "allMasksSha256": "9a632f2c00e3c2954ba34a4aeb8ccc398ac2aa7e388df5eaf8084073796207b1"
+  },
+  {
+   "level": "M",
+   "version": 27,
+   "utf8Marker": false,
+   "length": 1125,
+   "seed": 109,
+   "allMasksSha256": "8db0efd72041d7099cf1d2df78b37267b95fcee5f68cbe230325791cd0209872"
+  },
+  {
+   "level": "M",
+   "version": 27,
+   "utf8Marker": true,
+   "length": 1124,
+   "seed": 269,
+   "allMasksSha256": "6acaf9b4dffd5131ebf4588c46722c80767877ea8495a4b701803721269a74a6"
+  },
+  {
+   "level": "M",
+   "version": 28,
+   "utf8Marker": false,
+   "length": 1190,
+   "seed": 113,
+   "allMasksSha256": "a9031996484e1ded47cb9b1701a5f2496c357a5b93135ddb984a633facb99ff7"
+  },
+  {
+   "level": "M",
+   "version": 28,
+   "utf8Marker": true,
+   "length": 1189,
+   "seed": 273,
+   "allMasksSha256": "5e2f726368d138d3a0945faeed48f27989e98ca2e649c4a44a495ce30d7bf6ac"
+  },
+  {
+   "level": "M",
+   "version": 29,
+   "utf8Marker": false,
+   "length": 1264,
+   "seed": 117,
+   "allMasksSha256": "6c2b3eb7e6620206fddd81d2fa321bb489bad1dea355bd0ec5f5daf633d8abbc"
+  },
+  {
+   "level": "M",
+   "version": 29,
+   "utf8Marker": true,
+   "length": 1263,
+   "seed": 277,
+   "allMasksSha256": "c73791131bf4efb35eda5744041168c1e0477add38e7b08bf409fc240cb03090"
+  },
+  {
+   "level": "M",
+   "version": 30,
+   "utf8Marker": false,
+   "length": 1370,
+   "seed": 121,
+   "allMasksSha256": "02676fc5b63e39fad44b7adafa448f44424ae25d574a78cf41ece29f8c533bed"
+  },
+  {
+   "level": "M",
+   "version": 30,
+   "utf8Marker": true,
+   "length": 1369,
+   "seed": 281,
+   "allMasksSha256": "95baf63663c3e80b6354474d5e8f86509a6bd02154e7590f11bf56d296e2a244"
+  },
+  {
+   "level": "M",
+   "version": 31,
+   "utf8Marker": false,
+   "length": 1452,
+   "seed": 125,
+   "allMasksSha256": "d166a917c89d967e7be8d12cb5797480e941a95da50f9efa18826ce1e1a50512"
+  },
+  {
+   "level": "M",
+   "version": 31,
+   "utf8Marker": true,
+   "length": 1451,
+   "seed": 285,
+   "allMasksSha256": "5a4224ac90758d18a71b977b73e97ec7d071fddfd6d4b24e6bdedb34c6fd70fd"
+  },
+  {
+   "level": "M",
+   "version": 32,
+   "utf8Marker": false,
+   "length": 1538,
+   "seed": 129,
+   "allMasksSha256": "4e7002d5edbc9e81d3b8eb032ca967a12d33859dce3c40e7d347b70d318b0696"
+  },
+  {
+   "level": "M",
+   "version": 32,
+   "utf8Marker": true,
+   "length": 1537,
+   "seed": 289,
+   "allMasksSha256": "d929b94b42445c2595c5ffa80506d5a6d35183e3e5968d937d9120e201413f87"
+  },
+  {
+   "level": "M",
+   "version": 33,
+   "utf8Marker": false,
+   "length": 1628,
+   "seed": 133,
+   "allMasksSha256": "4819a79d885aa869d46abdb508817d7b014069125c9702c733ea3f9fb20105c6"
+  },
+  {
+   "level": "M",
+   "version": 33,
+   "utf8Marker": true,
+   "length": 1627,
+   "seed": 293,
+   "allMasksSha256": "133e0701196b7eefc662412354f04f95ff03b0f7b9e79c346aa44aec034ca4e7"
+  },
+  {
+   "level": "M",
+   "version": 34,
+   "utf8Marker": false,
+   "length": 1722,
+   "seed": 137,
+   "allMasksSha256": "c515384cd957c7e10378c566228f86f8b7226a5ea3ab4aee1c78cb3e6d1b3d47"
+  },
+  {
+   "level": "M",
+   "version": 34,
+   "utf8Marker": true,
+   "length": 1721,
+   "seed": 297,
+   "allMasksSha256": "aa491a2beddc6f78b1c78aec93a2fd96357269538361c15c241285e19356bd1b"
+  },
+  {
+   "level": "M",
+   "version": 35,
+   "utf8Marker": false,
+   "length": 1809,
+   "seed": 141,
+   "allMasksSha256": "3afd2bb7b41cd0ff684ded62265a7a93d9d67f63cf8c207252e9ae260a58f308"
+  },
+  {
+   "level": "M",
+   "version": 35,
+   "utf8Marker": true,
+   "length": 1808,
+   "seed": 301,
+   "allMasksSha256": "61e6624312aa108b1ee6789f010d9a69122922ddf1e28c048fd45be65cbf153c"
+  },
+  {
+   "level": "M",
+   "version": 36,
+   "utf8Marker": false,
+   "length": 1911,
+   "seed": 145,
+   "allMasksSha256": "4cc09355553daa213db72eb4f7116382dcf368aed6be68f0b7eeb6fc62cd3bdf"
+  },
+  {
+   "level": "M",
+   "version": 36,
+   "utf8Marker": true,
+   "length": 1910,
+   "seed": 305,
+   "allMasksSha256": "a3b874e58c534383a7ff781e406c544a9a86e8327f3cfe3f533ed08eb893db79"
+  },
+  {
+   "level": "M",
+   "version": 37,
+   "utf8Marker": false,
+   "length": 1989,
+   "seed": 149,
+   "allMasksSha256": "8935cd1dda192670c33ca3410b90aab1efd6426c480c84968e0c04e932c94e87"
+  },
+  {
+   "level": "M",
+   "version": 37,
+   "utf8Marker": true,
+   "length": 1988,
+   "seed": 309,
+   "allMasksSha256": "91bc9abeb6b59caa34fad7e85793522fb492b3c435692960fc91156dbf2c1db3"
+  },
+  {
+   "level": "M",
+   "version": 38,
+   "utf8Marker": false,
+   "length": 2099,
+   "seed": 153,
+   "allMasksSha256": "8372941ef7e0da77bfa429717001297af25d7245d264caf0a9e6ca1e725c9812"
+  },
+  {
+   "level": "M",
+   "version": 38,
+   "utf8Marker": true,
+   "length": 2098,
+   "seed": 313,
+   "allMasksSha256": "c74e698f4f88ded1c88ad25d366788c707e90b8e4772da8dedb93134cbd8a38f"
+  },
+  {
+   "level": "M",
+   "version": 39,
+   "utf8Marker": false,
+   "length": 2213,
+   "seed": 157,
+   "allMasksSha256": "9151b1cf03af22290a249fdfdf4d4537393cbf13f8912b150be2a40a2930c601"
+  },
+  {
+   "level": "M",
+   "version": 39,
+   "utf8Marker": true,
+   "length": 2212,
+   "seed": 317,
+   "allMasksSha256": "2b720bed7f65b32782160cf89d1e87aed29c6e9c0c840717d0f137635729cf19"
+  },
+  {
+   "level": "M",
+   "version": 40,
+   "utf8Marker": false,
+   "length": 2331,
+   "seed": 161,
+   "allMasksSha256": "8188c00b11bd32b2ab5844c0fd99bc4b5447ee0daa59bf7cd38bb6085bb2045a"
+  },
+  {
+   "level": "M",
+   "version": 40,
+   "utf8Marker": true,
+   "length": 2330,
+   "seed": 321,
+   "allMasksSha256": "fcf3b68744674dfab53a4eb92ca71fddbdb449c2d25c12f671f1b04085a17f8c"
+  },
+  {
+   "level": "Q",
+   "version": 1,
+   "utf8Marker": false,
+   "length": 11,
+   "seed": 6,
+   "allMasksSha256": "7567713fd5dca26b472dfe4f064a72e370a1ba8bf6eab964815629b0d0403f00"
+  },
+  {
+   "level": "Q",
+   "version": 1,
+   "utf8Marker": true,
+   "length": 10,
+   "seed": 166,
+   "allMasksSha256": "30458b606bd5038ce5460958180cbf0664ab747b2b076f16dc20b2d63dc8802f"
+  },
+  {
+   "level": "Q",
+   "version": 2,
+   "utf8Marker": false,
+   "length": 20,
+   "seed": 10,
+   "allMasksSha256": "b53176b0ac06c34dcf772bce55da8404f4e990de9650f1c60633d0e3bfd8c8be"
+  },
+  {
+   "level": "Q",
+   "version": 2,
+   "utf8Marker": true,
+   "length": 19,
+   "seed": 170,
+   "allMasksSha256": "1cc58846dd9b98e9086da810e03899c4ab01f6a6a3ab609dbad7584e6fe97d60"
+  },
+  {
+   "level": "Q",
+   "version": 3,
+   "utf8Marker": false,
+   "length": 32,
+   "seed": 14,
+   "allMasksSha256": "6e73007939f5b70f3cc65ee83ce6e80ad1d7504bb29d16101f2dfcdb390fabca"
+  },
+  {
+   "level": "Q",
+   "version": 3,
+   "utf8Marker": true,
+   "length": 31,
+   "seed": 174,
+   "allMasksSha256": "ae1411a7a2323f4705e65375bd9bad15dd90dc0b87b7b5191e8d94d34ca27416"
+  },
+  {
+   "level": "Q",
+   "version": 4,
+   "utf8Marker": false,
+   "length": 46,
+   "seed": 18,
+   "allMasksSha256": "f9ef6b042c1166ac6346e2e87e7eb124d34a171eb64c08dfb49633edb6982c8b"
+  },
+  {
+   "level": "Q",
+   "version": 4,
+   "utf8Marker": true,
+   "length": 45,
+   "seed": 178,
+   "allMasksSha256": "5245f3aa7730e1d08687fe7800dd827e4597cbdcb06f6c9fbe6d7aff6bf3abd1"
+  },
+  {
+   "level": "Q",
+   "version": 5,
+   "utf8Marker": false,
+   "length": 60,
+   "seed": 22,
+   "allMasksSha256": "30f8c3459eeb9782afb24eea3fe64f33d3f5577431d575b99f524e41b6e9c067"
+  },
+  {
+   "level": "Q",
+   "version": 5,
+   "utf8Marker": true,
+   "length": 59,
+   "seed": 182,
+   "allMasksSha256": "378d8a3a4187bf3b12a730edf3e5c84bc87fd0d93b7f09dd63936eb24420ff3b"
+  },
+  {
+   "level": "Q",
+   "version": 6,
+   "utf8Marker": false,
+   "length": 74,
+   "seed": 26,
+   "allMasksSha256": "0d55cb3ac947029e8b504b5c06ceaf27d06fb8c6efa05002881d26d7d8371cef"
+  },
+  {
+   "level": "Q",
+   "version": 6,
+   "utf8Marker": true,
+   "length": 73,
+   "seed": 186,
+   "allMasksSha256": "3c27613fd8f94014423b9bfe11132db4f6ff31121aa3776edcb4a370216bed1f"
+  },
+  {
+   "level": "Q",
+   "version": 7,
+   "utf8Marker": false,
+   "length": 86,
+   "seed": 30,
+   "allMasksSha256": "eb98d80b13b51ce90d9ca0f349e30e9b7b1789955cded85b19b8d8a75c3944cf"
+  },
+  {
+   "level": "Q",
+   "version": 7,
+   "utf8Marker": true,
+   "length": 85,
+   "seed": 190,
+   "allMasksSha256": "29fa08cf223734f9712eb3940974471a3917ce370d39061c8af706fc179c9868"
+  },
+  {
+   "level": "Q",
+   "version": 8,
+   "utf8Marker": false,
+   "length": 108,
+   "seed": 34,
+   "allMasksSha256": "9055849a6b37c48e925424d0aafeec5090b7553d0683f9f12fb6e45eb6e77362"
+  },
+  {
+   "level": "Q",
+   "version": 8,
+   "utf8Marker": true,
+   "length": 107,
+   "seed": 194,
+   "allMasksSha256": "1f928de9ace74409d1859427737a2a38f21533c7679dce1481ed938bf01fbf8d"
+  },
+  {
+   "level": "Q",
+   "version": 9,
+   "utf8Marker": false,
+   "length": 130,
+   "seed": 38,
+   "allMasksSha256": "665325c12236cca71707b0fb00e35166aaa576754ebead38b1c08410ba3738e7"
+  },
+  {
+   "level": "Q",
+   "version": 9,
+   "utf8Marker": true,
+   "length": 129,
+   "seed": 198,
+   "allMasksSha256": "e69e62609601f21646728bb372d4b557094355633a1a3afd0e47579e05c9a0bb"
+  },
+  {
+   "level": "Q",
+   "version": 10,
+   "utf8Marker": false,
+   "length": 151,
+   "seed": 42,
+   "allMasksSha256": "2f87368dac0341f2f6de85f090880914210abd4e688a3d051e797d7edc91210f"
+  },
+  {
+   "level": "Q",
+   "version": 10,
+   "utf8Marker": true,
+   "length": 150,
+   "seed": 202,
+   "allMasksSha256": "98dbf1fdfd9a5f097c45f10b5a867e1cb9723062d44ecaaf2ef646aacdd35f5c"
+  },
+  {
+   "level": "Q",
+   "version": 11,
+   "utf8Marker": false,
+   "length": 177,
+   "seed": 46,
+   "allMasksSha256": "5820cf07939c99c80c30d4233ef528b8b16be1e2e4d07723fcd173491c261ef5"
+  },
+  {
+   "level": "Q",
+   "version": 11,
+   "utf8Marker": true,
+   "length": 176,
+   "seed": 206,
+   "allMasksSha256": "0756819a8b89ab68b748b1e47fb04eef11de8761eb6cb3dab2fb5617511c8897"
+  },
+  {
+   "level": "Q",
+   "version": 12,
+   "utf8Marker": false,
+   "length": 203,
+   "seed": 50,
+   "allMasksSha256": "cc8407c06b3269a05c111b7c26f901f073aaa11241f5ceb9fac2c10db088e9be"
+  },
+  {
+   "level": "Q",
+   "version": 12,
+   "utf8Marker": true,
+   "length": 202,
+   "seed": 210,
+   "allMasksSha256": "0194183d65d9d451a71da34e7dd7f5ca83fca6629a30410073af12bb044a8d69"
+  },
+  {
+   "level": "Q",
+   "version": 13,
+   "utf8Marker": false,
+   "length": 241,
+   "seed": 54,
+   "allMasksSha256": "1e6ca13ca6f12de1245a16e82cd9dec7e161116cdb5b72bf52cb5fd6b5bcd3d4"
+  },
+  {
+   "level": "Q",
+   "version": 13,
+   "utf8Marker": true,
+   "length": 240,
+   "seed": 214,
+   "allMasksSha256": "11deadaf59b07d3d97d6e24d78f5ca1fe45e1d96ec9aedb4e9f38c5c9e329d9b"
+  },
+  {
+   "level": "Q",
+   "version": 14,
+   "utf8Marker": false,
+   "length": 258,
+   "seed": 58,
+   "allMasksSha256": "8ec644e054c419f1d54ef3f5f0f3828d7b1087d56bd158f581898dfcb1057fbb"
+  },
+  {
+   "level": "Q",
+   "version": 14,
+   "utf8Marker": true,
+   "length": 257,
+   "seed": 218,
+   "allMasksSha256": "9037067dfa241fb8cbdf8d81c578f84126046add5f0408196557d3640932b812"
+  },
+  {
+   "level": "Q",
+   "version": 15,
+   "utf8Marker": false,
+   "length": 292,
+   "seed": 62,
+   "allMasksSha256": "964d5bab833582846fcae1c2498f269a672ddca15898c5aa86383524beb8599b"
+  },
+  {
+   "level": "Q",
+   "version": 15,
+   "utf8Marker": true,
+   "length": 291,
+   "seed": 222,
+   "allMasksSha256": "6228f2815bb4d0e2a86ce6e000ea9add7fd5e020f269129093bbdf1e25c7e801"
+  },
+  {
+   "level": "Q",
+   "version": 16,
+   "utf8Marker": false,
+   "length": 322,
+   "seed": 66,
+   "allMasksSha256": "1e15076fd33bc071c12b2c44def90fe9e10ebab4f03ef64f4e441ee4170001e4"
+  },
+  {
+   "level": "Q",
+   "version": 16,
+   "utf8Marker": true,
+   "length": 321,
+   "seed": 226,
+   "allMasksSha256": "62619d490cb9288e1f86afa033628714ba977be53b8d6b0b92d78d07bd8ea980"
+  },
+  {
+   "level": "Q",
+   "version": 17,
+   "utf8Marker": false,
+   "length": 364,
+   "seed": 70,
+   "allMasksSha256": "84b88694db04b5bf7a9286fb91f0bdde94f9bec523dd0929fc2385941fd5bc36"
+  },
+  {
+   "level": "Q",
+   "version": 17,
+   "utf8Marker": true,
+   "length": 363,
+   "seed": 230,
+   "allMasksSha256": "be274def0ed1791f912305e02b21067d93bc42c6338e2e98432eeb454f7e3462"
+  },
+  {
+   "level": "Q",
+   "version": 18,
+   "utf8Marker": false,
+   "length": 394,
+   "seed": 74,
+   "allMasksSha256": "7753bf526081b80120e3b76861a5179f2fa1cc1fd6b945f0a87272e2cd0a52de"
+  },
+  {
+   "level": "Q",
+   "version": 18,
+   "utf8Marker": true,
+   "length": 393,
+   "seed": 234,
+   "allMasksSha256": "07d868ac149fb65466d2a854bad60a274f7597a523005b38f30c73f6e84c3c9f"
+  },
+  {
+   "level": "Q",
+   "version": 19,
+   "utf8Marker": false,
+   "length": 442,
+   "seed": 78,
+   "allMasksSha256": "6c0ea539d98176ce2ff77b9ed8bd04dbce7d9d70897fdb216c6e60a36f1749b2"
+  },
+  {
+   "level": "Q",
+   "version": 19,
+   "utf8Marker": true,
+   "length": 441,
+   "seed": 238,
+   "allMasksSha256": "1a28c851f06da92851df13d52f1828791b93d45288ad9e37ac95caa986f0dec7"
+  },
+  {
+   "level": "Q",
+   "version": 20,
+   "utf8Marker": false,
+   "length": 482,
+   "seed": 82,
+   "allMasksSha256": "0cd4cfe792347ea154956a0dca775a6d406e2de75b3d4900bcc82fab2f3b50ea"
+  },
+  {
+   "level": "Q",
+   "version": 20,
+   "utf8Marker": true,
+   "length": 481,
+   "seed": 242,
+   "allMasksSha256": "17d750482a9d719121b11e8467347461f2ef89ca222f654cf5d56d96b2924798"
+  },
+  {
+   "level": "Q",
+   "version": 21,
+   "utf8Marker": false,
+   "length": 509,
+   "seed": 86,
+   "allMasksSha256": "ddf396901029f2bd8ea0950627b9f97d44d7603cc81706660f16c89c3b5569f3"
+  },
+  {
+   "level": "Q",
+   "version": 21,
+   "utf8Marker": true,
+   "length": 508,
+   "seed": 246,
+   "allMasksSha256": "fcd838db24f8eba40cb5d8ae875b059cb5027b2c0e641f1aa8cb514f74e95f1b"
+  },
+  {
+   "level": "Q",
+   "version": 22,
+   "utf8Marker": false,
+   "length": 565,
+   "seed": 90,
+   "allMasksSha256": "5beae959dcf1fe57cd60d1af7c1bb858514bb9e72d6daff0e020a4e3f04db273"
+  },
+  {
+   "level": "Q",
+   "version": 22,
+   "utf8Marker": true,
+   "length": 564,
+   "seed": 250,
+   "allMasksSha256": "ecddd511ab8d337af3340e384d7b1ca0a7f8ab77c1766f695d4b11507d898a2f"
+  },
+  {
+   "level": "Q",
+   "version": 23,
+   "utf8Marker": false,
+   "length": 611,
+   "seed": 94,
+   "allMasksSha256": "ba095973f6de1e40a3d1e5fb13292451554ef603f27b3f149576713a992099f5"
+  },
+  {
+   "level": "Q",
+   "version": 23,
+   "utf8Marker": true,
+   "length": 610,
+   "seed": 254,
+   "allMasksSha256": "270aaf120e8dc8726883ec15dd66170418d36856fb122b771b083ce9ac96971d"
+  },
+  {
+   "level": "Q",
+   "version": 24,
+   "utf8Marker": false,
+   "length": 661,
+   "seed": 98,
+   "allMasksSha256": "9582262e1f6fc12cf065f622b2f637c8a6fdcf7857baa9886ddcbd3bbc44595c"
+  },
+  {
+   "level": "Q",
+   "version": 24,
+   "utf8Marker": true,
+   "length": 660,
+   "seed": 258,
+   "allMasksSha256": "4cd2ea382a66ca6c7a87babfd1d97ca0e0af0f9d88501c03299d9ee9180a0893"
+  },
+  {
+   "level": "Q",
+   "version": 25,
+   "utf8Marker": false,
+   "length": 715,
+   "seed": 102,
+   "allMasksSha256": "77257c59989dbaf02a1fafcad3bfa4507d41b703e953d4f87367012bdc4f6a46"
+  },
+  {
+   "level": "Q",
+   "version": 25,
+   "utf8Marker": true,
+   "length": 714,
+   "seed": 262,
+   "allMasksSha256": "4f7c7dacea09b1638613ec69fc5ada0e5e9405b157cb99f267ba454d9f9e773f"
+  },
+  {
+   "level": "Q",
+   "version": 26,
+   "utf8Marker": false,
+   "length": 751,
+   "seed": 106,
+   "allMasksSha256": "207d3e66bfe70a945c308304be21761257b8abfca38550b156c95aee835e4054"
+  },
+  {
+   "level": "Q",
+   "version": 26,
+   "utf8Marker": true,
+   "length": 750,
+   "seed": 266,
+   "allMasksSha256": "28467d70a66bee2211054b1b34fd1e13a2fde5968880201fd2b6a7393b6b286c"
+  },
+  {
+   "level": "Q",
+   "version": 27,
+   "utf8Marker": false,
+   "length": 805,
+   "seed": 110,
+   "allMasksSha256": "6f8d02606cd1d5dbfc43b50ccc6570da5bac97a9939df468821b30b3d73a3859"
+  },
+  {
+   "level": "Q",
+   "version": 27,
+   "utf8Marker": true,
+   "length": 804,
+   "seed": 270,
+   "allMasksSha256": "cce75e7ed353db2ca82eda17ee9f8fe84951d6021f512106f3a859451bfa00ab"
+  },
+  {
+   "level": "Q",
+   "version": 28,
+   "utf8Marker": false,
+   "length": 868,
+   "seed": 114,
+   "allMasksSha256": "938f454b9d31fede2d3c1490fc06c2d83e638f488728ca6c41087419e06e4a8f"
+  },
+  {
+   "level": "Q",
+   "version": 28,
+   "utf8Marker": true,
+   "length": 867,
+   "seed": 274,
+   "allMasksSha256": "a48d89699c049f9422a457079cebee022165c5c8a3797fa0c9731bc3a445d322"
+  },
+  {
+   "level": "Q",
+   "version": 29,
+   "utf8Marker": false,
+   "length": 908,
+   "seed": 118,
+   "allMasksSha256": "1b20c6d6662d5dcd64adc147ce6e7df3534c2042c21b7b6a80a651313d90343e"
+  },
+  {
+   "level": "Q",
+   "version": 29,
+   "utf8Marker": true,
+   "length": 907,
+   "seed": 278,
+   "allMasksSha256": "901869d8efeccb22629b7cd1594619de26090748a937ad39e549d7301318514a"
+  },
+  {
+   "level": "Q",
+   "version": 30,
+   "utf8Marker": false,
+   "length": 982,
+   "seed": 122,
+   "allMasksSha256": "3948229407cbb518019029c1cd050ddac33077e9c0b8c75e61ac932a4ce85d9b"
+  },
+  {
+   "level": "Q",
+   "version": 30,
+   "utf8Marker": true,
+   "length": 981,
+   "seed": 282,
+   "allMasksSha256": "a6b5ebe6d40cf32a1519dc8016f3ad3dad886fdbef2f40a9b4251bed8d6097b1"
+  },
+  {
+   "level": "Q",
+   "version": 31,
+   "utf8Marker": false,
+   "length": 1030,
+   "seed": 126,
+   "allMasksSha256": "6dd68170e2f5b36a9ffb9fff400ee940d0607461740df60457eff6ec1ca58f1b"
+  },
+  {
+   "level": "Q",
+   "version": 31,
+   "utf8Marker": true,
+   "length": 1029,
+   "seed": 286,
+   "allMasksSha256": "6dd1b91c95e89dad1a7338f35d10d2c65cb061509f8b73f983bde3b85f05bf48"
+  },
+  {
+   "level": "Q",
+   "version": 32,
+   "utf8Marker": false,
+   "length": 1112,
+   "seed": 130,
+   "allMasksSha256": "dbd9f5ea1d7667628d8da4962b42e5854cededa95b6a72489d984b672dbf6a80"
+  },
+  {
+   "level": "Q",
+   "version": 32,
+   "utf8Marker": true,
+   "length": 1111,
+   "seed": 290,
+   "allMasksSha256": "73ac4fd168ae1ae057da864786500a0a6e46cfbf2821317a6a729b5e9bbbe0df"
+  },
+  {
+   "level": "Q",
+   "version": 33,
+   "utf8Marker": false,
+   "length": 1168,
+   "seed": 134,
+   "allMasksSha256": "530d7b65d172d813f529e05d1e72fe0958f6765b87e225493d5a63553cdb7f2f"
+  },
+  {
+   "level": "Q",
+   "version": 33,
+   "utf8Marker": true,
+   "length": 1167,
+   "seed": 294,
+   "allMasksSha256": "89a781b2a24be5fb867fdf6f026ac6da2b2c413af0777832cea1995f2f0e2098"
+  },
+  {
+   "level": "Q",
+   "version": 34,
+   "utf8Marker": false,
+   "length": 1228,
+   "seed": 138,
+   "allMasksSha256": "b26f64440ed87323f7a876d45f6b2002647151a2ffa1f56344141ff1c8eacaac"
+  },
+  {
+   "level": "Q",
+   "version": 34,
+   "utf8Marker": true,
+   "length": 1227,
+   "seed": 298,
+   "allMasksSha256": "3277a1dec29fd2ddc54a0e1cf7d1539e569cdd59f4671417e8f46495cfc547a2"
+  },
+  {
+   "level": "Q",
+   "version": 35,
+   "utf8Marker": false,
+   "length": 1283,
+   "seed": 142,
+   "allMasksSha256": "f0f9d928c8bd9968e56e3a1f81f7f0a8e0bb31e35e2af55b92798610cbf1aa23"
+  },
+  {
+   "level": "Q",
+   "version": 35,
+   "utf8Marker": true,
+   "length": 1282,
+   "seed": 302,
+   "allMasksSha256": "c6d0ed75f870ced3175b03744e4dca8d865e9ce4d79df15dbc32e5904041f8d5"
+  },
+  {
+   "level": "Q",
+   "version": 36,
+   "utf8Marker": false,
+   "length": 1351,
+   "seed": 146,
+   "allMasksSha256": "45f75268f5c28a8aaff105ad76a20eb29b96041506de91d13dfad6404153523d"
+  },
+  {
+   "level": "Q",
+   "version": 36,
+   "utf8Marker": true,
+   "length": 1350,
+   "seed": 306,
+   "allMasksSha256": "52c41e504e411dc9aef51b6c063a4126a282976ac4747813f8a05c93c222e6e8"
+  },
+  {
+   "level": "Q",
+   "version": 37,
+   "utf8Marker": false,
+   "length": 1423,
+   "seed": 150,
+   "allMasksSha256": "35947bba792f6fc124527793eb884638287a434c7a824a55625362c27ba0a5c2"
+  },
+  {
+   "level": "Q",
+   "version": 37,
+   "utf8Marker": true,
+   "length": 1422,
+   "seed": 310,
+   "allMasksSha256": "8e7e8e4f26f038817dbc7afccf56b20ad6a2c5016d9bfb3be717ed30b8b408fa"
+  },
+  {
+   "level": "Q",
+   "version": 38,
+   "utf8Marker": false,
+   "length": 1499,
+   "seed": 154,
+   "allMasksSha256": "5d441d3a94a42ddf21347d1a51f8e3145869c7b98092f512c3c4f1fd5cc232f6"
+  },
+  {
+   "level": "Q",
+   "version": 38,
+   "utf8Marker": true,
+   "length": 1498,
+   "seed": 314,
+   "allMasksSha256": "37198d969e0fb290b9a5308eb880e736bac86ae59bc425aa12909796d5fe6a05"
+  },
+  {
+   "level": "Q",
+   "version": 39,
+   "utf8Marker": false,
+   "length": 1579,
+   "seed": 158,
+   "allMasksSha256": "fc7281e644453c13e6d0c4f4680aca1d8a515ac953aa5d5fbca2aed4bafb0498"
+  },
+  {
+   "level": "Q",
+   "version": 39,
+   "utf8Marker": true,
+   "length": 1578,
+   "seed": 318,
+   "allMasksSha256": "ac6f868724ba38df18046f6a1657c98fbf18fe1a85631550b4fa17fa6a5b3a10"
+  },
+  {
+   "level": "Q",
+   "version": 40,
+   "utf8Marker": false,
+   "length": 1663,
+   "seed": 162,
+   "allMasksSha256": "257671c553120fe0f7386309d99d30c96d31ced327b25e5b6589225c97abbbc5"
+  },
+  {
+   "level": "Q",
+   "version": 40,
+   "utf8Marker": true,
+   "length": 1662,
+   "seed": 322,
+   "allMasksSha256": "897d44896845fa87739a6dc2f23d6d84766888e45d7a03319a6e62927c26ac28"
+  },
+  {
+   "level": "H",
+   "version": 1,
+   "utf8Marker": false,
+   "length": 7,
+   "seed": 7,
+   "allMasksSha256": "f9cf9486f9fee140667529b65eb1ac04a15bb4cff4e8848e31c9f3e2cfe1d85a"
+  },
+  {
+   "level": "H",
+   "version": 1,
+   "utf8Marker": true,
+   "length": 6,
+   "seed": 167,
+   "allMasksSha256": "1229306205ba812b05a24e0c380204427671002115d675a2ab58264685b83762"
+  },
+  {
+   "level": "H",
+   "version": 2,
+   "utf8Marker": false,
+   "length": 14,
+   "seed": 11,
+   "allMasksSha256": "e67b4f3c8dd2a45fa17ed3aa1648fd499ca762a579f34ea6b12e5036b0201cd0"
+  },
+  {
+   "level": "H",
+   "version": 2,
+   "utf8Marker": true,
+   "length": 13,
+   "seed": 171,
+   "allMasksSha256": "29e772034d4bf312c97a4c49f43ebd159b0a292864d76186ec668f610fc1617d"
+  },
+  {
+   "level": "H",
+   "version": 3,
+   "utf8Marker": false,
+   "length": 24,
+   "seed": 15,
+   "allMasksSha256": "6efdb9ad68b751a3f808e5099004762d3e9b50b14c665588aeec9192e1f1f2ce"
+  },
+  {
+   "level": "H",
+   "version": 3,
+   "utf8Marker": true,
+   "length": 23,
+   "seed": 175,
+   "allMasksSha256": "9603abfbd42668a09189410042d14e293e9e3a8657f92b31876f3bbfc762b322"
+  },
+  {
+   "level": "H",
+   "version": 4,
+   "utf8Marker": false,
+   "length": 34,
+   "seed": 19,
+   "allMasksSha256": "8650a74ad75b8a6dccfbd9714adae54b050c57a764ea9db75c890a57c68cb963"
+  },
+  {
+   "level": "H",
+   "version": 4,
+   "utf8Marker": true,
+   "length": 33,
+   "seed": 179,
+   "allMasksSha256": "34d756697a149fcf2310562720794561fa3523779b023f2af4cf047b4989c766"
+  },
+  {
+   "level": "H",
+   "version": 5,
+   "utf8Marker": false,
+   "length": 44,
+   "seed": 23,
+   "allMasksSha256": "bb240efd9f126b74b006851b655fcde34dda2dbdd972a9c313d357b85d813308"
+  },
+  {
+   "level": "H",
+   "version": 5,
+   "utf8Marker": true,
+   "length": 43,
+   "seed": 183,
+   "allMasksSha256": "41922b8215a79a9c0d17624931d9fcbc565ff381d319521584a5f23b79825efd"
+  },
+  {
+   "level": "H",
+   "version": 6,
+   "utf8Marker": false,
+   "length": 58,
+   "seed": 27,
+   "allMasksSha256": "805d9f1287430ecded2da67b819c97107f72628c56e32e7871dba01bd80eeaa3"
+  },
+  {
+   "level": "H",
+   "version": 6,
+   "utf8Marker": true,
+   "length": 57,
+   "seed": 187,
+   "allMasksSha256": "162d0be0cd12abe10d2a1c32835f156fc09b08fa29e801404636f770bedd3d21"
+  },
+  {
+   "level": "H",
+   "version": 7,
+   "utf8Marker": false,
+   "length": 64,
+   "seed": 31,
+   "allMasksSha256": "b80c20e8f24f0f00b4cd2de992970f71c8127c31e19b912c392172ed46d87602"
+  },
+  {
+   "level": "H",
+   "version": 7,
+   "utf8Marker": true,
+   "length": 63,
+   "seed": 191,
+   "allMasksSha256": "1460a0306922e63b1cd620e64a2e8891ba0adf873902e3c3e917e6604f91c0d3"
+  },
+  {
+   "level": "H",
+   "version": 8,
+   "utf8Marker": false,
+   "length": 84,
+   "seed": 35,
+   "allMasksSha256": "074924e7d75c8d626bacfa28ecac4683daa4bba3b4a50716542da724ef014901"
+  },
+  {
+   "level": "H",
+   "version": 8,
+   "utf8Marker": true,
+   "length": 83,
+   "seed": 195,
+   "allMasksSha256": "43d2155b04acaf0978811797ad9f4289991ddcf633d346021fc5abde493b0a3d"
+  },
+  {
+   "level": "H",
+   "version": 9,
+   "utf8Marker": false,
+   "length": 98,
+   "seed": 39,
+   "allMasksSha256": "7cb79006cd335c040c0c8a9fea807ea859a4480ca2faaf4fbef6c558ab3403d0"
+  },
+  {
+   "level": "H",
+   "version": 9,
+   "utf8Marker": true,
+   "length": 97,
+   "seed": 199,
+   "allMasksSha256": "24cba39cd964f1b04617eb2a8cc4770856b2d281e9b55e65b609f7d5036f6425"
+  },
+  {
+   "level": "H",
+   "version": 10,
+   "utf8Marker": false,
+   "length": 119,
+   "seed": 43,
+   "allMasksSha256": "674466123227bb24b0aa6bedff1a755ca79e3281c2f05969e91aa39c3882dd0f"
+  },
+  {
+   "level": "H",
+   "version": 10,
+   "utf8Marker": true,
+   "length": 118,
+   "seed": 203,
+   "allMasksSha256": "4cef7bc7d92b6516a71838701ba4cd69bc56cedba803346a5e03e70800f853e7"
+  },
+  {
+   "level": "H",
+   "version": 11,
+   "utf8Marker": false,
+   "length": 137,
+   "seed": 47,
+   "allMasksSha256": "a17da404ad2112b9d50c33c79547380b96a8609a3d476a88cf19bbe5d61c670b"
+  },
+  {
+   "level": "H",
+   "version": 11,
+   "utf8Marker": true,
+   "length": 136,
+   "seed": 207,
+   "allMasksSha256": "afa8571bfee37a3533fd8b180cc16d7190069d6c63e530f6186c8f8ccc9f4d60"
+  },
+  {
+   "level": "H",
+   "version": 12,
+   "utf8Marker": false,
+   "length": 155,
+   "seed": 51,
+   "allMasksSha256": "8ae780f098d73a06c9b445626af36f0c311d3001a420c1cea90bb0cb6fda5cdb"
+  },
+  {
+   "level": "H",
+   "version": 12,
+   "utf8Marker": true,
+   "length": 154,
+   "seed": 211,
+   "allMasksSha256": "dcd1cc6fc8b8d7ca11cf954ca72536d3597af28ed22b3698b472f1288201aabd"
+  },
+  {
+   "level": "H",
+   "version": 13,
+   "utf8Marker": false,
+   "length": 177,
+   "seed": 55,
+   "allMasksSha256": "8c02dd55be82b1e8f09e6cc8d765cf57227395654405ffb06c660aaca9784553"
+  },
+  {
+   "level": "H",
+   "version": 13,
+   "utf8Marker": true,
+   "length": 176,
+   "seed": 215,
+   "allMasksSha256": "1a9ac0329584539e3db051da1bc66aaf8e80efeede0bd096657640287931f43a"
+  },
+  {
+   "level": "H",
+   "version": 14,
+   "utf8Marker": false,
+   "length": 194,
+   "seed": 59,
+   "allMasksSha256": "7d46c82ef45a2bdc439426cb83589f9bcbe70f84bde7344293fa15a60b9a6a76"
+  },
+  {
+   "level": "H",
+   "version": 14,
+   "utf8Marker": true,
+   "length": 193,
+   "seed": 219,
+   "allMasksSha256": "7c1e09c294d45b2a0f8c992d32e27fdc20321b39cc0c7d96e77dea202dd769e5"
+  },
+  {
+   "level": "H",
+   "version": 15,
+   "utf8Marker": false,
+   "length": 220,
+   "seed": 63,
+   "allMasksSha256": "d994ae5dd314da45acfb2b9303f37661d1e99afabee869f34ad35ff2d02b58b3"
+  },
+  {
+   "level": "H",
+   "version": 15,
+   "utf8Marker": true,
+   "length": 219,
+   "seed": 223,
+   "allMasksSha256": "93cccef3d3b33c50b593d594f242015dc30714f82ffd37d7048ae8a735f1a705"
+  },
+  {
+   "level": "H",
+   "version": 16,
+   "utf8Marker": false,
+   "length": 250,
+   "seed": 67,
+   "allMasksSha256": "7b9616a4500a538ff7469e4d79ba2002e03f74164295344da07ffed16f73ae7f"
+  },
+  {
+   "level": "H",
+   "version": 16,
+   "utf8Marker": true,
+   "length": 249,
+   "seed": 227,
+   "allMasksSha256": "cc116e21e93fb975b6b6b54af8bc9978752ef18723eca9f3402b1b19dce0693f"
+  },
+  {
+   "level": "H",
+   "version": 17,
+   "utf8Marker": false,
+   "length": 280,
+   "seed": 71,
+   "allMasksSha256": "e033440a9bd570e9642b18e9d5d121611436d9dd56cc880370308e333d5370f4"
+  },
+  {
+   "level": "H",
+   "version": 17,
+   "utf8Marker": true,
+   "length": 279,
+   "seed": 231,
+   "allMasksSha256": "d4d05309863b548da86c72ea6746f97fe56597250ae21c1cb563f2d9143cc71e"
+  },
+  {
+   "level": "H",
+   "version": 18,
+   "utf8Marker": false,
+   "length": 310,
+   "seed": 75,
+   "allMasksSha256": "1aa623a475fb05136f8e2ee6a7fc4a14deb49258aa3c37a18795b880706f9277"
+  },
+  {
+   "level": "H",
+   "version": 18,
+   "utf8Marker": true,
+   "length": 309,
+   "seed": 235,
+   "allMasksSha256": "82975faa4f9151568ae50fe11a0e03d00ce976932ab1902846c695345fb566e2"
+  },
+  {
+   "level": "H",
+   "version": 19,
+   "utf8Marker": false,
+   "length": 338,
+   "seed": 79,
+   "allMasksSha256": "aa194b3524a509b6dd7a8a90d16a846e6c0991d403102f791e2e45e4b01d40bd"
+  },
+  {
+   "level": "H",
+   "version": 19,
+   "utf8Marker": true,
+   "length": 337,
+   "seed": 239,
+   "allMasksSha256": "50e6dffe011ff44b9a25b944c0d20a07c45346eb8a4294c85320c715c7074c5c"
+  },
+  {
+   "level": "H",
+   "version": 20,
+   "utf8Marker": false,
+   "length": 382,
+   "seed": 83,
+   "allMasksSha256": "1a01532bc7cf265381d212ba960ef9cb726673e8dfc9790a26a30c60a54feba2"
+  },
+  {
+   "level": "H",
+   "version": 20,
+   "utf8Marker": true,
+   "length": 381,
+   "seed": 243,
+   "allMasksSha256": "558e5555f336c1924b507083fcddc15c4a9d96cb970fcd2e70793af6dbb543c0"
+  },
+  {
+   "level": "H",
+   "version": 21,
+   "utf8Marker": false,
+   "length": 403,
+   "seed": 87,
+   "allMasksSha256": "ae7dc4a76f1369355a5d6df3e8e17dd93112f9226985b562621424956264e5c0"
+  },
+  {
+   "level": "H",
+   "version": 21,
+   "utf8Marker": true,
+   "length": 402,
+   "seed": 247,
+   "allMasksSha256": "da07753ea200f99af3d8449f43391702100824570d5cff2492c26926816f003c"
+  },
+  {
+   "level": "H",
+   "version": 22,
+   "utf8Marker": false,
+   "length": 439,
+   "seed": 91,
+   "allMasksSha256": "871ff9c5f51cabc23106ffa3bdaaed75d55329b6f7ad08210f6bdb9765665c3c"
+  },
+  {
+   "level": "H",
+   "version": 22,
+   "utf8Marker": true,
+   "length": 438,
+   "seed": 251,
+   "allMasksSha256": "2e7e9de4b6194abe6a4d5aa15473e60a51a4f41442c018cec757f07e7df158ec"
+  },
+  {
+   "level": "H",
+   "version": 23,
+   "utf8Marker": false,
+   "length": 461,
+   "seed": 95,
+   "allMasksSha256": "32119481fcad9ff2d3594aa1b3d6b7f156b02e696dfe9b47870b2b0e7d99b5ce"
+  },
+  {
+   "level": "H",
+   "version": 23,
+   "utf8Marker": true,
+   "length": 460,
+   "seed": 255,
+   "allMasksSha256": "1d0d022112ec4ebb99688c8284da3e0cc51a7f98ecc6b9ad823f26c3ad694eb6"
+  },
+  {
+   "level": "H",
+   "version": 24,
+   "utf8Marker": false,
+   "length": 511,
+   "seed": 99,
+   "allMasksSha256": "5a554759a6ee4711f8936feb3d3b64139877cbf0c73aa6d5a95e604bc8709099"
+  },
+  {
+   "level": "H",
+   "version": 24,
+   "utf8Marker": true,
+   "length": 510,
+   "seed": 259,
+   "allMasksSha256": "1d37e2d12bc96dc074bf78bea5a7445f79629b5f6591404b1955258885c6e926"
+  },
+  {
+   "level": "H",
+   "version": 25,
+   "utf8Marker": false,
+   "length": 535,
+   "seed": 103,
+   "allMasksSha256": "edc66036c089749fd0d77b8923bd5f7df94b833133b6b60994793d9eedac32ff"
+  },
+  {
+   "level": "H",
+   "version": 25,
+   "utf8Marker": true,
+   "length": 534,
+   "seed": 263,
+   "allMasksSha256": "09c855189957199dbd822277dfcd1d3598213a2af5bf27fa375e06211c8433d2"
+  },
+  {
+   "level": "H",
+   "version": 26,
+   "utf8Marker": false,
+   "length": 593,
+   "seed": 107,
+   "allMasksSha256": "4bdc44812d9e01eb65459a0a9109d6013c4d0a9ea869ac0516e441bc35102e16"
+  },
+  {
+   "level": "H",
+   "version": 26,
+   "utf8Marker": true,
+   "length": 592,
+   "seed": 267,
+   "allMasksSha256": "f79d45fdebfca1756671b47c95a90ebff283d9053b7b61a35e9695803b79f538"
+  },
+  {
+   "level": "H",
+   "version": 27,
+   "utf8Marker": false,
+   "length": 625,
+   "seed": 111,
+   "allMasksSha256": "ac27a2d3cf5308ba040eaeb5a4408f2e0fb77dfed5d2b26f549636a7ddc17934"
+  },
+  {
+   "level": "H",
+   "version": 27,
+   "utf8Marker": true,
+   "length": 624,
+   "seed": 271,
+   "allMasksSha256": "e73c8a4c5ca30b0320e85338b436ef272b898327d112dc67a08e7ad2fc90cba3"
+  },
+  {
+   "level": "H",
+   "version": 28,
+   "utf8Marker": false,
+   "length": 658,
+   "seed": 115,
+   "allMasksSha256": "1da0de4fd4f7f999e47aca3c993b1c91caf815f151a54e7595cd5314c67b1be7"
+  },
+  {
+   "level": "H",
+   "version": 28,
+   "utf8Marker": true,
+   "length": 657,
+   "seed": 275,
+   "allMasksSha256": "3d4416d3f2d06b7d450d1ca93c1eba376627011ed3d1f106b1c703f429c38ed8"
+  },
+  {
+   "level": "H",
+   "version": 29,
+   "utf8Marker": false,
+   "length": 698,
+   "seed": 119,
+   "allMasksSha256": "4fa28caaf04cd872f0ed39d4cf87391925e6bac33446bc8ef06c6468e4f9b1f4"
+  },
+  {
+   "level": "H",
+   "version": 29,
+   "utf8Marker": true,
+   "length": 697,
+   "seed": 279,
+   "allMasksSha256": "1909845efe1efd9f59b2f7415b6469b92cad62b3f5c9c96b755356cde0d5cd8f"
+  },
+  {
+   "level": "H",
+   "version": 30,
+   "utf8Marker": false,
+   "length": 742,
+   "seed": 123,
+   "allMasksSha256": "85059700f547b139d4b395169a5a6f0c1857dc779731d23f390c415b6c38b763"
+  },
+  {
+   "level": "H",
+   "version": 30,
+   "utf8Marker": true,
+   "length": 741,
+   "seed": 283,
+   "allMasksSha256": "1592a3bc806289a410cc14eea3d2202d9ed9bd0bd7e4e07f6edc1e26cb347ef0"
+  },
+  {
+   "level": "H",
+   "version": 31,
+   "utf8Marker": false,
+   "length": 790,
+   "seed": 127,
+   "allMasksSha256": "bfd45409e60ab20edf8d649973b1a8e215b75f1f59df58ca59188a64d9a7ac76"
+  },
+  {
+   "level": "H",
+   "version": 31,
+   "utf8Marker": true,
+   "length": 789,
+   "seed": 287,
+   "allMasksSha256": "e1695fdec9d5be428f0e09d66831d8db7cf240a00bf1fb2446295950ca82ff2a"
+  },
+  {
+   "level": "H",
+   "version": 32,
+   "utf8Marker": false,
+   "length": 842,
+   "seed": 131,
+   "allMasksSha256": "1701b9fb8266940014c7e786ada974eebb0633648b76c368da83a434d151f209"
+  },
+  {
+   "level": "H",
+   "version": 32,
+   "utf8Marker": true,
+   "length": 841,
+   "seed": 291,
+   "allMasksSha256": "4cdc3fa2aeaaf7d92510106c128c93859217d39a2d0aff6f84beaa7f8fecd31a"
+  },
+  {
+   "level": "H",
+   "version": 33,
+   "utf8Marker": false,
+   "length": 898,
+   "seed": 135,
+   "allMasksSha256": "b456439dafcc6f4cae496858ea0c4be427be9ff01d51f09810648dc6f96c08ca"
+  },
+  {
+   "level": "H",
+   "version": 33,
+   "utf8Marker": true,
+   "length": 897,
+   "seed": 295,
+   "allMasksSha256": "b11989679e09686af4062daed3adc0e0c5dfd569e663e0dab6a9f4d30104424f"
+  },
+  {
+   "level": "H",
+   "version": 34,
+   "utf8Marker": false,
+   "length": 958,
+   "seed": 139,
+   "allMasksSha256": "78090684e7ed622fa4c1288967186dd0e445178f5d61e339c9e4acb8c7cdb670"
+  },
+  {
+   "level": "H",
+   "version": 34,
+   "utf8Marker": true,
+   "length": 957,
+   "seed": 299,
+   "allMasksSha256": "f7cb7b53d7a5dc56ea2fe2ad45471fcf875fd32b1f3478bed5b1921aa7c46a0e"
+  },
+  {
+   "level": "H",
+   "version": 35,
+   "utf8Marker": false,
+   "length": 983,
+   "seed": 143,
+   "allMasksSha256": "c09050766367f36a9e131c409dd8125b2894a0371e3fff4ef8c244d02fa5d4b4"
+  },
+  {
+   "level": "H",
+   "version": 35,
+   "utf8Marker": true,
+   "length": 982,
+   "seed": 303,
+   "allMasksSha256": "9199a3027525848605657ecf713711e4b0755b4ca8c0a5768a37c72eecc747b6"
+  },
+  {
+   "level": "H",
+   "version": 36,
+   "utf8Marker": false,
+   "length": 1051,
+   "seed": 147,
+   "allMasksSha256": "5f0b061e8b675a1909de45e06bf9c7e77c049766bb19acbbb7535e408266a3dc"
+  },
+  {
+   "level": "H",
+   "version": 36,
+   "utf8Marker": true,
+   "length": 1050,
+   "seed": 307,
+   "allMasksSha256": "e6c1a0f7bcaf53e3b57fd9505d8dfb3ce2abcca3f50ab9b31066e372b0b05001"
+  },
+  {
+   "level": "H",
+   "version": 37,
+   "utf8Marker": false,
+   "length": 1093,
+   "seed": 151,
+   "allMasksSha256": "9b2b68a3cffdc0350b111fe64ba9ff006d7b623cbdb21e69bd59c8212c4d4eab"
+  },
+  {
+   "level": "H",
+   "version": 37,
+   "utf8Marker": true,
+   "length": 1092,
+   "seed": 311,
+   "allMasksSha256": "8c6844d717e790928351de7b6a9363eb8d2b3a0714f4a82a30b2da5b06ac1c68"
+  },
+  {
+   "level": "H",
+   "version": 38,
+   "utf8Marker": false,
+   "length": 1139,
+   "seed": 155,
+   "allMasksSha256": "8307f4a602a76693c8f464562658f54feeb6babca74007a57d58a88061806eb4"
+  },
+  {
+   "level": "H",
+   "version": 38,
+   "utf8Marker": true,
+   "length": 1138,
+   "seed": 315,
+   "allMasksSha256": "1987f35e0dcf5655de2810a918e4d749615f68b26b6ececc41d60973fa8865a6"
+  },
+  {
+   "level": "H",
+   "version": 39,
+   "utf8Marker": false,
+   "length": 1219,
+   "seed": 159,
+   "allMasksSha256": "9fbe17334c8364b64270a63afa7b940969205f274e39642bd3a6712672c70299"
+  },
+  {
+   "level": "H",
+   "version": 39,
+   "utf8Marker": true,
+   "length": 1218,
+   "seed": 319,
+   "allMasksSha256": "4b0b78fe6310ffceaaef8a0d75f290da61a80d84d49309952712cf2238c6b1b5"
+  },
+  {
+   "level": "H",
+   "version": 40,
+   "utf8Marker": false,
+   "length": 1273,
+   "seed": 163,
+   "allMasksSha256": "cb5c78b793b9bd2a37fa4d358496e54291f0eefd8aaa7076df724abb7714c19a"
+  },
+  {
+   "level": "H",
+   "version": 40,
+   "utf8Marker": true,
+   "length": 1272,
+   "seed": 323,
+   "allMasksSha256": "c8fe9c672c632641323896733d32b3e7048a57794e2607056ba528faec94e466"
+  }
+ ],
+ "automatic": [
+  {
+   "text": "a",
+   "version": 1,
+   "level": "H",
+   "mask": 6,
+   "sha256": "577ca63c0e7af1409dd093558911dcc17bc7ee71842f0b7d08b1d83e890f66a8"
+  },
+  {
+   "text": "Hi",
+   "version": 1,
+   "level": "H",
+   "mask": 1,
+   "sha256": "61d94d49b663965b53fc58bba59cd439be9df0791de2757dab6313ea6ae641bd"
+  },
+  {
+   "text": "https://example.com/hello",
+   "version": 2,
+   "level": "M",
+   "mask": 6,
+   "sha256": "6a69c545a7af7d172c6cbfcd12fcdbdf762fa1df2b90388a611952b65fcbcdd6"
+  },
+  {
+   "text": "Hello, world!",
+   "version": 1,
+   "level": "M",
+   "mask": 2,
+   "sha256": "60e12c4292e429687bcfde01ea5bbfeb22f28963c13cac92d48e3cbfe60cb21a"
+  },
+  {
+   "text": "漢字",
+   "version": 1,
+   "level": "H",
+   "mask": 7,
+   "sha256": "be393a05e2a84b9bfc5faba2c8a0c431bcb6fa1840eb050dc63d1f2c407f260a"
+  },
+  {
+   "text": "😀",
+   "version": 1,
+   "level": "H",
+   "mask": 2,
+   "sha256": "eac7adbd8bbab97daed3721bb27e76581eb05011c3062e6ff9d61aad6370335c"
+  },
+  {
+   "text": "<script>alert(1)</script>",
+   "version": 2,
+   "level": "M",
+   "mask": 2,
+   "sha256": "cc9deb44be152af7516f4826cbd6c51086e3581117cc9b49dac139c329d11374"
+  },
+  {
+   "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "version": 40,
+   "level": "L",
+   "mask": 0,
+   "sha256": "7ee6f471143d3d3103bc3d587b99b20791dacc4839948ea49bb0e88113fce008"
+  },
+  {
+   "text": "éxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "version": 40,
+   "level": "L",
+   "mask": 0,
+   "sha256": "14e906f09a999c9ca10970e834a999393154165ca660c1a2bf9df6a677f63864"
+  },
+  {
+   "text": "Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé Ünïcödé ",
+   "version": 40,
+   "level": "L",
+   "mask": 2,
+   "sha256": "c37c5db698c0d96256f273746eaa24f355b005ec553f39f1b8b0d407da384c19"
+  },
+  {
+   "text": " \n&\n\nZ\"<\"< <Z:77<\"\"Z/< 7 &\"//\"ZZ  :&/<7/\"\" :\"<Z:a\n \n7 //&/a7Z\na77/7\"/:\"\n\na:/:\n7/&7:&\na\n\n \"\n7<&/Z:\n\":\na&a7/\" \"7\"//a <\"<&:\" a7:\n\n\n/\n&\nZ:7\n/ \n  7 Z:&<:\"\" //Z\" a\n aZZZ<<< 7/& a\" &77:&7< \"7:<:\n\n7Z<aZ// \n\n: //: &&\n/\"7a/ &&a/ Z\"7&<&</\n\" <:\n:a&<a\n7\"<&:\"7Z7&<7 \"<\n<Z\"\"<7Za7 //a \n&Za7</\n:Z\"/\n\n Z::</a&<<7Z\n&//&\n/\n::<<77aZ\"/ aZ&\":&<<\"&\n\nZ< \n/&/a\nZZ&//a&/\n&<< 7<aa\"/\"\n7Za::\na77aZZ7\"Z/&a<\n/aZZ\n\"\n7/7<a7  //aa\"a:&\"Za7&< & a \n///\n:a:\"<\" /Z: /\"//\"&/ /\":&&&Z:<7/Z\"7aZ\"Za<7\"7& 7/7 </<\n\n&< <a:7/a&:<\"/<:a&Za  Z /:<:a\"a:a  aZ &:\"/\"a<// <& \nZ\n/:a  \"7Z:\"\"\n\"Z\"Z\n<Z:/\"\n7\"7&\n\"<a\"&<7ZZZ \" <77\n:///77&< Z\n\"/<a /&\"\"Z\n//&&&a&Z\n<\"\n",
+   "version": 17,
+   "level": "L",
+   "mask": 4,
+   "sha256": "c3af4c5afd988f2860afcbd20d8e7d16f56e6377d890f207c63962030bc0735c"
+  },
+  {
+   "text": "/🇺🇸éжж :ж🇺🇸é\n\n😀😀ж\"7🇺🇸é<<7é😀😀/漢жZ/&&\nZ\"<: \"😀aж€Zé😀漢漢::\n:\n€Z😀 😀ж\"漢\"🇺🇸😀: ZZ7漢/ж:é/ж&🇺🇸 é< a🇺🇸ж漢\n😀€😀ж\"😀é漢😀aa<<a\" Z漢/€Z\"\n7\nжa </\"é\"7/&&<://&😀7&😀\"&Z\"a😀Z/a😀a:éa&漢7ж😀Z<&a&\"€ж7a:€7&жééж😀\"a\"ZaZ",
+   "version": 12,
+   "level": "L",
+   "mask": 2,
+   "sha256": "73ba1ae39484216661e380b726063f9cb30fd91c4eca9876921a5f0b6b9df4c6"
+  },
+  {
+   "text": "7<aaaa:/<\"/\n7a<Z Z<&7aa7\"/Z/\n\"/& :7Z//a\n\"7:& 7<7: \nZ\n\"7Za/ &<& ZZ<&\"\n7\n/<\na:\":/&7 Za<Z<\n&\n aZZZZ:/ <7\n:Za7:a\"7\"aa\"\n/7&<&&:&<<<a:7\na:7&Z:\n<&\" / \n:&\"/Z \na<7&&\na\"&a:\n: /:Za7&Z\n:\n\n/<\na\n\n//&\n/\na7 \"/a\na:&\"/7 \"\n::/\n<::/a& 7&:7 <:: :\"\n</:<77Z &:7a& a\"\n\"&/Z:&:</Z\"/\n\n7Za7\" \"a&/ a:a aZ:&<7\na:\"7<\na/777 \n&7&&\"/7</:\":< ZZ/<7<",
+   "version": 11,
+   "level": "L",
+   "mask": 6,
+   "sha256": "a5d202e8618a6bb17306d35a6dab3f46dfd65d09d38b0212424ec1be6d7aab2b"
+  },
+  {
+   "text": "a&<漢€\"Z\n <é🇺🇸&:/<\n🇺🇸漢\n\n7<7€😀Z\"😀😀/😀漢é:Z/🇺🇸 Z\"7:😀\"€:a\"/🇺🇸🇺🇸ж\"ZaZZZ\n漢7éa&😀漢éa \n🇺🇸ж漢/:a\"&/😀7/<<éZ7&\"éZ😀漢:éa\" 😀aé🇺🇸/\n&Z😀/жé€🇺🇸7\n\"ж/漢&漢< <a€😀é/€7 \"😀漢€\n漢7aaa漢7\"7aaж€ 😀漢a漢7aéaé:a🇺🇸a<7a😀€é\"\n<\n&a7<:Z \n< <é7€a€🇺🇸 €/漢7a漢😀\"😀€\n 7😀€жZ🇺🇸\n/🇺🇸🇺🇸ж🇺🇸жж:/🇺🇸Z\"7<</éZж:&\nZé\n&\nZ\n/é🇺🇸77é<🇺🇸:Z€Z 🇺🇸7\n😀жa€ZZ&ж\n\n 🇺🇸7漢ж€:<aж 漢aжé€\n<&€😀жж:<жa7ж漢&éé\"<:😀漢漢漢/漢ж€\n  😀 🇺🇸&жaé€:€Z/🇺🇸ж:漢</a:Z<//ж€€漢Z\"🇺🇸:<Zéé&:€😀🇺🇸漢жж\"\n&<&/\"é&\n/€\n😀漢漢ж:aa7//ж:7ж&< :😀/&\":漢\n🇺🇸a漢:éZé\n/ 7漢/\"🇺🇸:🇺🇸:\né €\nZ77\n€ <😀:Za😀/🇺🇸€:漢7ж\n::ж7Z a7€漢\n:Z😀\n7éZ€: 漢:aж😀a&/\"\n😀<&a<€🇺🇸Z7777/🇺🇸жa7жé😀漢a€🇺🇸\n漢ж🇺🇸éZ//€<7🇺🇸é<:<€ééééZ/Z€🇺🇸ж🇺🇸:<:a😀漢Zж7&🇺🇸😀<7</a漢  7漢€Zéa€:<🇺🇸漢7ж<<€7Z/🇺🇸:a7&ж:Za😀€\"a\n:a€a\"\n:7\nж€é😀 éж\"🇺🇸\"😀/🇺🇸€🇺🇸Z/<\n\n\"ж/Z€:🇺🇸&7жж/🇺🇸\"/🇺🇸:aé漢&7Z/жa<😀7€&aж🇺🇸&é:a🇺🇸<:Z/é\"&😀€a🇺🇸жa:a<ж&7\":Z7<😀 é/ж€<\"\"/7Z\" :Z<a&&\na/<//漢😀🇺🇸 /ж \n🇺🇸&ж🇺🇸漢é/😀€aZ\"€&<\"/&🇺🇸😀€ éé€/<\"&\"ж€aZ漢漢\"\"\"7 7:€жé漢€<<& <😀漢\nZ/\n😀€/😀😀€a\":€Z漢:\"🇺🇸漢漢€\"aa€/<\"aж\n< ж\"\n\"ZZж<\"\n\":€жZé\n Z:7漢🇺🇸/🇺🇸 &7<🇺🇸😀é// \n&🇺🇸aé😀éa7Z<€ж7漢:\" 😀Z€🇺🇸ZZ€7/aéé<:&7<é\n😀жZ漢€🇺🇸a7\nж&😀😀é\né\"<漢:ж&ж €€ \"\"é:&7&a&漢\n漢:/Z\"7\" /Z😀Z Z/&Z\"€\"ZZ /€Z漢<жa7&\n<:漢🇺🇸€<:жZZ€<€Z€:/🇺🇸Z€&漢a🇺🇸漢漢€7жж€\"🇺🇸éж<&//Zé\n漢7Z\n漢a\"/\n\"🇺🇸\"aa:&7/😀\néa<\né漢😀&&Zé\n€7\"漢🇺🇸ж漢ж漢:жa\"🇺🇸 <éé🇺🇸ж漢🇺🇸漢aa \"\"🇺🇸&é7  /漢😀&aZ:<🇺🇸<:Z🇺🇸€\n€7aaж🇺🇸Zж& : €7€😀:Z Z&€Z€ж:é🇺🇸Z <🇺🇸",
+   "version": 35,
+   "level": "L",
+   "mask": 0,
+   "sha256": "da99d6b8044473fdf3c4333893c9183cc629202d807b6b33428f33d4fa6f5e1a"
+  },
+  {
+   "text": "&/\n \nZ<&\": a\"\na< \"Za<<&a<<:\"/& 7&Z\n7:Z&:/:\n<7\n\" /& 7:7: a a\"Z/\"a/\n <<<<\"a&ZZ<aa<Z7a7\n<a:Z&/\"a&&\n\n/ Z Z&aa\n<\"\"<Z/ \"\n\n\n&< &<\":/7 \na&:::a</<7Z&: <&a 7\"a&ZZ\"aZ&&a<\" 7\"7&< ZZ/\"&:<Z\"&:<:aa:/7\"<<<< :&7< &Z\" 7Z&/ Z :&Z:\n\na<:\"\"//77&/Z:\"& 7/:&7\"a :\"/&&/&7&7\na\"777\n:& <\"&\"<\n&:< :\"\" \n/a\"\"/:\n&7& \"Za<<Z \n/Z&Z&Z:7&: <<:\"a  Za\n7 7 7a\n&Z\na<\n\"\"Z\"\"&\n/::/Z&\na\"/ : \"/\na\"\"\n\n:7\"&a   Z\n Z\"\n/&\"7 /&:7/:<&<a&\"/ Z7<\"&\":a<&&\"Z:Z/ :\"7<&&Z\n7:aZ\n\n 7/:/\n77\"&\n   \na&& \n/:/:7\"7\"a<&\n\":\n/<<a/&a//\"7\n<\n &a<<&a &<a\nZ <:Z  /:Z<  /<//Z:a77\":Z&Z& a<\n7Z&\"7Z&\"&&a7\n:\"a\n&\"&\"a7:Z\nZ/&<<&&\n \"::7a/&aZ\"\n<&Z&Z:\"77:ZZ&\"<\n\"7&::7&:&7<\n:a/:\n7\"&Z\"\"  \"\n\":\na<Z/Z\n&:\n7\n\n\n\n&:/\n\n:7Z</\" :\n\n//Z/Z:<<:\naa&Z//7aa/7 &a:/&7&a/7/\naa<a\n< :Z: /a<a<7/:a::/\"a: Z&7:&Z a/\n\"a:\"\"\n/\n&7 &<\"&  :/7\" /Z&:\n:<a\nZ\n\n:<\n a/<:aZ\"\" Z<:a7Z\na&/& ZZ\n7 <:: Z <:a\"a7<:&:&:a//\n /<:&</& \":/< <&/< <&:a/ 777Z/77\n&&\n:/aZ\n:< \n\nZa&\"<7Z&\"\n/7<&77<a\"a&a</&a\na\"aZ: &/7&a7Z\"Z /\nZa&a\" aa<ZZZ\"&Z7<7/77\"\" ZZ7&:Z\n:&Z:\"\n<Z&<:a aZ:Z7 :\"&7\"\n&<7<<7\"\"7&:aZ::\"& Z\"Z:\":Z\"Z& \" Z< a\n:\"Z77\n\" 7<Z:Z&/ :Z/\"ZZ&:Z77 Z a&\na7Z /:\" //a \" a\n&/7Z :<Z&\n\n < \"<\"<\"\n7///7a\n 7<\"& aZ :\n:\nZ&\"\n7a\"&Za \n/7:/\"7\"\"\"<a a\n&Z7</ &Z&:  \"Z/ a//a:&&:&\n/&\"/7a\n\n\"a :\n</::ZZ7&\n\na: a\"7 \" \"<\n& &\"7Z<7",
+   "version": 24,
+   "level": "L",
+   "mask": 6,
+   "sha256": "6edea316a9219257aef085421cc5701c0ab669380638b184b18a4cdda1f0f2d1"
+  },
+  {
+   "text": "жéa</ж:é/&a漢ж/😀ZaZ<😀🇺🇸/€éжZ<77<🇺🇸<&😀7\n/ 漢 /\n",
+   "version": 5,
+   "level": "M",
+   "mask": 6,
+   "sha256": "c4aeff1fb863536a95ba56418e4540e5caab88f734e9b971c0b6522b01adc8f0"
+  },
+  {
+   "text": ":&&\n:\n<\"\"7\nZZ </&Z/7<<:Z:&&\n:Z\n&a&:::aZ &\" a\"&/:7\"/ZZ",
+   "version": 3,
+   "level": "L",
+   "mask": 7,
+   "sha256": "03254a9b4e0f9a8581a2b281f6e4c0dd9bae41bdd7a8aa01addf2c74d37c1707"
+  },
+  {
+   "text": "a/7  жa/€\"/\n🇺🇸a🇺🇸&€漢€é🇺🇸\"ж🇺🇸€漢7&&</a\"7\"é\n\n/€Z\"/漢\"🇺🇸€😀&7\n a& 😀 🇺🇸😀жééZ7aж7aé é: /😀&🇺🇸é\"🇺🇸€:\"ж:7Z😀:é<Z\n\"🇺🇸7😀Z/€😀<ж<😀a€ж/:éaaa\"\n漢é€/Z€Z😀\n \"漢&a😀🇺🇸漢ж<é:\"\n ж\" 🇺🇸€Z漢7Z:é漢Z/😀€🇺🇸  \"\"a\"<🇺🇸\"\n 😀漢\"a//🇺🇸/é:&€é/:漢😀&<жж\"ж&😀é<ж7 7éa/&\n\"< €7€\né\n🇺🇸aé😀&</\"🇺🇸€🇺🇸:7😀€7& éж<€\n\":ж🇺🇸a\"/&\n<Z€漢 🇺🇸\n7😀aZ:漢a& Z\n<😀a\" :😀:🇺🇸 7 €Z🇺🇸::\"éé /éa\n\"<€🇺🇸😀aZ€ \"😀漢\n7&7🇺🇸😀/éж \"aZ7:\n€:: :&😀é\nжж€/7&a🇺🇸:Zé7\"/😀7::éa€ж&é7жé漢&&Z漢\"Z\"\n漢漢ж\n\" \n \na: €a€<éж ж  🇺🇸7€\n/Z 7\nZ\na漢<\n😀Z: &\"<Z\"Z🇺🇸7\n漢&é&😀7  <😀😀ж\"ééZ Z7& Zжé/7 7</a/🇺🇸Za7:é\na😀 漢<ж😀/&🇺🇸😀漢🇺🇸 ж 7/&:🇺🇸\"ж漢:漢aa\na😀/€aé🇺🇸€€a<😀aa7🇺🇸/é漢\n \n\"🇺🇸ж😀€ж/Z a7&7:7&€€🇺🇸é漢a\nж漢&é&Zé\"&ж:漢&é漢/é :éZ \"é漢é😀漢😀aaé///ж:ж漢🇺🇸&😀🇺🇸<€\n&\"&:a\"7é :aéZж\n\n🇺🇸/7ж7Z7漢/aж€🇺🇸/  <</<Z🇺🇸7€€😀é&漢é€😀a \nжéaж\"&😀7😀😀Z€漢 😀a7🇺🇸&€ <\n漢a// 🇺🇸\"<€: a a😀/\n7😀a:жa<é\"🇺🇸:ж🇺🇸Z Z7/\":éé:/\n€ж <Z7  🇺🇸Z< 漢<\"🇺🇸:🇺🇸€жZZ\"ж\" é:😀жa  жZ<€\n🇺🇸<ж7ж\"ж/&: 7😀\"ж😀🇺🇸😀漢7é\n7\n/& 😀",
+   "version": 28,
+   "level": "L",
+   "mask": 0,
+   "sha256": "e32e4d43fc4fb653624fd139354a50c01d04ca9697e9214f4e0b26e92262ab2e"
+  },
+  {
+   "text": "\n",
+   "version": 1,
+   "level": "H",
+   "mask": 0,
+   "sha256": "3ec5b9757c6e9488918a2821215c7ed82f280d1a4d4fefe5e1f91096391cbdd4"
+  },
+  {
+   "text": "ж😀€€ж漢7€7漢&77😀\" <🇺🇸a€Z😀жaж:<a<ж/€&€Z\na🇺🇸7éé<Z \néж\n🇺🇸ж\"7Z:\"a😀🇺🇸🇺🇸::🇺🇸\"ж/ \n\na\n:7😀éaж€🇺🇸\"/ Zé漢aa\" \"\"/\"::<<é🇺🇸/\nж é€Z\"&:Z7 \": a/:a<€漢€\n:a7ж<Z<€Z\"Z&\n🇺🇸漢 \n€&//жж<ж\nж€€ aa<\n7😀/:🇺🇸7😀/€漢",
+   "version": 12,
+   "level": "L",
+   "mask": 2,
+   "sha256": "c32d48ef546ba37ff43ed232557f3754e9f0e0bcdeddb438106eb464932257e4"
+  },
+  {
+   "text": "a<<<77\"Z\"Z/\naZa\n\n a\"\n&:a/a:7///a\n7\"/\"/7Z7\n/a/\n :\":7:&77 /\"\na&<\nZ<a7/:7&\"a Z<<\"& : Z:a \"7&/\nZ7 Z\nZ&\n \"\":aa:\na <//77\"a &:7a\":<a<Z  /:\"\n7</\"\n&7:\n:&:a  & :<\"/<&<\" aaZ\na/:/\n&:77</\"\n\n/Z\"\"\n\n \nZ7\n:aa&//\n&a\"/:7:\":& && <\"\na7<\"&/:a::7:Z<a7:&:7Za/\"\n&7\n&Z<<Z<:& \n//<7\n a<<\n \"\n\":a7<Za\" a<a&a /\n&Za\"Z&\n\"/7<\"/aa&:\"a< 7<a/&&a\" a\"&<<a// 777aZ\"a\"& 7 \n /&aZ\n</\n:\n:\"a\":\n&< :<a/&/:  \n<Z</& Z\n<:&Z&a Z/7\n\"\na7a&Z<\" 77Z<<:\n\"Z\" a/Z/&\"\n\n/&\"\"7\"&a7\"Z7 a&:<7aZ:: /a&&< :Z :</7:Z7 a7/\" /Z&/<a:\n7\naa<: \n<&77 &\"Z 7\"ZZ\"//:&<a: <::&&::/\n&a<:<\" \n/& a\"\"Z:&&<",
+   "version": 16,
+   "level": "L",
+   "mask": 3,
+   "sha256": "0b0bf1b68655caad2c20d3794746e6896108110912c0f709f99395330af7571b"
+  },
+  {
+   "text": "€aж\n&\n😀aa🇺🇸\":😀a🇺🇸/é\n7😀жa漢🇺🇸€é\"€жa\"\"Z\"a\"ж/漢7 \"Z:\n/&🇺🇸ж漢&\nZ&🇺🇸:жé7漢<€a\n:\nZжж€ééa/\n a:é<🇺🇸a &&&&€/🇺🇸/ZжZ:&ж\n ж\"\n/\n🇺🇸& &Z<:&\" ж漢€a\"🇺🇸 🇺🇸Z\"ж:\"é/\"ж€<漢&7:é漢 a<\n:a\"🇺🇸😀\"77aж😀/€&a🇺🇸Zéa🇺🇸😀ж\n😀Z€/a€Z7Z 漢漢:漢 <漢ж漢\n/<😀a&/&/:€<😀/жé:\n漢Z\na\" //a<🇺🇸é/é\n a\"::漢&ж€&漢&ж7<é7😀<é😀漢\na/a7Z🇺🇸\"🇺🇸7 a<<漢€:a漢:ж€é77&🇺🇸a:€😀😀\nééж🇺🇸:€\"<漢a:Z\n\" /漢a\"😀a🇺🇸\"ZZé /<€€a😀a é:<<жé😀&😀: &ж&Zж€ 7& 😀😀&\néZ&7é \" 7жé😀🇺🇸&a7Z😀7😀&a& 🇺🇸<漢 \né&é:Z<😀€🇺🇸é:漢é€\"\n:漢漢é 7&€漢:жaé😀€🇺🇸漢a/ж😀🇺🇸& é7😀aжaZZж漢: Z\"<77 a\n:/&😀/\"🇺🇸a/&//7🇺🇸Z🇺🇸\n\"€7é/€<:ж\né😀€7aa& \n7a ж7€/ж🇺🇸:🇺🇸漢€</\n🇺🇸\"7€77жж\":<🇺🇸\n漢Z😀 €é🇺🇸aéé//\"\n😀a</\"🇺🇸&//€🇺🇸漢Z:Za😀é€/éZ:ж🇺🇸/漢漢:\nZ&/:7:ж😀漢 漢&Z<😀:/ж\n<<\"::🇺🇸<🇺🇸Zé7😀漢a &7Z🇺🇸🇺🇸 漢🇺🇸<ZZ漢<жé<:&\né/a7🇺🇸<€\"Z::\"\"Z😀\na<<a\"\"&a€/🇺🇸:\"a🇺🇸🇺🇸a:€/ж\"  7ж::🇺🇸\n/\" Zжa/漢€ZZж77 Z\":\nж🇺🇸&🇺🇸  :жa🇺🇸\" /a\"<a/🇺🇸7🇺🇸жé\"Z\"7漢Z\"Z7aéaZéZ:€ Z🇺🇸\n漢\"<a:€:🇺🇸a漢::éж7é<😀<😀😀/:&ZZ€🇺🇸&ж\" 漢漢漢 ::🇺🇸<7:😀<<<&<&漢/&🇺🇸\n😀 aé&ж&жa/7&&ж&🇺🇸Z \na€😀/ \"\"漢<\"€🇺🇸<a::\"жZ/\"😀é/ a\n7:a<:Z 漢\n:漢Z&7€a & 😀ж/€/<é/<7😀€&漢\"😀\":<7🇺🇸😀Z\n7€🇺🇸😀€\n&</:🇺🇸 <<🇺🇸😀:ж€:😀漢\n😀€/<漢<\nжZ😀7\"😀🇺🇸& ZZ Z€//🇺🇸漢🇺🇸жé😀\"/:\"a/жж\"\né \"🇺🇸漢😀\né\nZa/😀 <漢漢<\"😀é 漢\"\"7é🇺🇸 /7😀é😀\n&\"ж \n漢ж<:é🇺🇸€ \n:aжé漢<&/🇺🇸🇺🇸😀€🇺🇸€:<€: Z😀漢\n <7:漢<ж\"😀é\nZ /:漢 \"::🇺🇸7€😀:/жж//7😀Z🇺🇸/7ж🇺🇸&aé😀жé漢🇺🇸aZ\"漢7🇺🇸Z<&ж\"a😀€<😀<a/a</< aa&<€€&Z€&// a7éé漢7<😀/😀\nж\"a😀 😀/Z漢漢😀éa€😀Z🇺🇸a7",
+   "version": 35,
+   "level": "L",
+   "mask": 0,
+   "sha256": "c4e378a2c9e27362e0255b94816b05889a65f4ddf6e5e43569c24fc90f6e0703"
+  },
+  {
+   "text": "&<&:Za7Za7ZZ&\nZ\"&7aZ7<&a:\"7a Z/\n7Z\"\"a\"/a77\"\n7a a&Z<Z&\n7<&&<&a&Z&:&7  /7<Z\n7  Z7\"&//Z\"<:a\"/a: \n<<Z77:a&::\"Za<\nZ7:<\n a&7 7:<7\nZ&a7:Z:< Z\n \"&/7\"aZ \nZ\"ZZ/&Z\" 7 <7\n &\n/7&:&\"&Za: /<Z&\"\"\"7Z&\"\n a/<\"& /\n\n&\n&\n<a&a\"</Z:&\na: <\"Z/:/a&\"\n<7 a/Z<\n &\nZa</\n \":/Z& \":&/&<:Z /:&:a/:7Z&Z&:77<Z/< \n7a&/a\n&&7:aZ&\n  &ZZZ:<Z: :< \"\" &Z7 7<\"a7ZZaZ /7\n \"Z\" :aa:7& a/ 77<:/& <\"aZ\n:/ \n:: 7\"//\n\"&<//7 &7&7//<& \"a&7a\":7<a\"a<a<< \n\n\"\n 7&\"77Z/\"Zaa\"a\"\n&\n\n&&:<:\n  :</ 7: /:\"7\n\"\"\"/Z/Z7:\"<a\n\"Z7 7\":<\"a\"\n\n: </7\"&< <Z<Z\n\n\na:\"Z&<& \"<Z\naZ77Z:a/:< /&7<Z\"\"\n:/<:Z/  &&\na:aZ<a<  Z\"<a",
+   "version": 16,
+   "level": "L",
+   "mask": 3,
+   "sha256": "1a987b5a9783f43a014603a5ea3b0bc910ff4e73abfe9ac522df6ac1300800a1"
+  },
+  {
+   "text": "\":漢\"😀 7:/Z/Z7\":<:\"7€éé:😀é漢: 😀<<ж <\na://&éжa&Z\n:🇺🇸</&aZZa\nZ:жZ::Z/\naZ7<😀:\n<7\nZé& <&Z😀 é€/漢/a 🇺🇸Zж: /Z < :жé🇺🇸€€漢 é<Z\n/éZé\":<7/a/<a\n7€é€éa<\n€a:😀é🇺🇸жé&&7/ a 😀\"ж漢:7\"a \n😀\na7😀 😀\n \n\n😀€<漢é\"&aZ😀&🇺🇸7é&7<éé< a😀🇺🇸🇺🇸€Z€aZ/&:\nжé€漢😀7🇺🇸€éж7aжZééa<ж:😀😀Z&\"a€: \"漢é🇺🇸ж<漢ж :ж7a<€Z//a\" \"/ a\néж7/\"a \"😀\n\n\"漢😀<&🇺🇸a🇺🇸Z€ ж:7:&<77 :<é7 ж<77\n \n🇺🇸aéZ::/&Z/€&😀ж //\"€:漢:Za \"\n漢7\n:€aa漢é漢€\"Z 🇺🇸</é7/é€é:€🇺🇸\n/\"aZ\n<7\n:ж€é77é/:ж//漢€7/ж\"\n 7\n€  &é漢漢:aaé\n/ ://ж:😀Z//\n& <\n7</€🇺🇸\né😀&ж:€&漢&€ж\"a\"é😀\n漢a漢🇺🇸🇺🇸7é漢<7\"\"</<€Z😀😀7&a🇺🇸&Z\n&Z€\" 🇺🇸🇺🇸 漢€漢жé\n<\n/\n\n </:&aé\na<漢Z\"7 ж/a漢:/😀🇺🇸\na&<a漢😀a<\n😀é<a<\"漢€a\"\"<漢/é:😀€ \"Z<\"é😀ж7\"7a7\"漢::🇺🇸🇺🇸a🇺🇸<:7😀&/Z€🇺🇸漢\n<\"€ 😀\n/a🇺🇸<ж🇺🇸😀漢 /漢/€<漢&€/\"a Zé漢<€:<🇺🇸 Z/\n  \"Z\nZ🇺🇸🇺🇸:<\"€€😀\"77\"/\"\"\n:<漢\"7: \" 😀:Z aéaaZ<🇺🇸\n\":😀\n:7漢&🇺🇸\n/ж\"Zж: 🇺🇸7&/漢&Zé7:<&77€漢🇺🇸&7é77< \n😀 && \n:Z7Za/ж😀漢&&:ж🇺🇸ж€é a<a€\"😀\"\" é😀漢:& \n漢/7\n&\n\"a€a\n/漢Z漢漢 漢ж&/🇺🇸😀&\"漢 \n&a:漢🇺🇸///€&😀€🇺🇸 /€é漢Z😀<\n:\n7& &😀é   €🇺🇸 漢\n€ \n:7😀😀7€Zéé<漢é:\n🇺🇸::漢\n:a漢ж&é <Z&\n漢<7漢a漢€\nж😀€a <:ééж::🇺🇸 a🇺🇸é\"漢\n漢\nж\n7&7😀\nZ:\"&é😀ж<é<😀\n\"\na&\né<漢\"77<漢 /жé< €\n<\"/\"\n€é漢a 漢жé\"& 🇺🇸& a😀ж\"</é::\"<\n\"<ж€🇺🇸🇺🇸😀\"\n🇺🇸ééa🇺🇸\"Z:& жZ€&ж/🇺🇸🇺🇸é\n\n&漢€&漢&🇺🇸\"7/жж🇺🇸7&< Zж€🇺🇸\"a😀🇺🇸€ж:aaa😀7&<漢🇺🇸 \":🇺🇸<77é€🇺🇸\"&/\n漢ééa\n& 😀 /&7ж \"😀& Zéé //жa<🇺🇸漢 жé:/\n€<жé\"🇺🇸a€ж\"a\na€漢:Zж\n\"漢漢éж\naжZ é<漢&<7🇺🇸€🇺🇸:🇺🇸<<7éж\n€🇺🇸 🇺🇸ж\"ж:</ €\"é&7漢Z漢漢/<:漢/€/漢🇺🇸/77😀漢漢 /Z:<aZ&<🇺🇸漢/🇺🇸a/é🇺🇸<€Z:€€:🇺🇸😀🇺🇸:\"é€<  ж€😀/\néaé/&€ € Z:: :/漢\"ж🇺🇸/漢&&Z&/</ж7漢é€🇺🇸/a€🇺🇸&漢<ж &😀\"😀a😀€&\n/ €漢🇺🇸:🇺🇸漢\na/ \"\naé😀é漢ж<€😀 😀:\"7ж:é漢漢ж 😀   \"😀&/<< Z/Za🇺🇸€漢::éé\n\n\n/<a\"€ \"🇺🇸ж🇺🇸😀a/😀€😀жa\n\" ZZ7\"a🇺🇸漢&<aжжZ",
+   "version": 38,
+   "level": "L",
+   "mask": 0,
+   "sha256": "1bb5d3469a5569b508f190ce51875d6735a78338282a191432b26a3cf680a1b5"
+  },
+  {
+   "text": ":Z/7:&/  Z &:aa&<:/ 7/ a<a: ZZa<a7<:/a&<&77/\"7a\nZ\"7a<<:\"/&a /<a \"7Z&&a7<::7/\na://&\"&\"&\nZZ\n:Z/ZZZ\na\"&:Z\na/\na:<",
+   "version": 6,
+   "level": "L",
+   "mask": 4,
+   "sha256": "6854a6587c4395b7b77104b7523ec87949bcb65cc7e8fe072dfa740dec86d341"
+  },
+  {
+   "text": "漢é😀&漢Z&ж€<😀\n7<€\n😀a\n\"77🇺🇸a😀\"&漢:7aa</🇺🇸 ж<é\n:77 :漢::€&漢€жa€é<Z:<жé🇺🇸:😀&\n漢漢 🇺🇸ж🇺🇸 é\"7€ж<&é</Z€\":é€/😀<🇺🇸😀7\nZ€::漢<Z:<🇺🇸 &🇺🇸&&é\"7:😀😀\n\"<&漢\"😀:\"\": //🇺🇸a🇺🇸/ж<\n<\n\"😀ж7\n😀😀€/жaж<a/漢\":&<😀 😀<ж &/жZZ&7é7a😀€&🇺🇸:&😀ж:\"漢::7🇺🇸Z 漢77ж/<🇺🇸/\"::<Zé🇺🇸é7&€ ж&\"é 😀\"é:漢漢7漢漢€7Z<<\n:a\n🇺🇸\"é漢7😀€🇺🇸\n7Z\n <🇺🇸\"a7é😀éж:&é7\né漢7a7😀漢a< 漢a漢é\nж\"& 😀aaж€😀Za😀€:\n€漢\"7\"€Z€/🇺🇸漢<\n\n7é🇺🇸ж🇺🇸🇺🇸&ж 7<<<😀🇺🇸ж:&a7:ж ж🇺🇸Z🇺🇸🇺🇸<&😀/é\"😀a7<ж🇺🇸€\"жa🇺🇸 7&&a&😀\naZaa/ж/€aZж🇺🇸7/漢漢жa🇺🇸//  €7€</aжж:\n7\"Z7Z😀漢 Z€7:<:\n:\n\n<<:€/€😀< a&😀/🇺🇸漢\n a7😀😀&&\n\"<::é\n€€&\"\"é😀€🇺🇸a\nZ /漢:Z€🇺🇸é< Z\"a/€\nZa🇺🇸 \n €🇺🇸/<é &a\"a:😀漢\"🇺🇸漢🇺🇸<ZaZж:: Z 7</🇺🇸<\n😀:🇺🇸\"&é7a\na&a🇺🇸\n жé漢漢7😀a😀aж7/7😀/7😀漢\naZ/\"ж : €&/😀漢\n/:жé&/€\" 7\na😀a漢a\n漢a€</<aж€\"Za\néZ漢a&🇺🇸7🇺🇸ж\nж\n😀ж漢7\"a/\n/Z&aж\né&7ж7/<\"a/:7a<é🇺🇸<\n🇺🇸ж😀éé\n€😀77😀🇺🇸/:Z &\n\":🇺🇸€漢: <a/a😀&aZ\"é😀🇺🇸:\"&ж7:/:🇺🇸&🇺🇸漢🇺🇸/ж🇺🇸\"ж:Z77\"漢/:🇺🇸 ж\n 漢ж 😀Z<ж😀€\n7Z:\n🇺🇸:é<Z 7<7<€& /😀\"/é漢:é€7😀🇺🇸Z<漢 😀\"7:é ж😀\"é😀😀 a\"€Z/:ж漢€:::7<\n\n/<Z\naé7<<🇺🇸<7<\nж<\"<",
+   "version": 29,
+   "level": "L",
+   "mask": 0,
+   "sha256": "2696eaa678de8245c94c11f75d5753b98a6f295c978e1bcf19451bcfcad91538"
+  },
+  {
+   "text": "\n7\n</Z\n&\"/&7a&a::\"< 7\":\" <a:ZZ/<aa:\"/<: \na<&\n &&\"a/Z&7\"&a7<&Z&7//<a\nZ&Z\"\n/7Za&:/:77<<<a:7a<<Za7</<&/&\"Z\n77:\"/Z:& ",
+   "version": 6,
+   "level": "L",
+   "mask": 2,
+   "sha256": "2696bf2c907d8c4f3f643dca072cf78d5df81ff3067fdd5384ed99df86fbb52e"
+  },
+  {
+   "text": "&&ж/<🇺🇸/€",
+   "version": 2,
+   "level": "Q",
+   "mask": 0,
+   "sha256": "43adf524fb4cab5a555a5ded6b54ca799f27bb48e1d3d944010e4c541aedae3b"
+  },
+  {
+   "text": "7:7&\"",
+   "version": 1,
+   "level": "H",
+   "mask": 3,
+   "sha256": "8f86a6a213c25a2c2f069f3f9e635cf0ab6f630acf28fb48c53b6bcf47230bfa"
+  },
+  {
+   "text": "😀/:漢😀🇺🇸7:😀7 漢 éa€🇺🇸7:Z&<\n a/éж&7 €Z é\n:7:&é/🇺🇸🇺🇸漢🇺🇸&7:&€漢Zж\"🇺🇸a/7&&😀a€é€&🇺🇸/:😀:жaé😀Z€ж:7\"<:\"ж漢&🇺🇸 漢/ж\"Z漢🇺🇸<\"é€Zж漢éZ<\" ж漢&a€aé🇺🇸Zé\nZéZ\n🇺🇸a: &€😀:<€\"🇺🇸éZ/🇺🇸😀a 漢\"a😀& :€//\n/Z\"🇺🇸é&€/é a😀éé\na\n <:a\n 漢ж&:&\"7 🇺🇸é😀ж/7<:&😀<€漢&漢\"ж\":7<🇺🇸é漢<é漢aж\n7漢<Z&&&€a /漢漢a\n7ж&🇺🇸7🇺🇸&</€漢\"ж:€7//é€",
+   "version": 15,
+   "level": "L",
+   "mask": 0,
+   "sha256": "d4d560c6cfbc42fbcc20aba00d5458f473722f4444519961a67942137e09115d"
+  },
+  {
+   "text": "Z<aaZ\"aZaZ/\"a  7 \"< \nZ/:\nZaa<<\"\"a<<<\n\"//  7 \n\"a::aZ\naZ/\"&\"\na7&a<\"<\"a7Z:/&a</aZa\nZ7/\n\na/<Z\"/::<\nZaZ7/Z/<&: :://7&\naaZ\"Z a:7/a a/&\":Z\"&\n 7:&a\"&/7\"<&a7<\n:a&:Z&<Z\"< &7Z\n<\n\n:<:/\"<\nZ7/\"<\n7\nZ /\"<\n//7&&<:a&  7:\"7\na: :< \n    Z:&Z<Z\n&\n&\n:Z\"\na:Za&Z:a&\n\n\"< :\" /&\n<&\n<//a& & /<7:<7Z7  :7:\n a\"\n\"a:7 \"/\"\"\n:\"\"/a Za\" a/&:7&&Za&&Za&Z/\"&:\"\n\n: a Za :\"Z/Za\nZ&\n\n::::\na\"\n7/7Za /a&&:/&\"7a7</\n/7 aa &a&\":  <Z77/\":a&\"/ Z 7\"\"/<&:/<\n&777:// /&:\"\"&\"\"7 :7aZ\n<7\n</a& &/7  /<7\"\n&/:7&\"\"ZZ &a\n\n:7\" aZ\n\nZ<\n:\n a\"Z\" 7Z7&/&:aa<: Z::/a\nZ :a\" & \n77a\"7/:a<Z:<aZ&\"/ a\"a<<<Z\"a &Za /\n\"Za </ZZ&/7\n&/<<: a:7\"<\"/:\"\nZ\n<\"\n&Z7<\"  a\n7\"</ \n7/7</:Z\"Z\"a&7<Z:/</::&/7:</:::<\"<\n\" /Z&Z7:Zaa<\" ZZ7Za\"&\n\n \nZ\n/<<7&:\"/\"&/:\n& :aa\"\nZ&\"7\n77: &<7:a\n//&a/<a/Z7&<///7\"</:<\n //:Z\n7&/\n<:<\"7Z\"/<77&\"<: & \n\nZ  7Z\n\"<Z&/7\": &\"Z7/a<//\n<\"\na &\"//Z&:</:<:/a\n\" Z:a 7a&77&<Z& Za\n \n7ZZ:Z<7\n7/  a  /\" /< :Z< <\n & \"/a&Z<< &Z Z//a\"/\n /:\"&\n< \n/7/Z:Z7Z/Z Z:aZ& \"\n/&\"a \"777<:\"/\na7Z\n<aZ \"a/7: 7\n\" Za<Z//:<<<Z/7&:/Z</aZa/<a7:/\"\"Z/\":\"/7a777\"\n7<  a\"a::&7/\"/ <a\nZ:Z\"7<a\"a:<<\" 7&ZZ  a< Z\n\n& a :/ aZ\n:Z &Z\n<\n:77< 7&\n \n\"<&:\n\"Z7&\n://a\n7/ 7aa&7\n Z/\n7\"<:<\n\nZ<<& \n\n7:/&7\n\" a7a7\" &  aa&a \"a:ZZ7/\"&a<\"Z aaa//a/7Z\"&Z<:&\n\n/\n7\n7&\n:\" aa:<:/ a/7ZZ /Z\":\"\n\n:  &\"&a\"</\"<\":7 a a<:\" / /&7::/7< a\n \"\n<& /:&< 7<\"\"7&& /:/aa:\" &&Z Z/&& Z\n:&: Z&a /\"77&Z:\"a&7<aZ\n&<Z \n:\n\na&a\"Z \n/\":&Z Z\n&<&& a<\n:Z/&\"&\n/\n\n::/Z7 &\"\"\nZ/a\n&: a\n",
+   "version": 26,
+   "level": "L",
+   "mask": 6,
+   "sha256": "3624d90600652f5ac957690b4df5fd7ef95c2aeaaa2e11acfb88409829148055"
+  },
+  {
+   "text": ":",
+   "version": 1,
+   "level": "H",
+   "mask": 0,
+   "sha256": "920fc1d674c4cae048cbc4b1060ce8e4923ddf8abb47a63e3ea5542f702c728e"
+  },
+  {
+   "text": "\"",
+   "version": 1,
+   "level": "H",
+   "mask": 0,
+   "sha256": "106957de2e659925e6c93076f91bf4be89c905b709e4b8fb5da58ac71c53c8f7"
+  },
+  {
+   "text": "€漢a\n a\n</aж7:🇺🇸\n7",
+   "version": 2,
+   "level": "L",
+   "mask": 2,
+   "sha256": "442652bd832e41ce5fe3fd65fc62544ed34ac0973d3cfa6e2efeffde09e0cab7"
+  },
+  {
+   "text": ":&/7:  /<\" <Z: \"/ Za\"Z7\n/:Z/ :77& <:& \n\"a<7&:\"\"<<\"7<7:&Z<7\"  \":/Z //:7\na:<\"&\" \n77:Z :\"7:\"\n::aZ \n<<< a&Z\"7<\"\"&<\n/&a7\n<\"Z/ Z&\n<Z<a&<:7/7&\"\":\n&\n/\nZ:\n/7/a7aa7<::a\nZ</<\n \"/Za&\n7:7<\n&Z&7/ Z Z777 7\"::/\n \n<a\na: 7\n7a\n7Za\n<7\"\"<\nZ :\n/ :a 7/\n\"77& &/7ZaZ\n Z7/ZZ7&a\n&&a 7a7Z\"Z\"a7\"\n\n\n::::a: &:\"\"</:\"\"7\n  &<7&< /&/::Za:7 Z/&a\n\"7:a& <<7Z &<7 a :a<:a7& <&\"&\"Z<7 <Z/Z//\"&&\"a 7:a \n\"<Z <7<Z7:7Z\":/\"\nZ77&/:&Z& / &Z&:</a/\"<aZ&7a\n\"Z\n:7\"/ &\"7 :&&&//:ZZ7  a Z/&a&7\na:a&/ \"a/a\"77&\"7/ &\"7::&\n<:Z\"/\nZ</\na\n77\n:7:<//&/Z<&7:<Z77&Z\"/&7\"&a\n\":\"\n77:<\"7&&7a//  &\n/ /:&Z7:a\"/::aa<<\"a\"aa\n\n\"\nZ\": </\" \nZ Z: \n7a <:&\"<\"aZ\"\"Z/:/a&\"/\nZa&&7<&a\"Z\n\"  ::\":7<\":7/\"Z\n\" a:Z&a 7< Z&7Z7//  & /\n\n:Z\n/: &Z\n7//a::7&<\"\naZ/Z&:Z /\n\"\n\"\"/\n\"\n/a\"7/  7/\"7<\nZZZ /a/7 :/a< <&<<7Z<a:\"&\n  \"\n7/ 7\"\na<&:\na//:a <Z\"\nZ::: 7a\"a:<\n\n7/Za\nZ\n7: : 7//:Zaa/:&&Z/\nZ&/\n7\n\n&&<aa\"a 7 <: Za\n\n::&a  \n\"\"7:\na&\":<Z<<<a<:\"\"7<\"Z//\n/\"<7&<Za\n77:\na7Za<aa<<:<:<7&/ZZ&\"Z/\"\"& :/7a &Z  \":  : 7&\"aa7</aa& /\"Z7<Z7:<\"7&:\na< Z7< a7 \nZZ\n\"<Z:a/7/7a&&</Z7 \n &<a7: \"\"<:7 :\"\"a7<Z aZ\n \naZ<\n&/\"/Z\"<\n\nZ7\" a<\": <<Z\"/<Z\"\" <\n\"77</\"/Z7\n/7:\n/7\"a::: aa/a::a\":\n&/:<7\"\n&&a<aa\"\na\n\nZ&Z\nZ 7/:7<\n/Z  <7/<&\na \na\n\"/aZZ \naZ\n\n7\n7  \"/Z&Za<7<a& <:a:\"\"\n7ZZ/ \"\nZ\"\"\n&\na\"\"< :a\":7a/:Za<\" \"Z<<<\"/&a Z\n\":<&<:&\n \n\"Z /&aZ\n\n&aZ\"\nZ<\na\n<:Z\"\na </Z Z:\" &</ZZ&:& /\nZ<<\"/a7 :a<Z: Z<\n   \n7Z\n<\n<a:< \n\"a </7aa\n a&&&aZ\"Z<:\naa7/7<Z<\"<\n\n :& <<a \n7/\"Z::<ZaZ7/\n/\"\":<\nZ\n\":Z7/ &  <&/&&\"\n\" 7 \"Z::/7\n7:/&::&<a<&&/\n7Z/aZZ& &/ZZ\n\n / /\nZ:/:&& \"&  <:</<&\" ",
+   "version": 27,
+   "level": "L",
+   "mask": 3,
+   "sha256": "2f93f258364a4a827f0aec020198b5307a568cfb5aae89da3982dd1b0a50fa18"
+  },
+  {
+   "text": ":/<&😀\"😀жZZ7:ZZ🇺🇸\n/<€漢€漢 é\"<\"&€\na😀a\"7é😀 \"\n  \"ж//Z<\nZ🇺🇸< 漢<\"🇺🇸</7€/aé é/:/:a 🇺🇸/\n🇺🇸Zaé€\"éa&&\"🇺🇸  <7a<🇺🇸<ééж漢Z \"é漢7:ж&€7",
+   "version": 9,
+   "level": "L",
+   "mask": 0,
+   "sha256": "704a17efdb25f91915c3c4c4cd094c769659a483f39b07957f609308f2472404"
+  },
+  {
+   "text": "7\n</\na  \" <<\n7:aa\"/7a/:/Z\"7 &a&Z:Z\"7&/Z/:\"a\n\"<\n7\"\n\nZ 7/<Z\"/7&::\n7</\n&&7\n\"&// \"& 7<:/<  :&/  //: : ::/&aZ< /7\"Z:\n<&a\nZ\n /\n<& :<&a\n\n<Z/7\n7::\"&Z7\"Z\"7/aZ:&a: a\na&\"&ZaZ:/Z7aZ<Z/<a&Z:7 <a \"\"\":aa\"\"<:/&\"/aa/  a&ZZ /:Za\n\n:a:</<Z\"&:a/&<<&aaa\n:aa<&7Za\n7\"7\"&\"7&\"// : : :a/a&7/Z<Z& &7a<&aZ : &/Z  /:::7\n&\"<\"<\n&7Z&:a&\"& Za::& \n7 \n\":&&aZaa/&<\n7\na/77a</<a/:\n&&\n:\na7//:<7\"\n:ZaZ7Z &a/&\n&/ &\"&<7Z:&7a77ZZ&Za7&:\n&<</\n\n\"\n7\n:7Z&< &:/a<7a&::& \"a<\" ::aZ\"</&Z/:  \"\n/\n/7 7\"\n::<\"\n a Z/7/ \n <aa<\n\"7<&aZ 7\"7 7&a\n</a&\"\n&\n<\"<//7:Z&Z/7:/Z:& /7\n <7a Z/7Z\n &\n: 7",
+   "version": 16,
+   "level": "L",
+   "mask": 7,
+   "sha256": "5a510f107879f68e36f6659695dc9f4349150903c937d61da7a60db5fbe5a852"
+  },
+  {
+   "text": ":é   7😀éZ\n\":€€é:&&<7/://& /ж漢Z:😀\"🇺🇸😀ж /漢a🇺🇸:🇺🇸\n🇺🇸7Z🇺🇸漢\"€€жa\n7 ж7 жé🇺🇸\n< \n\n\n😀7\n<😀€ж😀漢<a\n漢🇺🇸\"Z🇺🇸Zж 🇺🇸жж\nZ€&😀7😀é€a< жж<жa🇺🇸7\"7/ 漢😀😀",
+   "version": 10,
+   "level": "L",
+   "mask": 0,
+   "sha256": "175463129bfc5487dd620de520040a5982c771927211f1e06830244c92570054"
+  },
+  {
+   "text": "&/\"/ \"&:/7a:\"Z<\n\na/ a/a :<:Z&:77&Z&a\"&:  \na\"\" \"/&a\"<< /:<aaa\na\":\n  aa\"\n\n7a\"&\"aa\"7&&\n:7\"/::<\nZ<<</ :<\"7  /\n /a7<a&\"\n\" 7Z\"7\" 7:a\n &/a/<<::&&\n<:/:<\na<&ZZ///7/&</Z\": /Z\"\n77/:/<<&/&<Z/a:\"7& :<\": :\n&:<:\n/77<a\" 7&aZ:/::::\"\"<a/a&\"/  a/\n\"\"<7a:<aZ:a7&\":\n\naa\"7\"</77aZ/7a\"aZZ<<:\":\" /<\"Z<</7\"<aa\naa:/\" Z/&7/\n7\"7&a<  &7 <<a&<Z& /\na\"<&\n::<a<:<\"/\" \"Z<7\nZ \n\" 7:<\n/\n\n\n/<: 7&&a\naa\"<aa7: \"/7\n&7</\" Z:a\"\n aaa\nZ<\"<\"\"\"a&:Z: 7&Z7/&a\":\"<&&\"\"&a & <a : \n\"/&</&//a/&7777\"/ \n&7ZZ<Z\": :Z/ a:aaa\"a:7&:\"&<a7\"aZ//7<\n:\"<\n\":7\n&Z\n7&7&\"a a&/Z\"Z&aZZ\n:\"\" &&\"&77a\n\"/:\" a\"a7Z<</: a&ZZ &&/&/:<  &&7\":ZaZ:\" /Z&<7/ \n<<\"/Z/a\"aa::<7\n Z<\"/:a&ZZ:& &7/:\n </\n/& &7/a<a</\n<<\"\n//:\" <a/a\n\n\"\"&/:/77/ /7a:a// &a:<\"/ :&a7 :7aa7:aZZ7Z&7 \nZ7\n/:7Z <\n/ :\n &&a&<:a\"\"Z \"7:& \n: &a:Z\"</\na\n/ <\"Z&&\n/\"7</aaa:7&<ZZ::\"& aZ\n\n \n<&<:::\n \"<\"\"\"Z:a/a7\n/:a/  <&\nZ&/a\"/:Z<\n\na7\"a&a\n&&\na/a a7  Z7<< \"\"<7Z/\"\nZ:/&&Z7<Z\n::\":\n\"\"\n</\"\"Za<a7Z/\":&  <a7 77\":\na 7\n/& 7</ Z Z\n7 </aa7&:\"&<\n\"ZZ",
+   "version": 21,
+   "level": "L",
+   "mask": 6,
+   "sha256": "71bc81736b37a725a44fdf7c738fd9b14b22413612418e82e246c2a1fe368b2c"
+  },
+  {
+   "text": "a€ж😀\"7é€ж😀a漢\"🇺🇸 ж:ж&&/:Za😀ж:&漢éa<\"жé€😀 \"€&7éZ\"/\"€7🇺🇸7漢 😀\n🇺🇸漢</  漢a😀🇺🇸é🇺🇸/:\n\"7🇺🇸Za& €🇺🇸ж:<😀\n:<\":漢Zж🇺🇸 \"漢\"<\"7é 😀漢\n  🇺🇸<😀ж7/ ж Z\nZZ\n\nж\n 7🇺🇸é😀Z é漢😀 漢€é7\n/漢:🇺🇸😀aж\"/&é 7\"\"/é é漢Za&7éaZж/🇺🇸😀a🇺🇸< /:жж漢<a\na/&Zé\"a:жéZ /€😀漢a漢<ZZ🇺🇸\né/漢&<<жж:🇺🇸7😀€<€\na€éa 🇺🇸🇺🇸7a😀🇺🇸Z\n< é€a&\na漢é\"a\"é\"<漢😀7  Z :&<ZZ&a€&漢/ 7<< ж:Z🇺🇸😀7/😀\n😀/Zé€🇺🇸7😀Z\n😀🇺🇸\né€Z\"ZZéZ7a\n\nZ😀a🇺🇸Z/ж:\n\nZ\nжZ/éZ7ж&<:<</: \n🇺🇸ж😀\né&\nж €漢é€&漢€€漢<7 &  漢 :жa::\"7Z漢🇺🇸🇺🇸€&€Z:Z\"< ж\"/ 🇺🇸  漢😀漢/\"77/Z😀€<😀漢:😀Z<\na:aжé€漢7漢:😀a&Z🇺🇸<\"€漢😀🇺🇸Z€é7 a:Z:€ж/7:&a7:\"🇺🇸Z😀漢ж😀:€🇺🇸🇺🇸/€&ж€🇺🇸:😀🇺🇸漢€:<&::😀7a\n</😀/é😀😀aé<🇺🇸 a&7🇺🇸€/é:🇺🇸a7€🇺🇸漢😀7🇺🇸€ж/😀\"7€жaé漢<€ a: <aжж< 漢\n漢😀ж/\n🇺🇸€Z\n\n🇺🇸Z\n\"€Z🇺🇸ж\nZ€漢漢漢/\n🇺🇸a€<Z\"7é& 😀漢&:  é😀\"\"\nж\n7 😀7🇺🇸\"7<🇺🇸/жZ漢<<é漢😀a&\"🇺🇸Z€ &é:7 7漢Z&😀\"漢/:7é\"Z\n::é \"<ж/€€/a<a漢 a &漢aZZж€😀:&a777:&€&ж<€a/漢a€🇺🇸7😀😀€7:🇺🇸é/\n\"€:Z漢Z<\" aж😀:<\n\"::жa🇺🇸<//\"Zé\n🇺🇸/Zé🇺🇸<a漢😀Z\"漢€Z/</<🇺🇸\n\n😀<漢漢\n7\n /:7ж€<<Z/ / aa&é😀&<<\né&€漢&: 🇺🇸🇺🇸 жa🇺🇸\"77:Z\n<éa\n<\nZ7: 7🇺🇸\"ж€é🇺🇸/漢\"\"漢\n€é7:😀Z\néZ7 / \"&aZZ🇺🇸<a€é &\n7  Z& €Z<\na7€ 7\"/<🇺🇸&a:/a",
+   "version": 30,
+   "level": "L",
+   "mask": 0,
+   "sha256": "c9cba03d983618d304427cafbab720a26731becaa670d863bf1f751bca267ef1"
+  },
+  {
+   "text": " \n\nZa& \n\" /Z\na :\"/&:\"Z<\nZ7<aa&<Z<a<7\"\"/&<<7\"\"\"&\"7\n\":\n&Za\n<&\n&Z:/7\n7:<&//Za/\"a&<7/Z7&77<\"a/a<a/\"\"\na</\n&7\n7\n:7/:7/:&:<\n7/a// /7 <7&\"::/\n:&/a: <&<77:Z\"Z//:<\"a\"/&/aZ&&/7\"\"\nZaZ \n\" Z 7&\n/77\"//&//Z/<\n\n\naZaZ\"  &\n7Z&7a</77/&/<: 7:\nZ \n7/\n\" Z\"Z/77:<\naa:/<\"7\"a&Z7::/<\"::: Za /\"/a \n&/& /&Z\n:\"< /\"/77\n\n/\"Z <<Za&</\n\"7:/7&/7Z  \n\n:\n\n77< \na/Z:7:a \naaZ\n a\" &a</ //:<: \na:\n\n::<Z/77Z:77/\n\nZa&:Z/:& :\"<&: //<&&\": a\"77/ Z/7/a\"<::\na/<//&Z\"a\"&<Z:\" /:7Z7\n\n\"7a\"aa:\"\n&\"\n::\n7 &\":/<Z &&7:&< \n\n\nZ/Z&Z\":\n &\n Z< Z&<a:/&a7&a<7Za\nZ:\"&&7\"\"<",
+   "version": 15,
+   "level": "L",
+   "mask": 4,
+   "sha256": "ef88b4e236d366d55324cbea11b1ad23de8a39fcfb95bea72774db3556bdbe77"
+  },
+  {
+   "text": "\"Z:€ aж/ж\n:Z€éé",
+   "version": 2,
+   "level": "M",
+   "mask": 1,
+   "sha256": "6ec5264937b02e0e2dbef1111ecc9f217453a6247678657c02c9104fd7a25914"
+  },
+  {
+   "text": "Z",
+   "version": 1,
+   "level": "H",
+   "mask": 1,
+   "sha256": "8eb4312aca1b6cedc3d72c042662efc3d460d216d0574160859df312b41e013f"
+  },
+  {
+   "text": "7:🇺🇸<<\"&<<🇺🇸a &a\"\"é\n7a7漢Zaжж:7漢🇺🇸/Zé\n\n:&/ж7&:🇺🇸:🇺🇸😀7ж\"€éж/ 😀:€<€€Z::é\nжж\n&漢😀\n漢Z:a7<<🇺🇸漢é\"😀éé\nééж 🇺🇸77€ж😀Z<\"7<😀/ 漢😀<Z🇺🇸€é< &\n<€<\n:<🇺🇸\"é漢7 Z\"\n漢Z😀  & <\n/\n:7a7🇺🇸ж 😀:/ж€🇺🇸:\n\"7😀a/7Z\n漢:🇺🇸:\nZж漢7\né&/🇺🇸:éa&漢<€&&😀é&😀漢éZ 🇺🇸€aé😀 a &漢😀\"a😀жaZa€&a €\"🇺🇸\n<aéa€€&🇺🇸\"漢7ж:<\"ж/<é7\"ж:ж\n\"ж77ж &/漢<7Zé//aaé漢/漢aa&\n€:a\n😀 :7:\"a€é   漢<<\né/\"/é:/🇺🇸🇺🇸: \":<aZ\n😀&🇺🇸😀 é<&7漢7🇺🇸🇺🇸🇺🇸\"7a<\"7\"\"</\n €/Z😀ж<жZ\n\"漢€\"漢€:漢:€:😀漢7é& 😀éж漢Z😀😀:a a\n:漢<&жé7&/\"a7\n 漢:ж\n😀😀&&漢a漢жжZ:< a&😀7:\n€aZ <&7&жé :\":/€€é漢🇺🇸😀\"\n🇺🇸é:é/7\"🇺🇸7\né7\n漢\n<漢漢7&/<жZж🇺🇸</漢\"\n\"🇺🇸é\n:&\nZaé<é\n&€7🇺🇸\né🇺🇸 ::/\nZ😀\n/7:\n 7😀ж 🇺🇸漢éZ:ж 7::Zé \"漢7\"/Z /::漢😀7\"& :\n:aa <\"\"<€Zé\"<🇺🇸&<é🇺🇸\n/a😀7<\n//<🇺🇸🇺🇸🇺🇸Z🇺🇸& aé😀/é /😀жж\n漢ж\"😀ж\"\"",
+   "version": 24,
+   "level": "L",
+   "mask": 3,
+   "sha256": "33e181557ea427a1524ed9ef59cee307979a75d6a8e4023ddd86925755520360"
+  },
+  {
+   "text": "<ZZ\"\"a / Z&/:a< ZZ<:\n&< &<Z&&/Z <\"&\nZ\"& Za\n:/</<//<\n\nZ/\n\"  \": <&/:7:<Z<a/\"Z\"< /a< aZ7Z/ <:aa\n&&:</\n/ <\" /Za& \"\n\"Z\n\n<&7Za:Z:ZZZ \"7 \n& <\"<\n& 7/<<Z&/a/Z\"/\"Z&<\n:/7&&/&&Z\"<7&\"\n: &<\"< /Z<7/:/ Z\n7:&77 :/&Za\"7/a77&a \n& Z7\"Z7Z\"\naZ///ZaZ7a/:Z&\n\"aZa   ::\n \"\n&<:7/Z77& /&Z\"7 /a/&<:7Z7/&\n&:ZZZ:\"\"<\n</&Z\n /<:777: \n\na:<\"&a\nZ\na\"< <7:7\n7Z\"a&/&a/Z\"7&7:7\naaa:< &<\"a:/\n\"77:\" ZZ7\n\n\"77 7&a::\n/:::&<7\nZ</7/7 :a7\"&&a\n7\na\n\n:/ \n Z<:Z/a \nZZ:7a7<:/<::a\":&<7Z7\"<\nZ&& <&\"Z a\nZ&a/\"&7 Z:aZ/&Z//Z7<&ZZ\"\"&/7/&Z:/&:<ZZ<aZ&Z<\n\n :\"a &\"\n\"a\n/7Z&a/\n7a: <a7:/\"a\na <Z:<:\n<a \n<\"<a&Z&aa\n&:&<7/\"a Z//& aZ&7&\n\n\nZ::/Z&&ZaZ</Z :&\"a\"&ZZ\n\"7\n<\nZZ/\"<//Z/&/ &<7 &a7/&a\n< :aa7 /7<777///:/ZZ\" a&7 < \na7a\"\nZ:\"//& Z< ZaZ\n&Z<ZZ:7&a&Z: /Z: /7 /:< &a&\nZZ&\n&a7\"Z/&<7/ Z\"/Za<&aZ</ \"&/7:/7\"/\":&/<\":a:<:Z Z/Z<:/</:Z Z</\n<<a:a7<a\"<:<:\n\nZ/< :\":7 Z&\"\n &7Z7:/7<& Z/:a\"<7\n&<<Z&Z\n </77 \n aZZ\n\"\"Z&\n/\"aa7&&Z:\n  7Z/&:Z &a\n/aa7a\n7\n77/&&7&<7 :\n\nZ\n &7\"Z:<7a\":7/:\"aa \n\nZ &\n:\n\nZ::\n/\"Z\"\nZ /&& \"< Z 7\n<<<<\naZ<a<\n&&Za7 :a \n7/: <a:&<a</\"\" a&7\n<Z/\" & <:a&7&7a<<&\na\"&a&aZ\n&<&:Za7Za7ZZ&\nZ\"&7aZ7<&a:\"7a Z/\n7Z\"\"a\"/a77\"\n7a a&Z<Z&\n7<&&<&a&Z&:&7  /7<Z\n7  Z7\"&//Z\"<:a\"/a: \n<<Z77:a&::\"Za<\nZ7:<\n a&7 7:<7\nZ&a7:Z:< Z\n \"&/7\"aZ \nZ\"ZZ/&Z\" 7 <7\n &\n/7&:&\"&Za: /<Z&\"\"\"7Z&\"\n a/<\"& /\n\n&\n&\n<a&a\"</Z:&\na: <\"Z/:/a&\"\n<7 a/Z<\n &\nZa</\n \":/Z& \":&/&<:Z",
+   "version": 25,
+   "level": "L",
+   "mask": 3,
+   "sha256": "c6e56851469cefa0c0bf27cdbd79f81bcc7f28e560f7264794e6703eea1738a5"
+  },
+  {
+   "text": "<\"😀\"a<\"/Z🇺🇸7🇺🇸\"/ ж7<ж:é a😀<aé🇺🇸🇺🇸 \"Z7😀é/:🇺🇸Z77\"漢7\":\"漢:€€:🇺🇸7 \n ж😀Z/ 7ZZ:\n é:€7😀:&aa& 🇺🇸:Z<://ж\"<😀:漢€Z é\"<:é\"\"\n/😀<\n&€🇺🇸漢\n\n :🇺🇸/😀/\n<漢🇺🇸\n😀a😀 a😀\"/漢a😀aжZж漢/жé€é:/🇺🇸€/ 7<€ aZ漢Z€é🇺🇸жé😀🇺🇸\"ж&é\n:\"ж",
+   "version": 12,
+   "level": "L",
+   "mask": 0,
+   "sha256": "1aae6e86a7da0ef19922226e013a88907b479525762539c5084abe9959817276"
+  },
+  {
+   "text": " 7: /:\"7\n\"\"\"/Z/Z7:\"<a\n\"Z7 7\":<\"a\"\n\n: </7\"&< <Z<Z\n\n\na:\"Z&<& \"<Z\naZ77Z:a/:< /&7<Z\"\"\n:/<:Z/  &&\na:aZ<a<  Z\"<a&: <:&7Z 7a aZ: / :Z\"\n\n &\n< Z&//<7/ a 77:\n\na\nZ  &/7\naaaa/a <Z  a7/aZZ/& //Z a\n\n7/\nZ&7\n\"7<7a7&a< 7 a7/7 <\n&\"\"<7\n/a/7\na\n: /Z7a7/a/Z\"\n\"\na/ \"a \"\n&<\n::Z77a7&:<\" Z:a7/& aZ\"7\" ",
+   "version": 11,
+   "level": "L",
+   "mask": 0,
+   "sha256": "b7e1be898d2dfe43ffce8b513ba517f14021cb97597c27426d1ae273069e13c1"
+  },
+  {
+   "text": "\n\n😀€<漢é\"&aZ😀&🇺🇸7é&7<éé< a😀🇺🇸🇺🇸€Z€aZ/&:\nжé€漢😀7🇺🇸€éж7aжZééa<ж:😀😀Z&\"a€: \"漢é🇺🇸ж<漢ж :ж7a<€Z",
+   "version": 8,
+   "level": "L",
+   "mask": 3,
+   "sha256": "58511f0cafcf79437add0bcc96364e9403f5463ab1371ffcb91e16bb37c5a771"
+  },
+  {
+   "text": " a:7:7Za \n<Z7:a7:& /:<&/:&a&a\"7< Z :/ZZ7 /\nZ7</ZZ 7/&a\nZ  7:a \":\"<777:\" < aaZ:/<Z  \"aa<\n<\":aZ&/7\nZ7\n\"\n \"& ",
+   "version": 5,
+   "level": "L",
+   "mask": 2,
+   "sha256": "505da70b529401b892fe8b15b8aa0863d3ba5dea0a021ef94b77d57077bb0009"
+  },
+  {
+   "text": "\"aZ\n<7\n:ж€é77é/:ж//漢€7/ж\"\n 7\n€  &é漢漢:aaé\n/ ://ж:😀Z//\n& <\n7</€🇺🇸\né😀&ж:€&漢&€ж\"a\"é😀\n漢a漢🇺🇸🇺🇸7é漢<7\"",
+   "version": 8,
+   "level": "L",
+   "mask": 0,
+   "sha256": "b31267e618c926d5426f6f3e7ff4bd336c96899d378468befccc482d2d8a2862"
+  },
+  {
+   "text": "/ /\"Z&&Z\na&\nZ/:a\":7&&7<\"<<\n///7 /7/7 \na\n/a/<Z:Z7\n7a\" 7&& a\n/a<&a//\"\n/a/:<\"a::/<7\n \"\"7:a/:\n&<Z:ZaZ:\"  &&a&/ Z&\n7a\"&<//:\"7&/7a&/<&&<7 <7\"/\":\"7:a7Z\n</\" /&7Z7 77:a/a&& /:\"\"&:ZZ: ::/ /<:Z 7:7& Z7a\naaa/& : \"/ Z<\n&/7<:a< Z&Z:7<:a\nZ /\nZZ\"<&:Z\nZZ/7/&Z::7/ aZaa7\n\"\":: \n&\n\"\n7a/a\":\"::7\n&\" :Z/<7Z/\n/:a\"a 7<a<\"7<\n:7&\"::<Z/:a <&777\":\"\"&7 \"\n<a\"// /Z:7:&\n777\"&7\"/\"7/ Z&&Z\"Z\n\n/<\n /&  ",
+   "version": 12,
+   "level": "L",
+   "mask": 3,
+   "sha256": "c8c659f7d4aedb79e47f635b28d0cfd36044b5d81d659f1cf95ec80318d86450"
+  },
+  {
+   "text": "\n:a漢ж&é <Z&\n漢<7漢a漢€\nж😀€a <:ééж::🇺🇸 a🇺🇸é\"漢\n漢\nж\n7&7😀\nZ:\"&é😀ж<é<😀\n\"\na&\né<漢\"77<漢 /жé< €\n<\"/\"\n€é漢a 漢жé\"& 🇺🇸& a😀ж\"</é::\"<\n\"<ж€🇺🇸🇺🇸😀\"\n🇺🇸ééa🇺🇸\"Z:& жZ€&ж/🇺🇸🇺🇸é\n\n&漢€&漢&🇺🇸\"7/жж🇺🇸7&< Zж€🇺🇸\"a😀🇺🇸€ж:aaa😀7&<漢🇺🇸 \":🇺🇸<77é€🇺🇸\"&/\n漢ééa\n& 😀 /&7ж \"😀& Zéé //жa<🇺🇸漢 жé:/\n€<жé\"🇺🇸a€ж\"a\na€漢:Zж\n\"漢漢éж\naжZ é<漢&<7🇺🇸€🇺🇸:🇺🇸<<7éж\n€🇺🇸 🇺🇸ж\"ж:</ €\"é&7漢Z漢漢/<:漢/€/漢🇺🇸/77😀漢漢 /Z:<aZ&<🇺🇸漢/🇺🇸a/é🇺🇸<€Z:€€:🇺🇸😀🇺🇸:\"é€<  ж€😀/\néaé/&€ € Z:: :/漢\"ж🇺🇸/漢&&Z&/</ж7漢é€🇺🇸/a€🇺🇸&漢<ж &😀\"😀a😀€&\n/ €漢🇺🇸:🇺🇸漢\na/ \"\naé😀é漢ж<€😀 😀:\"7ж:é漢漢ж 😀   \"😀&/<< Z/Za🇺🇸€漢::éé\n\n\n/<a\"€ \"🇺🇸ж🇺🇸😀a/😀€😀жa\n\" ZZ7\"a🇺🇸漢&<aжжZ/&7< \"🇺🇸<\n: :🇺🇸&aa🇺🇸ж&\n\n <:Z漢a&:7 a漢a/漢\"<Z😀漢🇺🇸 /\n€/a& € a漢ж&€<😀a\n<жa:€ 7😀🇺🇸Z/漢&& <éa\"\n<😀€🇺🇸😀🇺🇸&ZZ&\"7<7 Z&a😀🇺🇸&Zéa\néa\"ж漢漢é😀&漢Z&ж€<😀\n7<€\n😀a\n\"77🇺🇸a😀\"&漢:7aa</🇺🇸 ж<é\n:77 :漢::€&漢€жa€é<Z:<жé🇺🇸:😀&\n漢漢 🇺🇸ж🇺🇸 é\"7€ж<&é</Z€\":é€/😀<🇺🇸😀7\nZ€::漢<Z:<🇺🇸 &🇺🇸&&é\"7:😀😀\n\"<&漢\"😀:\"\": //🇺🇸a🇺🇸/ж<\n<\n\"😀ж7\n😀😀€/жaж<a/漢\":&<😀 😀<ж &/жZZ&7é7a😀€&🇺🇸:&😀ж:\"漢::7🇺🇸Z 漢77ж/<🇺🇸/\"::<Zé🇺🇸é7&€ ж&\"é 😀\"é:漢漢7漢漢€7Z<<\n:a\n🇺🇸\"é漢7😀€🇺🇸\n7Z\n <🇺🇸\"a7é😀éж:&é7\né漢7a7😀漢a< 漢a漢é\nж\"& 😀",
+   "version": 31,
+   "level": "L",
+   "mask": 0,
+   "sha256": "24cffe480c3ee4bef1c9b71d6ff047dc6579c1685bea83118e8a4c618f0d7f53"
+  },
+  {
+   "text": "a<",
+   "version": 1,
+   "level": "H",
+   "mask": 1,
+   "sha256": "545049b6074a055f16eb50124185c1d2e864f57c92e223c6586a49cb8584bee4"
+  },
+  {
+   "text": "😀Za😀€:\n€漢\"7\"€Z€/🇺🇸漢<\n\n7é🇺🇸ж🇺🇸🇺🇸&ж 7<<<😀🇺🇸ж:&a7:ж ж🇺🇸Z🇺🇸🇺🇸<&😀/é\"😀a7<ж🇺🇸€\"жa🇺🇸 7&&a&😀\naZaa/ж/€aZж🇺🇸7/漢漢жa🇺🇸//  €7€</aжж:\n7\"Z7Z😀漢 Z€7:<:\n:\n\n<<:€/€😀< a&😀/🇺🇸漢\n a7😀😀&&\n\"<::é\n€€&\"\"é😀€🇺🇸a\nZ /漢:Z€🇺🇸é< Z\"a/€\nZa🇺🇸 \n €🇺🇸/<é &a\"a:😀漢\"🇺🇸漢🇺🇸<ZaZж:: Z 7</🇺🇸<\n😀:🇺🇸\"&é7a\na&a🇺🇸\n жé漢漢7😀a😀aж7/7😀/7😀漢\naZ/\"ж : €&/😀漢\n/:жé&/€\" 7\na😀a漢a\n漢a€</<aж€\"Za\néZ漢a&🇺🇸7🇺🇸ж\nж\n😀ж漢7\"a/\n/Z&aж\né&7ж7/<\"a/:7a<é🇺🇸<\n🇺🇸ж😀éé\n€😀77😀🇺🇸/:Z &\n\":🇺🇸€漢: <a/a😀&aZ\"é😀🇺🇸:\"&ж7:/:🇺🇸&🇺🇸漢🇺🇸/ж🇺🇸\"ж:Z77\"漢/:🇺🇸 ж\n 漢ж 😀Z<ж😀€\n7Z:\n🇺🇸:é<Z 7<7<€& /😀\"/é漢:é€7😀🇺🇸Z<漢 😀\"7:é ж😀\"é😀😀 a\"€Z/:ж漢€:::7<\n\n/<Z\naé7<<🇺🇸<7<\nж<\"</é &漢<Zж😀漢<😀 a😀a&\"漢ж\n 😀&漢\nжa\"Z <漢aZ\"€\n漢\"/éaж🇺🇸&/🇺🇸🇺🇸😀a\n 🇺🇸/€🇺🇸a ж🇺🇸Z😀 <<жaé7😀7€é< Za🇺🇸\"\n\"//漢漢漢a& a漢漢7a ж<ж😀<😀😀7&//\"€\n7\"😀:Z&&ж/<🇺🇸/€a \"/🇺🇸漢\n😀/:漢😀🇺🇸7:😀7 漢 éa€🇺🇸7:Z&<\n a/éж&7 €Z é\n:7:&é/🇺🇸🇺🇸漢🇺🇸&7:&€漢Zж\"🇺🇸a/7&&😀a€é€&🇺🇸/:😀:жaé😀Z€ж:7\"<:\"ж漢&🇺🇸 漢/ж\"Z漢🇺🇸<\"é€Zж漢éZ<\" ж漢&a€aé🇺🇸Zé\nZéZ\n🇺🇸a: &€😀:<€\"🇺🇸éZ/🇺🇸😀a 漢\"a😀& :€//\n/Z\"🇺🇸é&€/é a😀éé\na\n <:a\n 漢ж&:&\"7 🇺🇸é😀ж/7<:&😀<€漢&漢\"ж\":7<🇺🇸é漢<é漢aж\n7漢<Z&&&€a /漢漢a\n7ж&🇺🇸7🇺🇸&</€漢\"ж:€7//é€🇺🇸7漢ZZZ€a7Z <😀a:\n/:€漢:é7<\"é7aaж漢€€aжжжé€\n<:\n/:&😀Z&&aZéa7<€🇺🇸€éZ 🇺🇸a漢€ж😀a 7\"<🇺🇸aж<a7aжZ/<&&a<漢 😀<&\"жéZZ7 <7\nж😀\":\"\"\n\n 🇺🇸éZZ7😀 :a& <Z:a<🇺🇸€\"7漢🇺🇸é:/\"🇺🇸a€",
+   "version": 34,
+   "level": "L",
+   "mask": 0,
+   "sha256": "0db0270d7c930d7e772504ef8f1daa8b7ab812917843cf67930a2b4e3f19f314"
+  },
+  {
+   "text": "/7\"<&a7<\n:a&:Z&<Z\"< &7Z\n<\n\n:<:/\"<\nZ7/\"<\n7\nZ /\"<\n//7&&<:a&  7:\"7\na: :< \n    Z:&Z<Z\n&\n&\n:Z\"\na:Za&Z:a&\n\n\"< :\" /&\n<&\n<//a& & /<7:<7Z7  :7:\n a\"\n\"a:7 \"/\"\"\n:\"\"/a Za\" a/&:7&&Za&&Za&Z/\"&:\"\n\n: a Za :\"Z/Za\nZ&\n\n::::\na\"\n7/7Za /a&&:/&\"7a7</\n/7 aa &a&\":  <Z77/\":a&\"/ Z 7\"\"/<&:/<\n&777:// /&:\"\"&\"\"7 :7aZ\n<7\n</a& &/7  /<7\"\n&/:7&\"\"ZZ &a\n\n:7\" aZ\n\nZ<\n:\n a\"Z\" 7Z7&/&:aa<: Z::/a\nZ :a\" & \n77a\"7/:a<Z:<aZ&\"/ a\"a<<<Z\"a &Za /\n\"Za </ZZ&/7\n&/<<: a:7\"<\"/:\"\nZ\n<\"\n&Z7<\"  a\n7\"</ \n7/7</:Z\"Z\"a&7<Z:/</::&/7:</:::<\"<\n\" /Z&Z7:Zaa<\" ZZ7Za\"&\n\n \nZ\n/<<7&:\"/\"&/:\n& :aa\"\nZ&\"7\n77: &<7:a\n//&a/<a/Z7&<///7\"</:<\n //:Z\n7&/\n<:<\"7Z\"/<77&\"<: & \n\nZ  7Z\n\"<Z&/7\": &\"Z7/a<//\n<\"\na &\"//Z&:</:<:/a\n\" Z:a 7a&77&<Z& Za\n \n7ZZ:Z<7\n7/  a  /\" /< :Z< <\n & \"/a&Z<< &Z Z//a\"/\n /:\"&\n< \n/7/Z:Z7Z/Z Z:aZ& \"\n/&\"a \"777<:\"/\na7Z\n<aZ \"a/7: 7\n\" Za<Z//:<<<Z/7&:/Z</aZa/<a7:/\"\"Z/\":\"/7a777\"\n7<  a\"a::&7/\"/ <a\nZ:Z\"7<a\"a:<<\" 7&ZZ  a< Z\n\n& a :/ aZ\n:Z &Z\n<\n:77< 7&\n \n\"<&:\n\"Z7&\n://a\n7/ 7aa&7\n Z/\n7\"<:<\n\nZ<<& \n\n7:/&7\n\" a7a7\" &  aa&a \"a:ZZ7/\"&a<\"Z aaa//a/7Z\"&Z<:&\n\n/\n7\n7&\n:\" aa:<:/ a/7ZZ /Z\":\"\n\n:  &\"&a\"</\"<\":7 a a<:\" / /&7::/7< a\n \"\n<& /:&< 7<\"\"7&& /:/aa:\" &&Z Z/&& Z\n:&: Z&a /\"77&Z:\"a&7<aZ\n&<Z \n:\n\na&a\"Z \n/\":&Z Z\n&<&& a<\n:Z/&\"&\n/\n\n::/Z7 &\"\"\nZ/a\n&: a\na a\"Z\"<a 7a//7a<Z &/Z&:&/7:  /<\" <Z: \"/ Za\"Z7\n/:Z/ :77& <:& \n\"a<7&:\"\"<<\"7<7:&Z<7\"  \":/Z //:7\na:<\"&\" \n77:Z :\"7:\"\n::aZ \n<<< a&Z\"7<\"\"&<\n/",
+   "version": 26,
+   "level": "L",
+   "mask": 3,
+   "sha256": "bb9cde8ad582b2ef90aa88daadb83f6a29e61ea641ace8af9ea734ec356a2c1c"
+  },
+  {
+   "text": "Z éж€7</7🇺🇸é漢7жa😀漢& \n/😀😀€\"é😀ж<é7\"&\n <Z/aZ ж&\"ZéZж<漢é\n€\n7Z🇺🇸é \" 漢ж😀Z😀 <:7:7 /// €\"\"\né:é漢aéa\"\n é Zé/Za&ж/€€漢ж7\n&é<:\"a:/\né€  🇺🇸/🇺🇸<  Z7&:7/<Z /🇺🇸a&🇺🇸🇺🇸a: Z/7€Z€a €ééé&\"\"\"a&:😀\"€€漢<&漢€/é::🇺🇸漢 🇺🇸漢:\n😀\n&\"7a\"/:7<🇺🇸aé€/&Z🇺🇸:жж Z/😀ж \na:&Zж\"a 🇺🇸\nж🇺🇸😀🇺🇸€7漢/:жZ\n7<\n€🇺🇸🇺🇸€a//\"a:é€漢Z:漢 жZ/& 7€\"<漢&7 /🇺🇸<&😀7🇺🇸:\n:😀 🇺🇸&ж<Z<€漢Z7🇺🇸 aé€7é&/€<\n🇺🇸€ :&🇺🇸🇺🇸🇺🇸<<\"7  ::a:7\n🇺🇸a🇺🇸 &Z&Z🇺🇸\n\n€Z<a€ /🇺🇸€/<:🇺🇸€ &\"😀é漢\"7€\n&7漢<жa& /é\" &ж<<🇺🇸<7ж🇺🇸/\"жZ /😀7€\n🇺🇸/€😀aé€\"€é  &ж😀 😀🇺🇸 a\n<\n/😀é<:\n\"🇺🇸Z/\"a€<\"\"aaж漢€a漢aaжé漢é 漢\"/ж\n€\n&7/Z&:ж Z\n漢\"🇺🇸€漢€aZ😀€ <\"<Z🇺🇸漢\n&7a🇺🇸😀/ж🇺🇸Z€7ж€::\"\"€&/漢漢& <😀7&€:Z\"7😀Z\n 漢:Z😀/7/<<\n:🇺🇸:<é&&Zé\n&:🇺🇸7é \n<a\"\" 🇺🇸ж€éa7<Z🇺🇸& \n<ж€é漢€<é€é\na😀 \n::/<€ жé777:<a\n/:\"\nZж:漢🇺🇸ж漢 7漢a\"€😀é::😀é \n\n €éaж😀&éa<\n\"a:жZ€éZ&\"\"//a€Z&漢жé \n aé7& \":\": \n<\"ZaZ<\"😀🇺🇸 <& 🇺🇸\n&/&é😀🇺🇸жZa漢a: :ж&:Zaéж\"\"🇺🇸a::é😀€ &éa😀€\"漢7漢漢漢aж&€€/ж€Z<<&<€漢 🇺🇸漢Za&//\"éa 7aжaa漢ж\"漢&ж 🇺🇸<77😀😀 <€€😀:&\n a/🇺🇸Z::😀&::&: 🇺🇸€ZZ/漢\naa🇺🇸\n\n漢 /ж7/\"ж😀/🇺🇸&éaж\n7 漢\na/\n&77&€漢7&Z\n/\n/a😀😀ж<7//é\n🇺🇸漢a/\"\n😀€ж& :\"😀😀a/жZ:aZé:éZ7жé😀\n€\n7€жéé  €:aж€\":жж7€<ж7漢€:漢é€//漢\n€\n7/é</&é\n/€a&\"\"/aZ<a\"&Z€\"é🇺🇸<\"漢/€é😀🇺🇸a漢aa€éZéж7🇺🇸7éZ:/\n&/жé<7/\nж/\nж😀éa\néaж€<a7 :&a7&é/é ::€<7🇺🇸7aж жa🇺🇸\nж\"Z&€😀é/77<:€&7€😀é🇺🇸жa€€漢:\"Z€\"/Z\n\"Za漢😀:漢Zжж漢€<🇺🇸Z:7é😀&ж🇺🇸ж\"🇺🇸é:é😀7\n<😀a é&🇺🇸a7€&7жéZж漢\"Z😀éa/ж<Z\nZ\"€\n😀ж<Z7😀&🇺🇸:<é7漢漢€<Z :\"aж7\"\n 漢é/:\né 7&жéжa&ж:é€a\n漢</aaé\na😀😀🇺🇸a €Z漢\"éaa \n ж ж€жé&:\"🇺🇸:ж漢a\né/<€7&\"漢7a7/<&<漢漢\"漢é7é€\"  <:😀:\n漢🇺🇸<🇺🇸😀€ж€/ :€7&\"\n & &<😀&\"🇺🇸жaж🇺🇸🇺🇸<é  <aZ7🇺🇸:🇺🇸<77éé:<:<é7&\n\"🇺🇸😀\n😀😀::ж\"漢<漢😀€:/:/<&😀\"😀жZZ7:ZZ🇺🇸\n/",
+   "version": 37,
+   "level": "L",
+   "mask": 0,
+   "sha256": "6077707b08aee449ee39b1788d9572f81c357b761159253fd4eca5ac73ca5d79"
+  },
+  {
+   "text": "\"<\"<7\n:/::\" a\"a:Z\n\"7:/77:\n7 a//a&/7</:&/7Z\"7a\n7\n7 7 a7&7 &aa\n\":\na:\n:&77/Za/&/\n\n<<Z7:\n<Z <\n\"Z\n7\n</\na  \" <<\n7:aa\"/7a/:/Z\"7 &a&Z:Z\"7&/Z/:\"a\n\"<\n7\"\n\nZ 7/<Z\"/7&::\n7</\n&&7\n\"&// \"& 7<:/<  :&/  //: : ::/&aZ< /7\"Z:\n<&a\nZ\n /\n<& :<&a\n\n<Z/7\n7::\"&Z7\"Z\"7/aZ:&a: a\na&\"&ZaZ:/Z7aZ<Z/<a&Z:7 <a \"\"\":aa\"\"<:/&\"/aa/  a&ZZ /:Za\n\n:a:</<Z\"&:a/&",
+   "version": 11,
+   "level": "L",
+   "mask": 6,
+   "sha256": "c4116e6b4a0c8103165afbe933fdbdee7a4bc578d363befc875c7897122270ae"
+  },
+  {
+   "text": "ж🇺🇸aZZé&aaж😀 7aé € €😀€/🇺🇸漢\n<:&:\":\"a<a🇺🇸 < 漢7🇺🇸:😀 aж😀a7:&:🇺🇸\n7\n\n<\"\"&/ж😀漢漢€漢é🇺🇸 Z😀\"a🇺🇸😀🇺🇸:7Z\"&😀:& \n&€&🇺🇸😀aZZZ\n😀漢é/éZ\n /aж\nжZ\n\"é🇺🇸🇺🇸ж\"éa/<<&ж/€&\"7a7 7:🇺🇸a<🇺🇸é🇺🇸<\n🇺🇸😀🇺🇸漢/7\"😀 a/ 77🇺🇸Za 🇺🇸\"é😀ж漢<&&€& ж\"/Z🇺🇸漢\n🇺🇸\"<Zж/Z🇺🇸\"\"🇺🇸\n€Z漢€:\"&aZ€漢\n🇺🇸 <&\n:漢é<ж\n \n €&\"&漢€é\na/Z< <:é\nжZa漢é€ 漢🇺🇸Z7:/😀/:/😀aéж\nZ🇺🇸€é😀éж漢漢<< \"7🇺🇸7</&<7\"😀:</é:漢 a/7< Zж:🇺🇸é\"\n//:é   7😀éZ\n\":€€é:&&<7/://& /ж漢Z:😀\"🇺🇸😀ж /漢a🇺🇸:🇺🇸\n🇺🇸7Z🇺🇸漢\"€€жa\n7 ж7 жé🇺🇸\n< \n\n\n😀7\n<😀€ж😀漢<a\n漢🇺🇸\"Z🇺🇸Zж 🇺🇸жж\nZ€&😀7😀é€a< жж<жa🇺🇸7\"7/ 漢😀😀漢😀\n€<:€🇺🇸&\n Z\"€7жééa</a\na\n&ж&7🇺🇸\"  😀7😀a漢😀\"\n\néa€€\n€<😀a€漢漢:<&жaaaéa€\"é::aa😀&& a漢🇺🇸€aa€/😀😀é\"/€<&&жé7漢жж\n:\"ж€//\n<é/<a 漢a😀€é€:/7漢/€/ &Z&:🇺🇸<a<漢漢&\"🇺🇸😀&漢&\n&жéaж😀 7<<\n/\n🇺🇸漢<7€&\n\n7€é/ <&<漢ж😀<🇺🇸漢7<a\"€ 😀:&ж😀\":\"é🇺🇸\"漢\"é< /жa€\n 🇺🇸a7&<\"&\"&😀€жa<a😀€<:/Z<é😀😀ж Z&жa7&a 🇺🇸😀\"&éZa€/€ж</ a7</a€Z77жж\"€&€\n\nж漢7漢漢</😀漢Zaéaa&<漢:Z<😀/<é € 🇺🇸Z漢::😀/:ж漢Z🇺🇸ж7🇺🇸:\néa€ж😀é\"\"漢a漢&漢€<€:😀7漢 é :&€\n \"жé<ééé\n漢\": 🇺🇸🇺🇸a&aa漢жZa/\"/",
+   "version": 29,
+   "level": "L",
+   "mask": 0,
+   "sha256": "dc86ffeeebf670770ebb959f4e9b443a63112dc2ebd5f7a76d8ba72e9ce3ebe1"
+  },
+  {
+   "text": "/7\n&7</\" Z:a\"\n aaa\nZ<\"<\"\"\"a&:Z: 7&Z7/&a\":\"<&&\"\"&a & <a : \n\"/&</&//a/&7777\"/ \n&7ZZ<Z\": :Z/ a:aaa\"a:7&:\"&<a7\"aZ//7<\n:\"<\n\":7\n&Z\n7&7&\"a a&/Z\"Z&aZZ\n:\"\" &&\"&77a\n\"/:\" a\"a7Z<</: a&ZZ &&/&/:<  &&7\":ZaZ:\" /Z&<7/ \n<<\"/Z/a\"aa::<7\n Z<\"/:a&ZZ:& &7/:\n </\n/& &7/a<a</\n<<\"\n//:\" <a/a\n\n\"\"&/:/77/ /7a:a// &a:<\"/ :&a7 :7aa7:aZZ7Z&7 \nZ7\n/:7Z <\n/ :\n &&a&<:a\"\"Z \"7:& \n: &a:Z\"</\na\n/ <\"Z&&\n/\"7</aaa:7&<ZZ::\"& aZ\n\n \n<&<:::\n \"<\"\"\"Z:a/a7\n/:a/  <&\nZ&/a\"/:Z<\n\na7\"a&a\n&&\na/a a7  Z7<< \"\"<7Z/\"\nZ:/&&Z7<Z\n::\":\n\"\"\n</\"\"Za<a7Z/\":&  <a7 77\":\na 7\n/& 7</ Z Z\n7 </aa7&:\"&<\n\"ZZ<a\"<\":Z\n\"<&a<:&Z< <::  aa&< :\"\na/:\n\n\"&7:\":Z\nZ:7:\"Z&Z\"7\"/&\"/777<a&&\n&7 /:Z&aa\n7\"&< /&  /: <a<&7:<:/:Z\n7\"< 7Z&/&\nZ77<7a/ZZ//</7Z&\n\"ZZ\n<\"Z<\"\nZ 7< &&a<:7:\n7Z::7\n7\n<Za:Z\naa< &\"a&/7  \n<</a a7\nZ\n:a <\na77\"\"<a</aa&/\n7\"://<< &Z&\"/\"/a\"\na7&&Za&&Z /Z\n\"a: a<\n:a:\n:/<\"Z77aZ :/Za:a\":<77Z//7< a&&Z7\"/\" Z\n\"&Z\"a &&/\n\"a:ZZ\naZa/ a&a&Z < / a/<Z7\naZ<\n/ //7 7 &<\" \n: <7\"<\n\":<\"\"\"/Z7\n77\"7 \na  :Za\"&&\":\"a a:/7<: 7&7Z\"&<7:ZZ7Z&\"/&< \"a/ a a<\n\"<Z< \"a:a&/:\"<&&Z\"\nZ7a a \"<7Z :aZ :&a\"<<",
+   "version": 22,
+   "level": "L",
+   "mask": 6,
+   "sha256": "1add385d420f8e546b408725b449717d23ffb4bc915beeea75acc81797e1b611"
+  },
+  {
+   "text": ":€🇺🇸🇺🇸/€&ж€🇺🇸:😀🇺🇸漢€:<&::😀7a\n</😀/é😀😀aé<🇺🇸 a&7🇺🇸€/é:🇺🇸a7€🇺🇸漢😀7🇺🇸€ж/😀\"7€жaé漢<€ a: <aжж< 漢\n漢😀ж/\n🇺🇸€Z\n\n🇺🇸Z\n\"€Z🇺🇸ж\nZ€漢漢漢/\n🇺🇸a€<Z\"7é& 😀漢&:  é😀\"\"\nж\n7 😀7🇺🇸\"7<🇺🇸/жZ漢<<é漢😀a&\"🇺🇸Z€ &é:7 7漢Z&😀\"漢/:7é\"Z\n::é \"<ж/€€/a<a漢 a &漢aZZж€😀:&a777:&€&ж<€a/漢a€🇺🇸7😀😀€7:🇺🇸é/\n\"€:Z漢Z<\" aж😀:<\n\"::жa🇺🇸<//\"Zé\n🇺🇸/Zé🇺🇸<a漢😀Z\"漢€Z/</<🇺🇸\n\n😀<漢漢\n7\n /:7ж€<<Z/ / aa&é😀&<<\né&€漢&: 🇺🇸🇺🇸 жa🇺🇸\"77:Z\n<éa\n<\nZ7: 7🇺🇸\"ж€é🇺🇸/漢\"\"漢\n€é7:😀Z\néZ7 / \"&aZZ🇺🇸<a€é &\n7  Z& €Z<\na7€ 7\"/<🇺🇸&a:/a&:&éZZ🇺🇸\né€:\n7éa\n\"€\n😀&€7漢é7/漢aZ🇺🇸漢7漢aж €😀<🇺🇸жж 😀😀漢🇺🇸€/é漢&&😀Zaé漢😀é🇺🇸7\"\n/ж \"ж😀<<7Z<€Z🇺🇸漢 <7 🇺🇸//漢€a\nZжZ<€€éa漢<é😀/é/é& <&/<&😀&жé/\na\n<\n\n/:漢 🇺🇸漢\"&<é\"😀\nZ\":ж🇺🇸ж  \"Z€Z<<\"ж漢Z€\n🇺🇸<ZZ🇺🇸😀</€€& Z7:é😀/7:/🇺🇸é</ €\n\n😀\n<7\nж&é&aZZ7€::🇺🇸& 7🇺🇸/aж< /\n😀<漢\":/&ж7:é <é€/7€7<  \"漢жaZ\"\nж€ 漢a🇺🇸Z \"\"<ж€\"\"\":7Z:<€<Z:é😀<😀:<😀Zé\"€漢/<漢</ &ж<€Z:漢ж7a🇺🇸漢\nж€/&\n 🇺🇸</7:\nжé\"éé/ 漢:éa<Z\"/\"a:&aaZé:a漢:🇺🇸a漢\n:\n<&漢\":éa\"é&\"\"жZ<//7\"/ <&é7a🇺🇸&7\n\"🇺🇸:&€ж🇺🇸&:\n\nж🇺🇸😀😀\":a😀  <\n7\n <a€ж\"\"éZ\n漢<<😀7€a€🇺🇸ж7&€:\n\"/  éж€/a😀aa&漢é😀€é&&é/:😀漢&\nж7/😀🇺🇸/&🇺🇸漢:é&é \n 😀 😀\"é/🇺🇸ж:7ж\n7🇺🇸漢a&<🇺🇸a/😀Z漢 7Zé7&€😀🇺🇸 😀😀жZ\"Z:€ aж/ж\n:Z€ééa7é7:🇺🇸<<\"&<<🇺🇸a &a\"\"é\n7a7漢Zaжж:7漢🇺🇸/Zé\n\n:&/ж7&:🇺🇸:🇺🇸😀7ж\"€éж/ 😀:€<€€Z::é\nжж\n&漢😀\n漢Z:a7<<🇺🇸漢é\"😀éé\nééж 🇺🇸77€ж😀Z<\"7<😀/ 漢😀<Z🇺🇸€é< &\n<€<\n:<🇺🇸\"é漢7 Z\"\n漢Z😀  & <\n/\n:7a7🇺🇸ж 😀:/ж€🇺🇸:\n\"7😀a/7Z\n漢:🇺🇸:\nZж漢7\né&/🇺🇸:éa&漢<€&&😀é&😀漢éZ 🇺🇸€aé😀 a &漢😀\"a😀жaZa€&a €\"🇺🇸\n<aéa€€&🇺🇸\"",
+   "version": 35,
+   "level": "L",
+   "mask": 0,
+   "sha256": "565534e22f20a93e829f1f8cfa4bba5f1c502b44a91b28210c2af220100564c6"
+  },
+  {
+   "text": "Z< /:<7/\nZ:\n </:<ZZ\n7:7\"/Za\n77aa\n<7<aa:/\" a &7 Z :a\"\n7Z7<///\n7: \n 7&& 7: /aZ/&\n&&Z\n/\nZ<Z&&&:Za/:Z::/7/7\"7a&</<a/:<\":\"\" < \" \"\"Z\n:7&\n<<a\"& a7a  </:<\nZ\n :aZ 7\" </&&:\n<a<<<Z /7a\n\"Z  \"aa7/\nZ:\n\n7 : 7\"\"\n<&&: &\n \n7Z:&Z/\nZ/< /<<Z:7/\nZ<&/7<:/:&\n  : aa\n/\n \n\"Z& \n&Z  7/Z& 7Z  ZZ&\n7&\"\na <7Z  Z\n7:<Z:7Z77  <\"Z:\n7 / aaZ/::/\"a\n:/&:/\n&/7a\"Z/  7/&&&Z&\nZa\n\" \n77&<</<<:\"<::&<ZZ\"\"a / Z&/:a< ZZ<:\n&< &<Z&&/Z <\"&\nZ\"& Za\n:/</<//<\n\nZ/\n\"  \": <&/:7:<Z<a/\"Z\"< /a< aZ7Z/ <:aa\n&&:</\n/ <\" /Za& \"\n\"Z\n\n<&7Za:Z:ZZZ \"7 \n& <\"<\n& 7/<<Z&/a/Z\"/\"Z&<\n:/7&&/&&Z\"<7&\"\n: &<\"< /Z<7/:/ Z\n7:&77 :/&Za\"7/a77&a \n& Z7\"Z7Z\"\naZ///ZaZ7a/:Z&\n\"aZa   ::\n \"\n&<:7/Z77& /&Z\"7 /a/&<:7Z7/&\n&:ZZZ:\"\"<\n</&Z\n /<:777: \n\na:<\"&a\nZ\na\"< <7:7\n7Z\"a&/&a/Z\"7&7:7\naaa:< &<\"a:/\n\"77:\" ZZ7\n\n\"77 7&a::\n/:::&<7\nZ</7/7 :a7\"&&a\n7\na\n\n:/ \n Z<:Z/a \nZZ:7a7<:/<::a\":&<7Z7\"<\nZ&& <&\"Z a\nZ&a/\"&7 Z:aZ/&Z//Z7<&ZZ\"\"",
+   "version": 20,
+   "level": "L",
+   "mask": 4,
+   "sha256": "1a82bf795863ca783b44881b028a6f2599f2ebcb8df4d8f461af7955347c211b"
+  },
+  {
+   "text": "</<😀7&<🇺🇸&漢7Z漢a7🇺🇸7漢éé:&€a\n🇺🇸€&€aé</Z😀a\né/Z&:жZ/\"<😀a&a/漢Z\"ж\"жжa/é漢😀жa🇺🇸Z🇺🇸Zaé🇺🇸\"🇺🇸ж/<€Z:Z<\n😀:a7🇺🇸 🇺🇸жééZ\"\"<Z😀🇺🇸 a7漢\n7:&🇺🇸€Z€😀7Zé€ é漢& 7\n€漢\n<7<😀<:🇺🇸ж \n🇺🇸a/<😀aж漢:&aa \n</漢 / \n\n<\"<77€\nZ🇺🇸/:漢\néa Z€ж \"漢<<🇺🇸/7ж: ZZж😀7ж7Z\"/😀Z🇺🇸7&\n\n7\":< /<\"ж:🇺🇸a😀é7Z🇺🇸é😀a/€7<😀漢/<: €\n7Z漢😀Z7ж<:€🇺🇸</&\n €<€\"😀<漢😀\"Z&漢&7:7<7漢&\nж\n\"Z:Zж<é漢漢a\"a/漢a€漢&漢&&&Z<漢:\"€\" \n7🇺🇸€é\n🇺🇸  /\"\n ж😀\n7<&Z€ж/é🇺🇸漢漢7🇺🇸7é:ж<  :&\nZZ7é€€Z🇺🇸é\n€aa/😀🇺🇸 &é::/7<🇺🇸&Z:😀aé<Za/aж/é/ <🇺🇸😀 😀ж \n\"жéZé:🇺🇸 😀7\"漢 Z漢&/<\"€aZ/ééZ:🇺🇸é\"&é7\"&é<😀7€éZ:\n🇺🇸😀:€ж/7:/éж漢漢漢&Z7漢Zжé🇺🇸🇺🇸7a \n&Z:& <\":漢a&🇺🇸жZж\n漢😀:Z😀/é漢7<😀/😀\nж\"a😀 😀/Z漢漢😀éa€😀Z🇺🇸a7&🇺🇸漢🇺🇸&7a ZZ Z 🇺🇸ж7€😀 ZZ ж🇺🇸Z\"€/a/7\nж/7€😀a€<a /😀& a:a🇺🇸 ж7🇺🇸é ж🇺🇸🇺🇸漢😀a🇺🇸7🇺🇸\"🇺🇸 ::< 漢7& :: /€🇺🇸<\n7漢ж\"Z€\na\"/&漢ж7 /&a😀\"&€Za漢жZ \"漢ж:a😀/: \"ж/é7😀a &7\"ж\nZé/€🇺🇸< 😀aZ:&Z€Z7\n🇺🇸7😀//:ж é\n😀é</🇺🇸&😀€🇺🇸7Z\":<漢7🇺🇸漢€€ Z😀€é\nZ\nж€🇺🇸\n<éé😀é😀é漢a😀a漢ж<7\"🇺🇸éa&/ж€7<&<a🇺🇸€&漢/:a\nZ漢ж:🇺🇸é7Zж<é:漢&\n7🇺🇸:€&😀<🇺🇸漢\"7:<\"😀\"a<\"/Z🇺🇸7🇺🇸\"/ ж7<ж:é a😀<aé🇺🇸🇺🇸 \"Z7😀é/:🇺🇸Z77\"漢7\":\"漢:€€:🇺🇸7 \n ж😀Z/ 7ZZ:\n é:€7😀:&aa& 🇺🇸:Z<://ж\"<😀:漢€Z é\"<:é\"\"\n/😀<\n&€🇺🇸漢\n\n :🇺🇸/😀/\n<漢🇺🇸\n😀a😀 a😀\"/漢a😀aжZж漢/жé€é:/🇺🇸€/ 7<€ aZ漢Z€é🇺🇸жé😀🇺🇸\"ж&é\n:\"ж<\n \":<\"€/é😀€😀\n7<7 &€漢Z&€Z : 漢&ж漢Z漢éé&:ж< €🇺🇸ж:漢7жZж&éa&€7🇺🇸ж🇺🇸\n€ж7éaZ /7&a\n\"ж:<😀/ж7€€ж\"<漢&7<\n:🇺🇸🇺🇸éa\"a7жZ漢/:7€жZ🇺🇸\":漢\"😀 7:/Z/Z7\":<:\"7€éé:😀é漢: 😀<<ж <\na://&éжa&Z\n:🇺🇸</&aZZa\nZ:жZ::Z/\naZ7<😀:\n<7\nZé& <&Z😀 é€/漢/",
+   "version": 35,
+   "level": "L",
+   "mask": 0,
+   "sha256": "dcb36b3778835dadcd599fb7f410305cad2df35f757f372cc55df029f989f354"
+  },
+  {
+   "text": "7&",
+   "version": 1,
+   "level": "H",
+   "mask": 2,
+   "sha256": "940f9c2e7702fac7c4aed0e54235df5837aa222c8206fd79291674f918cd5042"
+  },
+  {
+   "text": "ж: /Z < :ж",
+   "version": 1,
+   "level": "M",
+   "mask": 6,
+   "sha256": "deabe1035ae5c3619a8e502c2d4ba15af6ef64c89830b96e2ee32e5f04cc2f39"
+  },
+  {
+   "text": "&\"\"<7\n/a/7\na\n: /Z7a7/a/Z\"\n\"\na/ \"a \"\n&<\n::Z77a7&:<\" Z:a7/& aZ\"7\" 7 /\"\"/<\n::aZ&:&Z\n\nZ/\n\n/Za&&&\"a\"aZ7: /<\n\"\"&Z&\"\n<Za\na\n\na/< &&a\n:a\" 7:<\n&\n/<<7 \nZa/\"a7 a:7:7Za \n<Z7:a7:& /:<&/:&a&a\"7< Z :/ZZ7 /\nZ7</ZZ 7/&a\nZ  7:a \":\"<777:\" < aaZ:/<Z  \"aa<\n<\":aZ&/7\nZ7\n\"\n \"& 7:aa//Z/ <\"\nZZ\n7 <77<\"Z7<: 7Z \"77:\n<< aa\n  7 77< &a 7/:7/ Z/ \"&/\n\"\n< \":<\n\"<:a:\n\"/<a\"&&Z\n</Z::/ /\"Z&&Z\na&\nZ/:a\":7&&7<\"<<\n///7 /7/7 \na\n/a/<Z:Z7\n7a\" 7&& a\n/a<&a//\"\n/a/:<\"a::/<7\n \"\"7:a/:\n&<Z:ZaZ:\"  &&a&/ Z&\n7a\"&<//:\"7&/7a&/<&&<7 <7\"/\":\"7:a7Z\n</\" /&7Z7 77:a/a&& /:\"\"&:ZZ: ::/ /<:Z 7:7& Z7a\naaa/& : \"/ Z<\n&/7<:a< Z&Z:7<:a\nZ /\nZZ\"<&:Z\nZZ/7/&Z::7/ aZaa7\n\"\":: \n&\n",
+   "version": 17,
+   "level": "L",
+   "mask": 3,
+   "sha256": "80df9cfdd3813b236873b1471c3973d5e32627024359f9d0aa47ad8d91460485"
+  },
+  {
+   "text": "é a<a€\"😀\"\" é😀漢:& \n漢/7\n&\n\"a€a\n/漢Z漢漢 漢ж&/🇺🇸😀&\"漢 \n&a:漢🇺🇸///€&😀€🇺🇸 /€é漢Z😀<\n:\n7& &😀é   €🇺🇸 漢\n€ \n:7😀😀7€Zéé<漢é:\n🇺🇸::漢\n:a漢ж&é <Z&\n漢<7漢a漢€\nж😀€a <:ééж::🇺🇸 a🇺🇸é\"漢\n漢\nж\n7&7😀\nZ:\"&é😀ж<é<😀\n\"\na&\né<漢\"77<漢 /жé< €\n<\"/\"\n€é漢a 漢жé\"& 🇺🇸& a😀ж\"</é::\"<\n\"<ж€🇺🇸🇺🇸😀\"\n🇺🇸ééa🇺🇸\"Z:& жZ€&ж/🇺🇸🇺🇸é\n\n&漢€&漢&🇺🇸\"7/жж🇺🇸7&< Zж€🇺🇸\"a😀🇺🇸€ж:aaa😀7&<漢🇺🇸 \":🇺🇸<77é€🇺🇸\"&/\n漢ééa\n& 😀 /&7ж \"😀& Zéé //жa<🇺🇸漢 жé:/\n€<жé\"🇺🇸a€ж\"a\na€漢:Zж\n\"漢漢éж\naжZ é<漢&<7🇺🇸€🇺🇸:🇺🇸<<7éж\n€🇺🇸 🇺🇸ж\"ж:</ €\"é&7漢Z漢漢/<:漢/€/漢🇺🇸/77😀漢漢 /Z:<aZ&<🇺🇸漢/🇺🇸a/é🇺🇸<€Z:€€:🇺🇸😀🇺🇸:\"é€<  ж€😀/\néaé/&€ € Z:: :/漢\"ж🇺🇸/漢&&Z&/</ж7漢é€🇺🇸/a€🇺🇸&漢<ж &😀\"😀a😀€&\n/ €漢🇺🇸:🇺🇸漢\na/ \"\naé😀é漢ж<€😀 😀:\"7ж:é漢漢ж 😀   \"😀&/<< Z/Za🇺🇸€漢::éé\n\n\n/<a\"€ \"🇺🇸ж🇺🇸😀a/😀€😀жa\n\" ZZ7\"a🇺🇸漢&<aжжZ/&7< \"🇺🇸<\n: :🇺🇸&aa🇺🇸ж&\n\n <:Z漢a&:7 a漢a/漢\"<Z😀漢🇺🇸 /\n€/a& € a漢ж&€<😀a\n<жa:€ 7😀🇺🇸Z/漢&& <éa\"\n<😀€🇺🇸😀🇺🇸&ZZ&\"7<7 Z&a😀🇺🇸&Zéa\néa\"ж漢漢é😀&漢Z&ж€<😀\n7<€\n😀a\n\"77🇺🇸a😀\"&漢:7aa</🇺🇸 ж<é\n:77 :漢::€&漢€жa€é<Z:<жé🇺🇸:😀&\n漢漢 🇺🇸ж🇺🇸 é\"7€ж<&é</Z€\":é€/😀<🇺🇸😀7\nZ€::漢<Z:<🇺🇸 &🇺🇸&&é\"7:😀😀\n\"<&漢\"😀:\"\": //🇺🇸a🇺🇸/ж<\n<\n\"😀ж7\n😀😀€/жaж<a/漢\":&<😀 😀<ж &/жZZ&7é7a😀€&🇺🇸:&😀ж:\"漢::7🇺🇸Z 漢77ж/<🇺🇸/\"::<Zé🇺🇸é7&€ ж&\"é 😀\"é:漢漢7漢漢€7Z<<\n:a\n🇺🇸\"é漢7😀€🇺🇸\n7Z\n <🇺🇸\"a7é😀éж:&é7\né漢7a7😀漢a< 漢a漢é\nж\"& 😀aaж€😀Za😀€:\n€漢\"7\"€Z€/🇺🇸漢<\n\n7é🇺🇸ж🇺🇸",
+   "version": 34,
+   "level": "L",
+   "mask": 0,
+   "sha256": "be3a025c7f62bed880d46c169951bcc22a4e49a2cdb06f41b6d4d253eebcc0fe"
+  },
+  {
+   "text": ":<7Z///&&\n \naZ <7<&a&&/\n&7\n:\"aZ/<&\":\na&7Z:\na:&/aZaa7<7\"aa<&Z <\"<a&7 77\"Z\"/ a<\n  Z:aZZ&<Za\"Z / / / // \" \"\"/7a:&7&</7aZ&&::/:/  \n/\"\"\n::\n&\"&a/Z77< Z\"&\n/7a:a7\"/Za&7 7\"& /\nZ:a:a \"<:&<&/ZaZ\n  7a7Z/7&//& &::\nZa/a:a&/7<\n<<Z\"a\"a<Z7Z&7Z&</aZ7:<Z 7\"\n7\"\"/  <\n\n7\":7Z a&a<a/\"a\"/7/a<\":aa \nZ\"a\n&Z&</</\"\n<Z:a7/7Z\na< \n:Z<Z7/:a7 Za/\n&/ &\n&\n\n/\"&ZZ&&  Z7\n : &\"< 7/a7a&\naZ:\n&& :\n<Z 7 &:&<&7<&:< ZZZ:<7 &7</7<<7\"a/<\"\" Za /& \n/Z7Z/Z/\"\n77\":7\n< \n\"Z&&Z/<7\":Z \n7<\":\n\"\"7a:\"Z7 <\"\"   Z/// /a a\nZ//&/Z//</:/7\n7\n</Z\n&\"/&7a&a::\"< 7\":\" <a:ZZ/<aa:\"/<: \na<&\n &&\"a/Z&7\"&a7<&Z&7//<a\nZ&Z\"\n/7Za&:/:77<<<a:7a<<Za7</<&/&\"Z\n77:\"/Z:& a::<7/&7\"a7:7&\"/\"7 <\"&Z \"ZZ<Z\na\"&Z a:/ 7a \n<:ZZ\"Z7\n/ Z \n\n7&&<&:Z :\"<a<:&a7Z:\n&a\"\n\":&  \" <a\n&a\"< Z:/ :<\"\n&7<7<:Z\"&/:\n\"a<<\na/:7\n\":a\"a\n&a\n a\nZ &a 7:\"\" /\":&\na7&&aZ<:a\"\n7 \"7 /7a:&\n:\"7\nZa&\n\n/a 7/ a/7<<\n \n:Z7&\n&<7Z/ :&/\"<:<:<: Z/&\n</\n<a< Z\"/a\n\n:\"a77\"<a/Z<:&Z&\n/7\"\":< \"Z77\n\"&Z<aaZ\"aZaZ/\"a  7 \"< \nZ/:\nZaa<<\"\"a<<<\n\"//  7 \n\"a::aZ\naZ/\"&\"\na7&a<\"<\"a7Z:/&a</aZa\nZ7/\n\na/<Z\"/::<\nZaZ7/Z/<&: :://7&\naaZ\"Z a:7/a a/&\":Z\"&\n 7:&a\"&/7\"<&a7<\n:a&:Z&<Z\"< &7Z\n<\n\n:<:/\"<\nZ7/\"<\n7\nZ /\"<\n//7&&<:a&  7:\"7\na: :< \n    Z:&Z<Z\n&\n&\n:Z\"\na:Za&Z:a&\n\n\"< :\" /&\n<&\n<//a& & /<7:<7Z7  :7:\n a\"\n\"a:7 \"/\"\"\n:\"\"/a Za\" a/&:7&&Za&&Za&Z/\"&:\"\n\n: a Za :\"Z/Za\nZ&\n\n::::\na\"\n7/7Za /a&&:/&\"7a7</\n/7 aa &a&\":  <Z77/\":a&\"/ Z 7\"\"/<&:/<\n&777:// /&:\"\"&\"\"7 :7aZ\n<7\n</a& &/7  /<7\"\n&/:7&\"\"ZZ &a\n\n:7\" aZ\n\nZ<\n:\n a\"Z\" 7Z7&/&:aa<: Z",
+   "version": 26,
+   "level": "L",
+   "mask": 6,
+   "sha256": "507899c63b8d77eb2cf33d044ae36fca29edabcc0407a7e089e8ca971acca3ce"
+  },
+  {
+   "text": "&<ZéZ:\"Z€:🇺🇸\né  a€ <&ZжZ\"漢aZ😀😀<:Z€aжжжZ€a:😀 a\n<é€ZZ\n漢<Z7😀\n é😀<漢ж&/Z&/漢漢€<\"€&7é漢€&😀Z 漢€:/aé €漢<:é < ж<\"7€7漢a🇺🇸 жZ\"<漢\n&\"😀</\"漢<&&&ж€жж€\n\nZ🇺🇸7 & ZZж漢/77  Z€🇺🇸é&:é7&<漢ж/🇺🇸\"漢<€😀\n\"ж🇺🇸:\"aa€&Z🇺🇸€ ж  &:🇺🇸ж/\"a&<<😀Z<漢a<  🇺🇸ж<<</€ж<\"漢&:<<\"7é 🇺🇸\néж&漢€/7€\n漢 /😀漢漢&\n🇺🇸:é& :: 7ж€漢7🇺🇸\n 😀&:😀€7/\na漢<<éж😀éa/🇺🇸€<<7🇺🇸\"ж\n&ж&<a&漢\n &Z\n a😀 /😀ж7🇺🇸\n7aé\né/ 7\"7ж é/\n:\nZ:\n<€:<ж:\"Zж:ж&:🇺🇸/€<Z🇺🇸7ж漢/😀7/7<\na€\né\n<\"€😀é漢:é</<7&7/7<7: &a7🇺🇸\n😀é<🇺🇸€Z\n€   ж\"😀<éa 7é漢a7:😀a< \"\n é漢:7Z漢7\n<\"漢ж漢Z< 😀\"<Zж<Z7a\nжZ/&<😀€Z\n€&😀</Z  /漢é ж\n\na€a\"&🇺🇸/\n漢\n:жaé \"7😀/жZ😀Z\"жж€: 🇺🇸7 \n\naж",
+   "version": 21,
+   "level": "L",
+   "mask": 0,
+   "sha256": "373753284434d0be36e1a2f784e95073aac2194ce2e04679561d93243f88c7d4"
+  },
+  {
+   "text": "Z\n\n& a :/ aZ\n:Z &Z\n<\n:77< 7&\n \n\"<&:\n\"Z7&\n://a\n7/ 7aa&7\n Z/\n7\"<:<\n\nZ<<& \n\n7:/&7\n\" a7a7\" &  aa&a \"a:ZZ7/\"&a<\"Z aaa//a/7Z\"&Z<:&\n\n/\n",
+   "version": 6,
+   "level": "L",
+   "mask": 4,
+   "sha256": "262a78b7b3519d1f421e02012260285abbc5b50fd51f1f146f81a85168779d91"
+  },
+  {
+   "text": "é 😀é\"€\naa\"ж\"<:Z</Z7/\nZ€&😀é&\"::😀€😀Z漢ж<€漢€& \na:a漢&€:<:<🇺🇸/&&</ж:a&\n€é漢🇺🇸:\n\"🇺🇸漢: ж€€ 🇺🇸😀/\n\"<aZ\"😀:😀🇺🇸 : \n😀😀\n &&😀&:7😀a:\n😀 /🇺🇸7\"😀a🇺🇸/жa",
+   "version": 10,
+   "level": "L",
+   "mask": 0,
+   "sha256": "5bd8e877b93660604b98ca0b4e515ad17360e2d78c98b128be9c4dc28c517a8a"
+  },
+  {
+   "text": "\n&<Z \n:\n\na&a\"Z \n/\":&Z Z\n&<&& a<\n:Z/&\"&\n/\n\n::/Z7",
+   "version": 3,
+   "level": "L",
+   "mask": 0,
+   "sha256": "ee5f0c19ff7105370cdcc359a99c58b70184f766ee8cd6b5011d155de784b86d"
+  },
+  {
+   "text": "🇺🇸€😀é7<aé🇺🇸\"/a&a:a€Z€漢a\n a\n</aж7:🇺🇸\n7🇺🇸\"🇺🇸\n/&\n\n\n漢€:漢Z\":€\n: a€7 é<&7\n:\"  😀/ж\"🇺🇸:é€a漢 🇺🇸\"€€漢ж€ 漢 &🇺🇸 ж/😀:/€&<Z:<<&/éa\"漢😀😀€:é/ \"7\n&€/&€é&&a7\né漢漢ж:a🇺🇸7漢 ж€😀🇺🇸漢&<🇺🇸Z éж€7</7🇺🇸é漢7жa😀漢& \n/😀😀€\"é😀ж<é7\"&\n <Z/aZ ж&\"ZéZж<漢é\n",
+   "version": 13,
+   "level": "L",
+   "mask": 6,
+   "sha256": "785a79814cc7c7c200d90a419f3980b38e055203e4391c47100c47001fce533a"
+  },
+  {
+   "text": "/Za&\n7:7<\n&Z&7/ Z Z777 7\"::/\n \n<a\na: 7\n7a\n7Za\n<7\"\"<\nZ :\n/ :a 7/\n\"77& &/7ZaZ\n Z7/ZZ7&a\n&&a 7a7Z\"Z\"a7\"\n\n\n::::a: &:\"\"</:\"\"7\n  &<7&< /&/::Za:7 Z/&a\n\"7:a& <<7Z &<7 a :a<:a7& <&\"&\"Z<7 <Z/Z//\"&&\"a 7:a \n\"<Z <7<Z7:7Z\":/\"\nZ77&/:&Z& / &Z&:</a/\"<aZ&7a\n\"Z\n:7\"/ &\"7 :&&&//:ZZ7  a Z/&a&7\na:a&/ \"a/a\"77&\"7/ &\"7::&\n<:Z\"/\nZ</\na\n77\n:7:<//&/Z<&7:<Z77&Z\"/&7\"&a\n\":\"\n77:<\"7&&7a//  &\n/ /:&Z7:a\"/::aa<<\"a\"aa\n\n\"\nZ\": </\" \nZ Z: \n7a <:&\"<\"aZ\"\"Z/:/a&\"/\nZa&&7<&a\"Z\n\"  ::\":7<\":7/\"Z\n\" a:Z&a 7< Z&7Z7//  & /\n\n:Z\n/: &Z\n7//a::7&<\"\naZ/Z&:Z /\n\"\n\"\"/\n\"\n/a\"7/  7/\"7<\nZZZ /a/7 :/a< <&<<7Z<a:\"&\n  \"\n7/ 7\"\na<&:\na//:a <Z\"\nZ::: 7a\"a:<\n\n7/Za\nZ\n7: : 7//:Zaa/:&&Z/\nZ&/\n7\n\n&&<aa\"a 7 <: Za\n\n::&a  \n\"\"7:\na&\":<Z<<<a<:\"\"7<\"Z//\n/\"<7&<Za\n77:\na7Za<aa<<:<:<7&/ZZ&\"Z/\"\"& :/7a &Z  \":  : 7&\"aa7</aa& /\"Z7<Z7:<\"7&:\na< Z7< a7 \nZZ\n\"<Z:a/7/7a&&</Z7 \n &<a7: \"\"<:7 :\"\"a7<Z aZ\n \naZ<\n&/\"/Z\"<\n\nZ7\" a<\": <<Z\"/<Z\"\" <\n\"77</\"/Z7\n/7:\n/7\"a::: aa/a::a\":\n&/:<7\"\n&&a<aa\"\na\n\nZ&Z\nZ 7/:7<\n/Z  <7/<&\na \na\n\"/aZZ \naZ\n\n7\n7  \"/Z&Za<7<a& <:a:\"\"\n7ZZ/ \"\nZ\"\"\n&\na\"\"< :a\":7a/:Za<\" \"Z<<<\"/&a Z\n\":<&<:&\n \n\"Z /&aZ\n\n&aZ\"\nZ<\na\n<:Z\"\na </Z Z:\" ",
+   "version": 23,
+   "level": "L",
+   "mask": 3,
+   "sha256": "a47605563bfc318218ca6920123a57671320e4ac8cf38ff9f2628a8ae183dfcf"
+  },
+  {
+   "text": "ж<Z7😀&🇺🇸:<é7漢漢€<Z :\"aж7\"\n 漢é/:\né 7&жéжa&ж:é€a\n漢</aaé\na😀😀🇺🇸a €Z漢\"éaa \n ж ж€жé&:\"🇺🇸:ж漢a\né/<€7&\"漢7a7/<&<漢漢\"漢é7é€\"  <:😀:\n漢🇺🇸<🇺🇸😀€ж€/ :€7&\"\n & &<😀&\"🇺🇸жaж🇺🇸🇺🇸<é  <aZ7🇺🇸:🇺🇸<77éé:<:<é7&\n\"🇺🇸😀\n😀😀::ж\"漢<漢😀€:/:/<&😀\"😀жZZ7:ZZ🇺🇸\n/<€漢€漢 é\"<\"&€\na😀a\"7é😀 \"\n  \"ж//Z<\nZ🇺🇸< 漢<\"🇺🇸</7€/aé é/:/:a 🇺🇸/\n🇺🇸Zaé€\"éa&&\"🇺🇸  <7a<🇺🇸<ééж漢Z \"é漢7:ж&€7& é漢\n&Z:\n€\nжжé/&aa€</a<\"<7€/\n🇺🇸a🇺🇸Z\"7漢/🇺🇸\nZ\n&😀Zé😀жé/😀&é7:/\nж7€\n/🇺🇸\"\"é/漢<é🇺🇸🇺🇸/&€😀\n</😀😀:/漢&\n漢/:\"🇺🇸<\n:\n<&\n\":&\"<😀Z7漢:</😀7\"ж漢🇺🇸a& &/<é漢😀\n\"ж🇺🇸aééжZ< é &\"€😀7/€7😀/<ZZ\"😀Z\"/aéa🇺🇸€🇺🇸 aZ\"\n  a7ж7\nжa😀 \" \nжZ:€€😀\"aZ😀€漢\"<😀漢<aa\n/\nZ🇺🇸77:<\"7a&é\"Z\"漢<жZ😀😀\"Z<🇺🇸漢ж🇺🇸aZZé&aaж😀 7aé € €😀€/🇺🇸漢\n<:&:\":\"a<a🇺🇸 < 漢7🇺🇸:😀 aж😀a7:&:🇺🇸\n7\n\n<\"\"&/ж😀漢漢€漢é🇺🇸 Z😀\"a🇺🇸😀🇺🇸:7Z\"&😀:& \n&€&🇺🇸😀aZZZ\n😀漢é/éZ\n /aж\nжZ\n\"é🇺🇸🇺🇸ж\"éa/<<&ж/€&\"7a7 7:🇺🇸a<🇺🇸é🇺🇸<\n🇺🇸😀🇺🇸漢/7\"😀 a/ 77🇺🇸Za 🇺🇸\"é😀ж漢<&&€& ж\"/Z🇺🇸漢\n🇺🇸\"<Zж/Z🇺🇸\"\"🇺🇸\n€Z漢€:\"&aZ€漢\n🇺🇸 <&\n:漢é<ж\n \n €&\"&漢€é\na/Z< <:é\nжZa漢é€ 漢🇺🇸Z7:/😀/:/😀aéж\nZ🇺🇸€é😀éж漢漢<< \"7🇺🇸7</&<7\"😀:</é:漢 a/7< Zж:🇺🇸é\"\n//:é   7😀éZ\n\":€€é:&&<7/://& /ж漢Z:😀\"🇺🇸😀ж /漢a🇺🇸:🇺🇸\n🇺🇸7Z🇺🇸漢\"€€жa\n7 ж7 жé🇺🇸\n< \n\n\n😀7\n<😀€ж😀漢<a\n漢🇺🇸\"Z🇺🇸Zж 🇺🇸жж\nZ€&😀7😀é€a< жж<жa🇺🇸7\"7/ 漢😀😀漢😀\n€<:€🇺🇸&\n Z\"€7жééa</a\na\n&ж&7🇺🇸\"  😀7😀a漢😀\"\n\néa€€\n€<😀a€漢漢:<&жaaaéa€\"é::aa😀&& a漢🇺🇸€aa€/😀😀é\"/€<&&жé7漢жж\n:\"ж€//\n<é/<a 漢a😀€é€:/7漢/€/ &Z&:🇺🇸<a<漢漢&\"🇺🇸😀&漢&\n&жéaж😀 7<<\n/\n🇺🇸漢<7€&\n\n7€é/ <&<漢ж😀<🇺🇸漢7<a\"€ 😀:&ж😀\":\"é🇺🇸\"漢\"é< /жa€\n 🇺🇸a7&<\"&\"&😀€жa<a😀€<:/Z<é😀😀ж Z&жa7&a 🇺🇸😀\"&éZa€/€ж</ a7</a€Z77жж\"€&€\n\nж漢7漢漢</😀漢Za",
+   "version": 37,
+   "level": "L",
+   "mask": 0,
+   "sha256": "efc19a5a96d26a40b0788937f7fbced10d32893187ee18da7dc131eb45e81beb"
+  },
+  {
+   "text": "aa:/\" Z/&7/\n7\"7&a<  &7 <<a&<Z& /\na\"<&\n::<a<:<\"/\" \"Z<7\nZ \n\" 7:<\n/\n\n\n/<: 7&&a\naa\"<aa7: \"/7\n&7</\" Z:a\"\n aaa\nZ<\"<\"\"\"a&:Z: 7&Z7/&a\":\"<&&\"\"&a & <a : \n\"/&</&//a/&7777\"/ \n&7ZZ<Z\": :Z/ a:aaa\"a:7&:\"&<a7\"aZ//7<\n:\"<\n\":7\n&Z\n7&7&\"a a&/Z\"Z&aZZ\n:\"\" &&\"&77a\n\"/:\" a\"a7Z<</: a&ZZ &&/&/:<  &&7\":ZaZ:\" /Z&<7/ \n<<\"/Z/a\"aa::<7\n Z<\"/:a&ZZ:& &7/:\n </\n/& &7/a<a</\n<<\"\n//:\" <a/a\n\n\"\"&/:/77/ /7a:a// &a:<\"/ :&a7 :7aa7:aZZ7Z&7 \nZ7\n/:7Z <\n/ :\n &&a&<:a\"\"Z \"7:& \n: &a:Z\"</\na\n/ <\"Z&&\n/\"7</aaa:7&<ZZ::\"& aZ\n\n \n<&<:::\n \"<\"\"\"Z:a/a7\n/:a/  <&\nZ&/a\"/:Z<\n\na7\"a&a\n&&\na/a a7  Z7<< \"\"<7Z/\"\nZ:/&&Z7<Z\n::\":\n\"\"\n</\"\"Za<a7Z/\":&  <a7 77\":\na 7\n/& 7</ Z Z\n7 </aa7&:\"&<\n\"ZZ<a\"<\":Z\n\"<&a<:&Z<",
+   "version": 17,
+   "level": "L",
+   "mask": 4,
+   "sha256": "82f731e1e5e7a237a8d412d1fd7c2ab3d03405caaf44302a5f9006fdf93e97b1"
+  },
+  {
+   "text": "ж&&/:Za😀ж:&漢éa<\"жé€😀 \"€&7éZ\"/\"€7🇺🇸7漢 😀\n🇺🇸漢</  漢a😀🇺🇸é🇺🇸/:\n\"7🇺🇸Za& €🇺🇸ж:<😀\n:<\":漢Zж🇺🇸 \"漢\"<\"7é 😀漢\n  🇺🇸<😀ж7/ ж Z\nZZ\n\nж\n 7🇺🇸é😀Z é漢😀 漢€é7\n/漢:🇺🇸😀aж\"/&é 7\"\"/é é漢Za&7éaZж/",
+   "version": 11,
+   "level": "L",
+   "mask": 3,
+   "sha256": "6d9878080a0fd579d05bb0bd76f0dc5980436e73ebabd07103a2134cd0f67fa9"
+  },
+  {
+   "text": "\"a&/7  \n<</a a7\nZ\n:a <\na77\"\"<a</aa&/\n7\"://<< &Z&\"/\"/a\"\na7&&Za&&Z /Z\n\"a: a<\n:a:\n:/<\"Z77aZ :/Za:a\":<77Z//7< a&&Z7\"/\" Z\n\"&Z\"a &&/\n\"a:ZZ\naZa/ a&a&Z < / a/<Z7\naZ<\n/ //7 7 &<\" \n: <7\"<\n\":<\"\"\"/Z7\n77\"7 \na  :Za\"&&\":\"a a:/7<: 7&7Z\"&<7:ZZ7Z&\"/&< \"a/ a a<\n\"<Z< \"a:a&/:\"<&&Z\"\nZ7a a \"<7Z :aZ :&a\"<<& \"&&7\"\n<\"& &&<\" /:  &Za//7\"7\n&\"a\n/&7a\nZ&\"7\n &aZ\"&\"&Z&\"<7\":Z\"<a\n</\"7a Z/a<\n/7\"/<\"<7/&\"Z//&a :\"Z&</Z\"<<\"7/&a\"/Z:Z\n:7\"<: Z7\n\":: \n/Z7\"Z&:Z/&7<Z<//\n<\"a::&a\"7\n\n ZZZ<a\n\":<7 Z\n:Z/  \n7:/<7\"\"7a/a<7aZ\n<aZa\n\"& :aZZZ :\":</\"a7\"a\"&Z\"\"\"Z &\n7/:\" a<a/:7a<\" //:  \na&/77:Z\n/& a\n&/a<&a:\"\"Z / /& /&/<</Z 7  Z<\"//a7777aa:\n&:///\n\n\"<: 7&&7<a&:ZZ a//\na //aZ 7Z&:<\"\n&7\"::< \"\nZ &Z/\naZZ77::aaa&/a\"\n7\n Z77a:7\"a/ aZ\"7Z:7/&:a  a: \n\nZa& \n\" /Z\na :\"/&:\"Z<\nZ7<aa&<Z<a<7\"\"/&<<7\"\"\"&\"7\n\":\n&Za\n<&\n&Z:/7\n7:<&//Za/\"a&<7/Z7&77<\"a/a<a/\"\"\na</\n&7\n7\n:7/:7/:&:<\n7/a// /7 <7&\"::/\n:&/a: <&<77:Z\"Z//:<\"a\"/&/aZ&&/7\"\"\nZaZ \n\" Z 7&\n/77\"//&//Z/<\n\n\naZaZ\"  &\n7Z&7a</77/&/<: 7:\nZ \n7/\n\" Z\"Z/77:<\naa:/<\"7\"a&Z7::/<\"::: Za /\"/a \n&/& /&Z\n:\"< /\"/77\n\n/\"Z <<Za&</\n\"7:/7&/7Z  \n\n:\n\n77< \na/Z:7:a \naaZ\n a\" &a</ //:<: \na:\n\n::<Z/77Z:77/\n\nZa&:Z/:& :\"<&: //<&&\": a\"77/ Z/7/a\"<::\na/<//&Z\"a\"&<Z:\" /:7Z7\n\n\"7a\"aa:\"\n&\"\n::\n7 &\":/<Z &&7:&< \n\n\nZ/Z&Z\":\n &\n Z< Z&<a:/&a7&a<7Za\nZ:\"&&7\"\"<Z:a \"7a<7\n  Z\"\n\naZ\nZ &//:://&a7\na::\n/ZaZ<Za<< Z<&7Z\n / :7\nZ: & &&Z<:\"\n< 7& \"/\"\"a  \n \n</:<\" <a aZ//&\"\n:&\n\n/\n\n<Z&ZZ\"\n\"a/:Z/\"77\"&/a&\"\n/7://\"/  /&:\n<",
+   "version": 26,
+   "level": "L",
+   "mask": 3,
+   "sha256": "fe854957b655688e4fb470b33422341a799c1500c14fa1b4180d720752215af1"
+  },
+  {
+   "text": " Z\"\n漢Z😀  & <\n/\n:7a7🇺🇸ж 😀:/ж€🇺🇸:\n\"7😀a/7Z\n漢:🇺🇸:\nZж漢",
+   "version": 5,
+   "level": "L",
+   "mask": 1,
+   "sha256": "9d7656c7e5ec1de5576401f4cc5cc7844c1545c1c6c980f6493e554d0b002726"
+  },
+  {
+   "text": "/\n\n7& \na:</\":\n&\n:\"<\na7&\"a",
+   "version": 2,
+   "level": "M",
+   "mask": 6,
+   "sha256": "a28ed55001d04a6db4bc887525300f74cfc3f1ba41f97759b8a55e1ae6d888d9"
+  },
+  {
+   "text": "😀 a &漢😀\"a😀жaZa€&a €\"🇺🇸\n<aéa€€&🇺🇸\"漢7ж:<\"ж/<é7\"ж:ж\n\"ж77ж &/漢<7Zé//aaé漢/漢aa&\n€:a\n😀 :7:\"a€é   漢<<\né/\"/é:/🇺🇸🇺🇸: \":<aZ\n😀&🇺🇸😀 é<&7漢7🇺🇸🇺🇸🇺🇸\"7a<\"7\"\"</\n €/Z😀ж<жZ\n\"漢€\"漢€:漢:€:😀漢7é& 😀éж漢Z😀😀:a a\n:漢<&жé7&/\"a7\n 漢:ж\n😀😀&&漢a漢жжZ:< a&😀7:\n€aZ <&7&жé :\":/€€é漢🇺🇸😀\"\n🇺🇸é:é/7\"🇺🇸7\né7\n漢\n<漢漢7&/<жZж🇺🇸</漢\"\n\"🇺🇸é\n:&\nZaé<é\n&€7🇺🇸\né🇺🇸 ::/\nZ😀\n/7:\n 7😀ж 🇺🇸漢éZ:ж 7::Zé \"漢7\"/Z /::漢😀7\"& :\n:aa <\"\"<€Zé\"<🇺🇸&<é🇺🇸\n/a😀7<\n//<🇺🇸🇺🇸🇺🇸Z🇺🇸& aé😀/é /😀жж\n漢ж\"😀ж\"\"🇺🇸漢Z7€€a:<\n7🇺🇸\n\"aж:77ж\"é🇺🇸漢:😀ж7😀🇺🇸\nZ:ж😀🇺🇸&7€🇺🇸:7aж\"\n漢\n漢\n<漢éé7\n&漢:/€&:ж🇺🇸<&/&ж7漢a<€ €漢:<a漢\naZ/7<\nж&aaé🇺🇸😀\"ж\nж<:漢€:<7a😀\n€ж漢7ééж🇺🇸 7a& \"7 7:€/:ж🇺🇸:漢€жé🇺🇸: <ж漢7🇺🇸\na<7€<€7🇺🇸漢é&</🇺🇸😀\n😀😀7€漢/🇺🇸€é\":😀漢😀漢:\n7漢/<\"<:7é/&😀  :\"<🇺🇸Za€/<Z /🇺🇸a:é🇺🇸\n7 €7 Z😀éa \n\n<ZZZ/a<\"7😀&😀aZZ::\n\"\"é:€ж🇺🇸漢\"/<   😀/",
+   "version": 25,
+   "level": "L",
+   "mask": 0,
+   "sha256": "6eb940b74bc898f0efe9b91aab614c1d60aeb9a04a201ca93f516cfcbb19ad9e"
+  },
+  {
+   "text": "&Z\"7 /a/&<:7Z7/&\n&:ZZZ:\"\"<\n</&Z\n /<:777: \n\na:<\"&a\nZ\na\"< <7:7\n7Z\"a&/&a/Z\"7&7:7\naaa:< &<\"a:/\n\"77:\" ZZ7\n\n\"77 7&a::\n/:::&<7\nZ</7/7 :a7\"&&a\n7\na\n\n:/ \n Z<:Z/a \nZZ:7a7<:/<::a\":&<7Z7\"<\nZ&& <&\"Z a\nZ&a/\"&7 Z:aZ/&Z//Z7<&ZZ\"\"&/7/&Z:/&:<ZZ<aZ&Z<\n\n :\"a &\"\n\"a\n/7Z&a/\n7a: <a7:/\"a\na <Z:<:\n<a \n<\"<a&Z&aa\n&:&<7/\"a Z//& aZ&7&\n\n\nZ:",
+   "version": 11,
+   "level": "L",
+   "mask": 5,
+   "sha256": "d7800160f322db959a14ba8323c2413836bda36f17070d36e54459ad0ea3b24f"
+  },
+  {
+   "text": "<Z😀🇺🇸 a7漢\n7:&🇺🇸€Z€😀7Zé€ é漢& 7\n€漢\n<7<😀<:🇺🇸ж \n🇺🇸a/<😀aж漢:&aa \n</漢 / \n\n<\"<77€\nZ🇺🇸/:漢\néa Z€ж \"漢<<🇺🇸/7ж: ZZж😀7ж7Z\"/😀Z🇺🇸7&\n\n7\":< /<\"ж:🇺🇸a😀é7Z🇺🇸é😀a/€7<😀漢/<: €\n7Z漢😀Z7ж<:€🇺🇸</&\n €<€\"😀<漢😀\"Z&漢&7:7<7漢&\nж\n\"Z:Zж<é漢漢a\"a/漢a€漢&漢&&&Z<漢:\"€\" \n7🇺🇸€é\n🇺🇸  /\"\n ж😀\n7<&Z€ж/é🇺🇸漢漢7🇺🇸7é:ж<  :&\nZZ7é€€Z🇺🇸é\n€aa/😀🇺🇸 &é::/7<🇺🇸&Z:😀aé<Za/aж/é/ <🇺🇸😀 😀ж \n\"жéZé:🇺🇸 😀7\"漢 Z漢&/<\"€aZ/ééZ:🇺🇸é\"&é7\"&é<😀7€éZ:\n🇺🇸😀:€ж/7:/éж漢漢漢&Z",
+   "version": 18,
+   "level": "L",
+   "mask": 0,
+   "sha256": "5c34c86462825ceb7e73e76da6f41fde17bbf492a74f17703ee211f89f55bcc9"
+  },
+  {
+   "text": "<a<\n&&Za7 :a \n7/: <a:&<a</\"\" a&7\n<Z/",
+   "version": 3,
+   "level": "M",
+   "mask": 1,
+   "sha256": "6ac3f45dc545b69bad3a2a4a1968b9c7f6e8014fb6ba055f6babab7e9176e5f8"
+  },
+  {
+   "text": "/😀\nж\"a😀 😀/Z漢漢😀éa€😀Z🇺🇸a7&🇺🇸漢🇺🇸&7a ZZ Z 🇺🇸ж7€😀 ZZ ж🇺🇸Z\"€/a/7\nж/7€😀a€<a /😀& a:a🇺🇸 ж7🇺🇸é ж🇺🇸🇺🇸漢😀a🇺🇸7🇺🇸\"🇺🇸 ::< 漢7& :: /€🇺🇸<\n7漢ж\"Z€\na\"/&漢ж7 /&a😀\"&€Za漢жZ \"漢ж:a😀/: \"ж/é7😀a &7\"ж\nZé/€🇺🇸< 😀aZ:&Z€Z7\n🇺🇸7😀//:ж é\n😀é</🇺🇸&😀€🇺🇸7Z\":<漢7🇺🇸漢€€ Z😀€é\nZ\nж€🇺🇸\n<éé😀é😀é漢a😀a漢ж<7\"🇺🇸éa&/ж€7<&<a🇺🇸€&漢/:a\nZ漢ж:🇺🇸é7Zж<é:漢&\n7🇺🇸:€&😀<🇺🇸漢\"7:<\"😀\"a<\"/Z🇺🇸7🇺🇸\"/ ж7<ж:é a😀<aé🇺🇸🇺🇸 \"Z7😀é/:🇺🇸Z77\"漢7\":\"漢:€€:🇺🇸7 \n ж😀Z/ 7ZZ:\n é:€7😀:&aa& 🇺🇸:Z<://ж\"<😀:漢€Z é\"<:é\"\"\n/😀<\n&€🇺🇸漢\n\n :🇺🇸/😀/\n<漢🇺🇸\n😀a😀 a😀\"/漢a😀aжZж漢/жé€é:/🇺🇸€/ 7<€ aZ漢Z€é🇺🇸жé😀🇺🇸\"ж&é\n:\"ж<\n \":<\"€/é😀€😀\n7<7 &€漢Z&€Z : 漢&ж漢Z漢éé&:ж< €🇺🇸ж:漢7жZж&éa&€7🇺🇸ж🇺🇸\n€ж7éaZ /7&a\n\"ж:<😀/ж7€€ж\"<漢&7<\n:🇺🇸🇺🇸éa\"a7жZ漢/:7€жZ🇺🇸\":漢\"😀 7:/Z/Z7\":<:\"7€éé:😀é漢: 😀<<ж <\na://&éжa&Z\n:🇺🇸</&aZZa\nZ:жZ::Z/\naZ7<😀:\n<7\nZé& <&Z😀 é€/漢/a 🇺🇸Zж: /Z < :жé🇺🇸€€漢 é<Z\n/éZé\":<7/a/<a\n7€é€éa<\n€a:😀é🇺🇸жé&&7/ a 😀\"ж漢:7\"a \n😀\na7😀 😀\n \n\n😀€<漢é\"&aZ😀&🇺🇸7é&7<éé< a😀🇺🇸🇺🇸€Z€aZ/&:\nжé€漢😀7🇺🇸€éж7aжZééa<ж:😀😀Z&\"a€: \"漢é🇺🇸ж<漢ж :ж7a<€Z//a\" \"/ a\néж7/\"a \"😀\n\n\"漢😀<&🇺🇸a🇺🇸Z€ ж:7:&<77 :<é7 ж<77\n \n🇺🇸aéZ::/&Z/€&😀ж //\"€:漢:Za \"\n漢7\n:€aa漢é漢€\"Z 🇺🇸</é7/é€é:€🇺🇸\n/\"aZ\n<7\n:ж€é77é/:ж//漢€7/ж\"\n 7\n€  &é漢漢:aaé\n/ ://ж:😀Z//\n& <\n7</€🇺🇸\né😀&ж:€&漢&€ж\"a\"é😀\n漢a漢🇺🇸🇺🇸7é漢<7\"\"</<€Z😀😀7&a🇺🇸&Z\n&Z€\" 🇺🇸🇺🇸 漢€漢жé\n<\n/\n\n </:&aé\na<漢Z\"7 ж/a漢:/😀🇺🇸\na&<a漢😀a<\n😀é<a<\"漢€",
+   "version": 34,
+   "level": "L",
+   "mask": 0,
+   "sha256": "4a7e271a2df4f4d639448b0880fd1ddd3ec4222e2c20168cd8084f7c0e82782c"
+  },
+  {
+   "text": ":",
+   "version": 1,
+   "level": "H",
+   "mask": 0,
+   "sha256": "920fc1d674c4cae048cbc4b1060ce8e4923ddf8abb47a63e3ea5542f702c728e"
+  },
+  {
+   "text": "<漢/é:😀€ \"Z<\"é😀ж7\"7a7\"漢::🇺🇸🇺🇸a🇺🇸<:7😀&/Z€🇺🇸漢\n<\"€ 😀\n/a🇺🇸<ж🇺🇸😀漢 /漢/€<漢&€/\"a Zé漢<€:<🇺🇸 Z/\n  \"Z\nZ🇺🇸🇺🇸:<\"€€😀\"77\"/\"\"\n:<漢\"7: \" 😀:Z aéaaZ<🇺🇸\n\":😀\n:7漢&🇺🇸\n/ж\"Zж: 🇺🇸7&/漢&Zé7:<&77€漢🇺🇸&7é77< \n😀 && \n:Z7Za/ж😀漢&&:ж🇺🇸ж€é a<a€\"😀\"\" é😀漢:& \n漢/7\n&\n\"a€a\n/漢Z漢漢 漢ж&/🇺🇸😀&\"漢 \n&a:漢🇺🇸///€&😀€🇺🇸 /€é漢Z😀<\n:\n7& &😀é   €🇺🇸 漢\n€ \n:7😀😀7€Zéé<漢é:\n🇺🇸::漢\n:a漢ж&é <Z&\n漢<7漢a漢€\nж😀€a <:ééж::🇺🇸 a🇺🇸é\"漢\n漢\nж\n7&7😀\nZ:\"&é😀ж<é<😀\n\"",
+   "version": 18,
+   "level": "L",
+   "mask": 0,
+   "sha256": "db98f8ffcc9e0bb313481f36a09314de9af598d0039f67b4a1d6caa58e29c43c"
+  },
+  {
+   "text": "a\n/\n/<:ZZ/<77<\n/7\"//:7: \"\n<a7<\n\n:\n7&:Za&<:/7\n  ://:/<\"&&&: &\n\na&:a :Z<Z\"\n< &&\n /:<\"\n<:&:Z <<&Z\n/7Z<\"&:a&&\"< aaa\"Z:/<&7: &/ZZ\n\"&::7/<\n\na/:Z&77:Z<7:&:7a\n\n777\na/&<7<\n 7/\"/<\n:&a\"<:a a\"< a< :<<\n</a<ZZ\n/<:/Z&\"& &//Z\n</\"&7&<:< / 7\":\n:Z<Z\"<7/ <7\"7\"&7ZZ\"\"<77a /",
+   "version": 10,
+   "level": "L",
+   "mask": 0,
+   "sha256": "2adf3dbf5b1b0a7a8c16ce7948797dc20382afcfe83707802b919c0be871e7da"
+  },
+  {
+   "text": "Z&<🇺🇸",
+   "version": 1,
+   "level": "M",
+   "mask": 2,
+   "sha256": "501581873874fafbaa273e526c113ef936fd15c81688ff9eede3710dac86d80d"
+  },
+  {
+   "text": "7&a7\n&/\"a \"\" &\"& :\n\"/77<\"&7/\na\n \n\"7\"7Z  7  <:<&7<:\na\n /7<Z<\n\"&7a\"&\n</<7:&:&a\"\": 7Z\"\"& &< a Z: a\n&\n<</\"&7\" :Z< \n<<<7\"777:&: //Za7aa&\"\"  \n\n/// /a:\"7:&\n&&a7\"\"&<a :7ZaZ:a&<\n/a<<a7:Z/7:&/  Z &:aa&<:/ 7/ a<a: ZZa<a7<:/a&<&77/\"7a\nZ\"7a<<:\"/&a /<a \"7Z&&a7<::7/\na://&\"&\"&\nZZ\n:Z/ZZZ\na\"&:Z\na/\na:<<<\n&:\"Z:<\"/\" Z/\"/\"a/:ZZ&a\"::< Zaa/7&7\n/\n/ ZZ7 <  \"\n\"\"\na\"\n/a /\n\n& \":/<\"7&<&7\n:Z\"\n/:\n/ a\": \n\"7&/&\"Z/a\"  </a /&Z:&:\n\n:Z && :/:<:& :: 777&a&7<////:&\nZ &\"\"7<a</a <: :/&7&/<7:7<aZ:Z\nZa\"\":& \n\"< :<  Z&Z7<ZZ< /&7:  /a\n&\nZ:\"7\n::\n7\":\n <<Z<<\"Za//  a/&:\n<Z&\"&/Za/7/&:aZ\n\"\n< \n\nZ \n<ZaZ\"<a/7<a<\n <::7&aa<\"&Za\"\"  \"\":Z:\"a\"7&\"/  Z\n&<&&:<7Z///&&\n \naZ <7<&a&&/\n&7\n:\"aZ/<&\":\na&7Z:\na:&/aZaa7<7\"aa<&Z <\"<a&7 77\"Z\"/ a<\n  Z:aZZ&<Za\"Z / / / // \" \"\"/7a:&7&</7aZ&&::/:/  \n/\"\"\n::\n&\"&a/Z77< Z\"&\n/7a:a7\"/Za&7 7\"& /\nZ:a:a \"<:&<&/ZaZ\n  7a7Z/7&//& &::\nZa/a:a&/7<\n<<Z\"a\"a<Z7Z&7Z&</aZ7:<Z 7\"\n7\"\"/  <\n\n7\":7Z a",
+   "version": 20,
+   "level": "L",
+   "mask": 4,
+   "sha256": "b4afaf7ae0568257b709825ba8aa19619a88f177b8878a5b14a3429147a094e3"
+  },
+  {
+   "text": "a漢a\n漢a€</<aж€\"Za\néZ漢a&🇺🇸7🇺🇸ж\nж\n😀ж漢7\"a/\n/Z&aж\né&7ж7/<\"a/:7a<é🇺🇸<\n🇺🇸ж😀éé\n€😀77😀🇺🇸/:Z &\n\":🇺🇸€漢: <a/a😀&aZ\"é😀🇺🇸:\"&ж7:/:🇺🇸&🇺🇸漢🇺🇸/ж🇺🇸\"ж:Z77\"漢/:🇺🇸 ж\n 漢ж 😀Z<ж😀€\n7Z:\n🇺🇸:é<Z 7<7<€& /😀\"/é漢:é€7😀🇺🇸Z<漢 😀\"7:é ж😀\"é😀😀 a\"€Z/:ж漢€:::7<\n\n/<Z\naé7<<🇺🇸<7<\nж<\"</é &漢<Zж😀漢<😀 a😀a&\"漢ж\n 😀&漢\nжa\"Z <漢aZ\"€\n漢\"/éaж🇺🇸&/🇺🇸🇺🇸😀a\n 🇺🇸/€🇺🇸a ж🇺🇸Z😀 <<жaé7😀7€é< Za🇺🇸\"\n\"//漢漢漢a& a漢漢7a ж<ж😀<😀😀7&//\"€\n7\"😀:Z&&ж/<🇺🇸/€a \"/🇺🇸漢\n😀/:漢😀🇺🇸7:😀7 漢 éa€🇺🇸7:Z&<\n a/éж&7 €Z é\n:7:&é/🇺🇸🇺🇸漢🇺🇸&7:&€漢Zж\"🇺🇸a/7&&😀a€é€&🇺🇸/:😀:жaé😀Z€ж:7\"<:\"ж漢&🇺🇸 漢/ж\"Z漢🇺🇸<\"é€Zж漢éZ<\" ж漢&a€aé🇺🇸Zé\nZéZ\n🇺🇸a: &€😀:<€\"🇺🇸éZ/🇺🇸😀a 漢\"a😀& :€//\n/Z\"🇺🇸é&€/é a😀éé\na\n <:a\n 漢ж&:&\"7 🇺🇸é😀ж/7<:&😀<€漢&漢\"ж\":7<🇺🇸é漢<é漢aж\n7漢<Z&&&€a /漢漢a\n7ж&🇺🇸7🇺🇸&</€漢\"ж:€7//é€🇺🇸7漢ZZZ€a7Z <😀a:\n/:€漢:é7<\"é7aaж漢€€aжжжé€\n<:\n/:&😀Z&&aZéa7<€🇺🇸€éZ 🇺🇸a漢€ж😀a 7\"<🇺🇸aж<a7aжZ/<&&a<漢 😀<&\"жéZZ7 <7\nж😀\":\"\"\n\n 🇺🇸éZZ7😀 :a& <Z:a<🇺🇸€\"7漢🇺🇸é:/\"🇺🇸a€🇺🇸< €漢🇺🇸a 漢ж\"a😀\"7🇺🇸ж7€漢:😀/7é漢éé&漢&<€ж&7/<€漢&/é7:<€漢é\n< 😀😀ж&a🇺🇸\n: \"😀 éa\"\n&ж:ж:::\n7\"😀Zж é🇺🇸é😀é\"7€&Z\"7a😀Z\"a😀&&€ж:&€\n<😀é漢🇺🇸&ж\n\nZ😀\n😀\n<ж \"漢/  :/\" \"&:Z漢&€Z&/:😀\n€€é\"€€<a\n7Z€:a\n🇺🇸\"/😀😀Za😀🇺🇸 a😀7\n€😀\"€&é&:a:ZZ:\"漢7<7aé7😀é&&\"\"&éa😀é \n 7a:\nZ🇺🇸😀\"<🇺🇸😀/a ж<é< \naa:🇺🇸a🇺🇸€\"\n/漢 //<€&a😀😀<:Z\n €€<漢🇺🇸&<ж&😀// &<<:<🇺🇸&€😀🇺🇸€€ :&/a7ж漢/é漢\na🇺🇸:😀< :\n<ж/€é😀<\"/🇺🇸€漢Z7:😀aéé\"/€:a7é&Z漢é\"ж:Z€7😀: 7/🇺🇸<🇺🇸&Za漢&/7&&<ZéZ:\"Z€:🇺🇸\né  a€ <&ZжZ\"漢aZ😀😀<:Z€aжжжZ€a:😀 a\n<é€Z",
+   "version": 35,
+   "level": "L",
+   "mask": 0,
+   "sha256": "d5296fa30b9a6fc7744bfc344e36276b8e22537d78b51fee3c6a680dcc43cd5a"
+  },
+  {
+   "text": " </ZZ&/7\n",
+   "version": 1,
+   "level": "Q",
+   "mask": 6,
+   "sha256": "bfda388e40e8c5120300124750b131d7c3fdaa9b19ebebd356b2092ebf043dae"
+  },
+  {
+   "text": "<漢ж&/Z&/漢漢€<\"€&7é漢€&😀Z 漢€:/aé €漢<:é < ж<\"7€7漢a🇺🇸 жZ\"<漢\n&\"😀</\"漢<&&&ж€жж€\n\nZ🇺🇸7 & ZZж漢/77  Z€🇺🇸é&:é7&<漢ж/🇺🇸\"漢<€😀\n\"ж🇺🇸:\"aa€&Z🇺🇸€ ж  &:🇺🇸ж/\"a&<<😀Z<漢a<  🇺🇸ж<<</€ж<\"漢&:<<\"7é 🇺🇸\néж&漢€/7€\n漢 /😀漢漢&\n🇺🇸:é& :: 7ж€漢7🇺🇸\n 😀&:😀€7/\na漢<<éж😀éa/🇺🇸€<<7🇺🇸\"ж\n&ж&<a&漢\n &Z\n a😀 /😀ж7🇺🇸\n7aé\né/ 7\"7ж é/\n:\nZ:\n<€:<ж:\"Zж:ж&:🇺🇸/€<Z🇺🇸7ж漢/😀7/7<\na€\né\n<\"€😀é漢:é</<7&7/7<7: &a7🇺🇸\n😀é<🇺🇸€Z\n€   ж\"😀<éa 7é漢a7:😀a< \"\n é漢:7Z漢7\n<\"漢ж漢Z< 😀\"<Zж<Z7a\nжZ/&<😀€Z\n€&😀</Z  /漢é ж\n\na€a\"&🇺🇸/\n漢\n:жaé \"7😀/жZ😀Z\"жж€: 🇺🇸7 \n\naж/7éé🇺🇸\na:&<:a7é\"7:🇺🇸Zé漢é\" /漢\n 🇺🇸&:&€漢🇺🇸\"é€7 🇺🇸é&<<Zé \n: aZ🇺🇸/&\nZ<é 😀漢\"漢é&7漢ж🇺🇸\néé/\"<🇺🇸/&😀:a a 😀:🇺🇸\n:Za😀a/€a\"77/\n漢😀a漢€7:aaZ<<a< 7€😀7漢&😀éé<é/é 😀é\"€\naa\"ж\"<:Z</Z7/\nZ€&😀é&\"::😀€😀Z漢ж<€漢€& \na:a漢&€:<:<🇺🇸/&&</ж:a&\n€é漢🇺🇸:\n\"🇺🇸漢: ж€€ 🇺🇸😀/\n\"<aZ\"😀:😀🇺🇸 : \n😀😀\n &&😀&:7😀a:\n😀 /🇺🇸7\"😀a🇺🇸/жa7&🇺🇸ж7/é\"ééa🇺🇸a€Z:é<€&🇺🇸Z\n7é🇺🇸漢😀😀:aжé\"7<🇺🇸€🇺🇸&<&é\"&<7/\n🇺🇸€😀é7<aé🇺🇸\"/a&a:a€Z€漢a\n a\n</aж7:🇺🇸\n7🇺🇸\"🇺🇸\n/&\n\n\n漢€:漢Z\":€\n: a€7 é<&7\n:\"  😀/ж\"🇺🇸:é€a漢 🇺🇸\"€€漢ж€ 漢 &🇺🇸 ж/😀:/€&<Z:<<&/éa\"漢😀😀€:é/ \"7\n&€/&€é&&a7\né漢漢ж:a🇺🇸7漢 ж€😀🇺🇸漢&<🇺🇸Z éж€7</7🇺🇸é漢7жa😀漢& \n/😀😀€\"é😀ж<é7\"&\n <Z/aZ ж&\"ZéZж<漢é\n€\n7Z🇺🇸é \" 漢ж😀Z😀 <:7:7 /// €\"\"\né:é漢aéa\"\n é Zé/Za&ж/€€漢ж7\n&é<:\"a:/\né€  🇺🇸/🇺🇸<  Z7&:7/<Z /🇺🇸a&🇺🇸🇺🇸a: Z/7€Z€a €ééé&\"\"\"a&:😀\"€€漢<&漢€/é::🇺🇸漢 🇺🇸漢:\n😀\n&\"7a\"/:7<🇺🇸aé€/&Z🇺🇸:жж Z/😀ж \na:&Zж\"a 🇺🇸\nж🇺🇸😀🇺🇸€7漢/:жZ\n7<\n€🇺🇸🇺🇸€a//\"a:é€漢Z:漢 жZ/& 7€\"<漢&7 /🇺🇸<&😀7🇺🇸:\n:😀 🇺🇸&ж<Z<€漢Z7🇺🇸 aé€7é&/€<\n🇺🇸€ :&🇺🇸🇺🇸🇺🇸<<\"7  ::a:7\n🇺🇸",
+   "version": 36,
+   "level": "L",
+   "mask": 0,
+   "sha256": "b2121c7a1b8ab2de6815cc55a3b82f91038f14d416e86eb19ea7cb872dd91b71"
+  },
+  {
+   "text": "&7\na",
+   "version": 1,
+   "level": "H",
+   "mask": 6,
+   "sha256": "40690c11730361c7da720b48af5e581521d808c30dc4b47d4abee759614d2c45"
+  },
+  {
+   "text": "Z🇺🇸\n\n€Z<a€ /🇺🇸€/<:🇺🇸€ &\"😀é漢\"7€\n&7漢<жa& /é\" &ж<<🇺🇸<7ж🇺🇸/\"жZ /😀7€\n🇺🇸/€😀aé€\"€é  &ж😀 😀🇺🇸 a\n<\n/😀é<:\n\"🇺🇸Z/\"a€<\"\"aaж漢€a漢aaжé漢é 漢\"/ж\n€\n&7/Z&:ж Z\n漢\"🇺🇸€漢€aZ😀€ <\"<Z🇺🇸漢\n&7a🇺🇸😀/ж🇺🇸Z€7ж€::\"\"€&/漢漢& <😀7&€:Z\"7😀Z\n 漢:Z😀/7/<<\n:🇺🇸:<é&&Zé\n&:🇺🇸7é \n<a\"\" 🇺🇸ж€éa7<Z🇺🇸& \n<ж€é漢€<é€é\na😀 \n::/<€ жé777:<a\n/:\"\nZж:漢🇺🇸ж漢 7漢a\"€😀é::😀é \n\n €éaж😀&éa<\n\"a:жZ€éZ&\"\"//a€Z&漢жé \n aé7& \":\": \n<\"ZaZ<\"😀🇺🇸 <& 🇺🇸\n&/&é😀🇺🇸жZa漢a: :ж&:Zaéж\"\"🇺🇸a::é😀€ &éa😀€\"漢7漢漢漢aж&€€/ж€Z<<&<€漢 🇺🇸漢Za&//\"éa 7aжaa漢ж\"漢&ж 🇺🇸<77😀😀 <€€😀:&\n a/🇺🇸Z::😀&::&: 🇺🇸€ZZ/漢\n",
+   "version": 21,
+   "level": "L",
+   "mask": 0,
+   "sha256": "7273606080bddd350b80ee5338b3fd61c7df204b0fd4f3acc922f7e75221d796"
+  },
+  {
+   "text": "a& ",
+   "version": 1,
+   "level": "H",
+   "mask": 0,
+   "sha256": "4aea5c042ac70352ebc03b57cb0ac6e5cf2a8cc666bd1b40483eb239b52390b9"
+  },
+  {
+   "text": "漢 /ж7/\"ж😀/🇺🇸&éaж\n7 漢\na/\n&77&€漢7&Z\n/\n/a😀😀ж<7//é\n🇺🇸漢a/\"\n😀€ж& :\"😀😀a/жZ:aZé:éZ7жé😀\n€\n7€жéé  €:aж€\":жж7€<ж7漢€:漢é€//漢\n€\n7/é</&é\n/€a&\"\"/aZ<a\"&Z€\"é🇺🇸<\"漢/€é😀🇺🇸a漢aa€éZéж7🇺🇸7éZ:/\n&/жé<7/\nж/\nж😀éa\néaж€<a7 :&a7&é/é ::€<7🇺🇸7aж жa🇺🇸\nж\"Z&€😀é/77<:€&7€😀é🇺🇸жa€€漢",
+   "version": 14,
+   "level": "L",
+   "mask": 0,
+   "sha256": "8cd583d8c44b8e73b3810a34d260c93bea76b0304c3b247452e09e2141e1cacf"
+  },
+  {
+   "text": ":a\":7a/:Za<\" \"Z<<<\"/&a Z\n\":<&<:&\n \n\"Z /&aZ\n\n&aZ\"\nZ<\na\n<:Z\"\na </Z Z:\" &</ZZ&:& /\nZ<<\"/a7 :a<Z: Z<\n   \n7Z\n<\n<a:< \n\"a </7aa\n a&&&aZ\"Z<:\naa7/7<Z<\"<\n\n ",
+   "version": 7,
+   "level": "L",
+   "mask": 6,
+   "sha256": "06a5af77a6b4ad008d2a8092c7b1e734b79f153cb40715060409cdcaa21a54cb"
+  },
+  {
+   "text": "🇺🇸:ж漢a\né/<€7&\"漢7a7/<&<漢漢\"漢é7é€\"  <:😀:\n漢🇺🇸<🇺🇸😀€ж€/ :€7&\"\n & &<😀&\"🇺🇸жaж🇺🇸🇺🇸<é  <aZ7🇺🇸:🇺🇸<77éé:<:<é7&\n\"🇺🇸😀\n😀😀::ж\"漢<漢😀€:/:/<&😀\"😀жZZ7:ZZ🇺🇸\n/<€漢€漢 é\"<\"&€\na😀a\"7é😀 \"\n  \"ж//Z<\nZ🇺🇸< 漢<\"🇺🇸</7€/aé é/:/:a 🇺🇸/\n🇺🇸Zaé€\"éa&&\"🇺🇸  <7a<🇺🇸<ééж漢Z \"é漢7:ж&€7& é漢\n&Z:\n€\nжжé/&aa€</a<\"<7€/\n🇺🇸a🇺🇸Z\"7漢/🇺🇸\nZ\n&😀Zé😀жé/😀&é7:/\nж7€\n/🇺🇸\"\"é/漢<é🇺🇸🇺🇸/&€😀\n</😀😀:/漢&\n漢/:\"🇺🇸<\n:\n<&\n\":&\"<😀Z7漢:</😀7\"ж漢🇺🇸a& &/<é漢😀\n\"ж🇺🇸aééжZ< é",
+   "version": 18,
+   "level": "L",
+   "mask": 0,
+   "sha256": "a7e238da9dd420e400ecfa8049162dcf72e90b5cca07f7619dba8f543434ddd4"
+  },
+  {
+   "text": "::\"&Z7\"Z\"7/aZ:&a: a\na&\"&ZaZ:/Z7aZ<Z/<a&Z:7 <a \"\"\":aa\"\"<:/&\"",
+   "version": 4,
+   "level": "M",
+   "mask": 6,
+   "sha256": "6b92e0274e1514c0bb8d0797bc386321f96a3c456a0140838ec3d16cf08f56a4"
+  },
+  {
+   "text": "aa\n/\nZ🇺🇸77:<\"7a&é\"Z\"漢<жZ😀😀\"Z<🇺🇸漢ж🇺🇸aZZé&aaж😀 7aé € €😀€/🇺🇸漢\n<:&:\":\"a<a🇺🇸 < 漢7🇺🇸:😀 aж😀a7:&:🇺🇸\n7\n\n<\"\"&/ж😀漢漢€漢é🇺🇸 Z😀\"a🇺🇸😀🇺🇸:7Z\"&😀:& \n&€&🇺🇸😀aZZZ\n😀漢é/éZ\n /aж\nжZ\n\"é🇺🇸🇺🇸ж\"éa/<<&ж/€&\"7a7 7:🇺🇸a<🇺🇸é🇺🇸<\n🇺🇸😀🇺🇸漢/7\"😀 a/ 77🇺🇸Za 🇺🇸\"é😀ж漢<&&€& ж\"/Z🇺🇸漢\n🇺🇸\"<Zж/Z🇺🇸\"\"🇺🇸\n€Z漢€:\"&aZ€漢\n🇺🇸 <&\n:漢é<ж\n \n €&\"&漢€é\na/Z< <:é\nжZa漢é€ 漢🇺🇸Z7:/😀/:/😀aéж\nZ🇺🇸€é😀éж漢漢<< \"7🇺🇸7</&<7\"😀:</é:漢 a/7< Zж:🇺🇸é\"\n//:é   7",
+   "version": 18,
+   "level": "L",
+   "mask": 0,
+   "sha256": "94a9673050b549d01e6bf2741ce7979230d6295c2176ec1578d6f0746eaec2d4"
+  },
+  {
+   "text": "\na : \"\"\n ::/Z7 77\nZ7\n\"Z \":&&<Z7<a& &/&Za&<:\"\"<a/Z7<Z7<\n&//7  /\"Z//\"\"\n&</a/<&:Z&Z\n7&<< Z\":&Z&\n\"a/Z<</\na&Z:Z7Z\"&&\"&/\"/ \"&:/7a:\"Z<\n\na/ a/a :<:Z&:77&Z&a\"&:  \na\"\" \"/&a\"<< /:<aaa\na\":\n  aa\"\n\n7a\"&\"aa\"7&&\n:7\"/::<\nZ<<</ :<\"7  /\n /a7<a&\"\n\" 7Z\"7\" 7:a\n &/a/<<::&&\n<:/:<\na<&ZZ///7/&</Z\": /Z\"\n77/:/<<&/&<Z/a:\"7& :<\": :\n&:<:\n/77<a\" 7&aZ:/::::\"\"<a/a&\"/  a/\n\"\"<7a:<aZ:a7&\":\n\naa\"7\"</77aZ/7a\"aZZ<<:\":\" /<\"Z<</7\"<aa\naa:/\" Z/&7/\n7\"7&a<  &7 <<a&<Z& /\na\"<&\n::<a<:<\"/\" \"Z<7\nZ \n\" 7:<\n/\n\n\n/<: 7&&a\naa\"<aa7: \"/7\n&7</\" Z:a\"\n aaa\nZ<\"<\"\"\"a&:Z: 7&Z7/&a\":\"<&&\"\"&a & <a : \n\"/&</&//a/&7777\"/ \n&7ZZ<Z\": :Z/ a:aaa\"a:7&:\"&<a7\"aZ//7<\n:\"<\n\":7\n&Z\n7&7&\"a a&/Z\"Z&aZZ\n:\"\" &&\"&77a\n\"/:\" a\"a7Z<</: a&ZZ &&/&/:<  &&7\":ZaZ:\" /Z&<7/ \n<<\"/Z/a\"aa::<7\n Z<\"/:a&ZZ:& &7/:\n </\n/& &7/a<a</\n<<\"\n//:\" <a/a\n\n\"\"&/:/77/ /7a:a// &a:<\"/ :&a7 :7aa7:aZZ7Z&7 \nZ7\n/:7Z <\n/ :\n &&a&<:a\"\"Z \"7:& \n: &a:Z\"</\na\n/ <\"Z&&\n/\"7</aaa:7&<ZZ::\"& aZ\n\n \n<&<:::\n \"<\"\"\"Z:a/a7\n/:a/  <&\nZ&/a\"/:Z<\n\na7\"a&a\n&&\na/a a7  Z7<< \"\"<7Z/\"\nZ:/&&Z7<Z\n::\":\n\"\"\n</\"\"Za<a7Z/\":&  <a7 77\":\na 7\n/& 7</ Z Z\n7 </aa7&:\"&<\n\"ZZ<a\"<\":Z\n\"<&a<:&Z< <::  aa&< :\"\na/:\n\n\"&7:\":Z\nZ:7:\"Z&Z\"7\"/&\"/777<a&&\n&7 /:Z&a",
+   "version": 23,
+   "level": "L",
+   "mask": 3,
+   "sha256": "1984979079610ed8f3ea570b93bb8478ac2840b9af0808e0b6c5bf30a118c57d"
+  },
+  {
+   "text": "&",
+   "version": 1,
+   "level": "H",
+   "mask": 6,
+   "sha256": "fb8fd45bffbac55f24f24bf82745882e1da96a369294f42b347162f252feaac3"
+  },
+  {
+   "text": "\"&< /&  /: <a<&7:<:/:Z\n7\"< 7Z&/&\nZ77<7a/ZZ//</7Z&\n\"ZZ\n<\"Z<\"\nZ 7< &&a<:7:\n7Z::7\n7\n<Z",
+   "version": 5,
+   "level": "M",
+   "mask": 5,
+   "sha256": "403bd5c626ce0718beceb28911f12a730e500550cf97085e4442fcfda9f243fd"
+  },
+  {
+   "text": "&7éaZж",
+   "version": 1,
+   "level": "Q",
+   "mask": 0,
+   "sha256": "ba5469169161c7f0f8c8a84693351df680fbc79f10fc091f840948fb8ba2f8e9"
+  },
+  {
+   "text": "&\"a&/7  \n<</a a7\nZ\n:a <\na77\"\"<a</aa&/\n7\"://<< &Z&\"/\"/a\"\na7&&Za&&Z /Z\n\"a: a<\n:a:\n:/<\"Z77aZ :/Za:a\":<77Z//7< a&&Z7\"/\" Z\n\"&Z\"a &&/",
+   "version": 6,
+   "level": "L",
+   "mask": 4,
+   "sha256": "74e0631c171a49bcf76f61eb8e07eecb66b894cc9c0066f56674291b6e6dfd31"
+  },
+  {
+   "text": "€Z\"ZZéZ7a\n\nZ😀a🇺🇸Z/ж:\n\nZ\nжZ/éZ7ж&<:<</: \n🇺🇸ж😀\né&\nж €漢é€&漢€€漢<7 &  漢 :жa::\"7Z漢🇺🇸🇺🇸€&€Z:Z\"< ж\"/ 🇺🇸  漢😀漢/\"77/Z😀€<😀漢:😀Z<\na:aжé€漢7漢:😀a&Z🇺🇸<\"€漢😀🇺🇸Z€é7 a:Z:€ж/7:&a7:\"🇺🇸Z😀漢ж😀:€🇺🇸🇺🇸/€&ж€🇺🇸:😀🇺🇸漢€:<&::😀7a\n</😀/é😀😀aé<🇺🇸 a&7🇺🇸€/é:🇺🇸a7€🇺🇸漢😀7🇺🇸€ж/😀\"7€жaé漢<€ a: <aжж< 漢\n漢😀ж/\n🇺🇸€Z\n\n🇺🇸Z\n\"€Z🇺🇸ж\nZ€漢漢漢/\n🇺🇸a€<Z\"7é& 😀漢&:  é😀\"\"\nж\n7 😀7🇺🇸\"7<🇺🇸/жZ漢<<é漢😀a&\"🇺🇸Z€ &é:7 7漢Z&😀\"漢/:7é\"Z\n::é \"<ж/€€/a<a漢 a &漢aZZж€😀:&a777:&€&ж<€a/漢a€🇺🇸7😀😀€7:🇺🇸é/\n\"€:Z漢Z<\" aж😀:<\n\"::жa🇺🇸<//\"Zé\n🇺🇸/Zé🇺🇸<a漢😀Z\"漢€Z/</<🇺🇸\n\n😀<漢漢\n7\n /:7ж€<<Z/ / aa&é😀&<<\né&€漢&: 🇺🇸🇺🇸 жa🇺🇸\"77:Z\n<éa\n<\nZ7: 7🇺🇸\"ж€é🇺🇸/漢\"\"漢\n€é7:😀Z\néZ7 / \"&aZZ🇺🇸<a€é &\n7  Z& €Z<\na7€ 7\"/<🇺🇸&a:/a&:&éZZ🇺🇸\né€:\n7éa\n\"€\n😀&€7漢é7/漢aZ🇺🇸漢7漢aж €😀<🇺🇸жж 😀😀漢🇺🇸€/",
+   "version": 25,
+   "level": "L",
+   "mask": 0,
+   "sha256": "8064d263a21b784cb22f83a00b4e737e570339522ba6a114ce6bc864555933bb"
+  },
+  {
+   "text": "\":\n&Za\n<&\n&Z:/7\n7:<&//Za/\"a&<7/Z7&77<\"a/a<a/\"\"\na</\n&7\n7\n:7/:7/:&:<\n7/a// /7 <7&\"::/\n:&/a: <&<77:Z\"Z//:<\"a\"/&/aZ&&/7\"\"\nZaZ \n\" Z 7&\n/77\"//&//Z/<\n\n\naZaZ\"  &\n7Z&7a</77/&/<: 7:\nZ \n7/\n\" Z\"Z/77:<\naa:/<\"7\"a&Z7::/<\"::: Za /\"/a \n&/& /&Z\n:\"< /\"/77\n\n/\"Z <<Za&</\n\"7:/7&/7Z  \n\n:\n\n77< \na/Z:7:a \naaZ\n a\" &a</ //:<: \na:\n\n::<Z/77Z:77/\n\nZa&:Z/:& :\"<&: //<&&\": a\"77/ Z/7/a\"<::\na/<//&Z\"a\"&<Z:\" /:7Z7\n\n\"7a\"aa:\"\n&\"\n::\n7 &\":/<Z &&7:&< \n\n\nZ/Z&Z\":\n &\n Z< Z&<a:/&a7&a<7Za\nZ:\"&&7\"\"<Z:a \"7a<7\n  Z\"\n\naZ\nZ &//:://&a7\na::\n/ZaZ<Za<< Z<&7Z\n / :7\nZ: & &&Z<:\"\n< 7& \"/\"\"a  \n \n</:<\" <a aZ",
+   "version": 16,
+   "level": "L",
+   "mask": 0,
+   "sha256": "9877bc0d0fb524821627bb74518494bf21161bcf965cd920bc70b074e0cd8bd2"
+  },
+  {
+   "text": "<🇺🇸漢é\"😀éé\nééж 🇺🇸77€ж😀Z<\"7<😀/ 漢😀<Z🇺🇸€é< &\n<€<\n:<🇺🇸\"é漢7 Z\"\n漢Z😀  & <\n/\n:7a7🇺🇸ж 😀:/ж€🇺🇸:\n\"7😀a/7Z\n漢:🇺🇸:\nZж漢7\né&/🇺🇸:éa&漢<€&&😀é&😀漢éZ 🇺🇸€aé😀 a &漢😀\"a😀жaZa€&a €\"🇺🇸\n<aéa€€&🇺🇸\"漢7ж:<\"ж/<é7\"ж:ж\n\"ж77ж &/漢<7Zé//aaé漢/漢aa&\n€:a\n😀 :7:\"a€é   漢<<\né/\"/é:/🇺🇸🇺🇸: \":<aZ\n😀&🇺🇸😀 é<&7漢7🇺🇸🇺🇸🇺🇸\"7a<\"7\"\"</\n €/Z😀ж<жZ\n\"漢€\"漢€:漢:€:😀漢7é& 😀éж漢Z😀😀:a a\n",
+   "version": 16,
+   "level": "L",
+   "mask": 0,
+   "sha256": "5ade5aa3e62eb5e59e031d6a0c56246c5aff2ab8345ed60a10d8d4b0152be350"
+  },
+  {
+   "text": "</:<\nZ\n :aZ 7\" </&&:\n<a<<<Z /7a\n\"Z  \"aa7/\nZ:\n\n7 : 7\"\"\n<&&: &\n \n7Z:&Z/\nZ/< /<<Z:7/\nZ<&/7<:/:&\n  : aa\n/\n \n\"Z& \n&Z  7/Z& 7Z  ZZ&\n7&\"\na <7Z  Z\n7:<Z:7Z77  <\"Z:\n7 / aaZ/::/\"a\n:/&:/\n&/7a\"Z/  7/&&&Z&\nZa\n",
+   "version": 9,
+   "level": "L",
+   "mask": 0,
+   "sha256": "82fd299bf1b4f86281b1e4864750e07f5ca92bc9d559442715e3ddfa5bb1a3f5"
+  },
+  {
+   "text": "/é /😀жж\n漢ж\"😀ж\"\"🇺🇸漢Z7€€a:<\n7🇺🇸\n\"aж:77ж\"é🇺🇸漢:😀ж7😀🇺🇸\nZ:ж😀🇺🇸&7€🇺🇸:7aж\"\n漢\n漢\n<漢éé7\n&漢:/€&:ж🇺🇸<&/&ж7漢a<€ €漢:<a漢\naZ/7<\nж&aaé🇺🇸😀\"ж\nж<:漢€:<7a😀\n€ж漢7ééж🇺🇸 7a& \"7 7:€/:ж🇺🇸:漢€жé🇺🇸: <ж漢7🇺🇸\na<7€<€7🇺🇸漢é&</🇺🇸😀\n😀😀7€漢/🇺🇸€é\":😀漢😀漢:\n7漢/<\"<:7é/&😀  :\"<🇺🇸Za€/<Z /🇺🇸a:é🇺🇸\n7 €7 Z😀éa \n\n<ZZZ/a<\"7😀&😀aZZ::\n\"\"é:€ж🇺🇸漢\"/<   😀/<🇺🇸7€ :<Z\n🇺🇸漢& Z/\n🇺🇸é😀\"Z7Z&😀漢жéж<🇺🇸7&/<ж\" / \"\nжжa\"漢€🇺🇸Z&7éa€漢\nж \"/é/ €a🇺🇸\n🇺🇸Z\nZ😀 🇺🇸/\"/éaaZ&ж:🇺🇸漢😀Z\"\né😀 /\"😀/ Z/éé€/ : 😀a&&é<\"\"\"🇺🇸漢/&Zж\n/\n :&Z €🇺🇸😀aé/&Z&é\"<:é\n7ж&7<a\né77\"/Z 漢\"\nж\"&Z€&😀ж 7/€漢éZ🇺🇸🇺🇸:ж🇺🇸€7:aé7😀a\n€😀/\n7\"a7<🇺🇸Z\n\n7 ж😀7Z😀😀😀</<😀7&<🇺🇸&漢7Z漢a7🇺🇸7漢éé:&€a\n🇺🇸€&€aé</Z😀a\né/Z&:жZ/\"<😀a&a/漢Z\"ж\"жжa/é漢😀жa🇺🇸Z🇺🇸Zaé🇺🇸\"🇺🇸ж/<€Z:Z<\n😀:a7🇺🇸 🇺🇸жééZ\"\"<Z😀🇺🇸 a7漢\n7:&🇺🇸€Z€😀7Zé€ é漢& 7\n€漢\n<7<😀<:🇺🇸ж \n🇺🇸a/<😀aж漢:&aa \n</漢 / \n\n<\"<77€\nZ🇺🇸/:漢\néa Z€ж \"漢<<🇺🇸/7ж: ZZж😀7ж7Z\"/😀Z🇺🇸7&\n\n7\":< /<\"ж:🇺🇸a😀é7Z🇺🇸é😀a/€7<😀漢/<: €\n7Z漢😀Z7ж<:€🇺🇸</&\n €<€\"😀<漢😀\"Z&漢&7:7<7漢&\nж\n\"Z:Zж<é漢漢a\"a/漢a€漢&漢&&&Z<漢:\"€\" \n7🇺🇸€é\n🇺🇸  /\"\n ж😀\n7<&Z€ж/é🇺🇸漢漢7🇺🇸7é:ж<  :&\nZZ7é€€Z🇺🇸é\n€aa/😀🇺🇸 &é::/7<🇺🇸&Z:😀aé<Za/aж/é/ <🇺🇸😀 😀ж \n\"жéZé:🇺🇸 😀7\"漢 Z漢&/<\"€aZ/ééZ:🇺🇸é\"&é7\"&é<😀7€éZ:\n🇺🇸😀:€ж/7:/éж漢漢漢&Z7漢Zжé🇺🇸🇺🇸7a \n&Z:& <\":漢a&🇺🇸жZж\n漢😀:Z😀/é漢7<😀/😀\nж\"a😀 😀/Z漢漢😀éa€😀Z🇺🇸a7&🇺🇸漢🇺🇸&7a ZZ Z 🇺🇸ж7€😀 ZZ ж🇺🇸Z\"€/a/7\nж/7€😀a€<a /😀& a:a🇺🇸 ж7🇺🇸é ж🇺🇸🇺🇸漢😀a🇺🇸7🇺🇸\"🇺🇸 ::< 漢7& :: /€🇺🇸<\n7漢ж\"Z€\na\"/&漢ж7 /&a😀\"&€Za漢жZ ",
+   "version": 35,
+   "level": "L",
+   "mask": 0,
+   "sha256": "c3e174206e5e85eed228c7c3eb8e2aac1e14bef42a68f77e6ca63a28c1a63951"
+  },
+  {
+   "text": "<\n a&7 7:<7\nZ&a7:Z:< Z\n \"&/7\"aZ \nZ\"ZZ/&Z\" 7 <7\n &\n/7&:&\"&Za: /<Z&\"\"\"7Z&\"\n a/<\"& /\n\n&\n&\n<a&a\"</Z:&\na: <\"Z/:/a&\"\n<7 a/Z<\n &\nZa</\n \":/Z& \":&/&<:Z /:&:a/:7Z&Z&:77<Z/< \n7a&/a\n&&7:aZ&\n  &ZZZ:<Z: :< \"\" &Z7 7<\"a7ZZaZ /7\n \"Z\" :aa:7& a/ 77<:/& <\"aZ\n:/ \n:: 7\"//\n\"&<//7 &7&7//<& \"a&7a\":7<a\"a<a<< \n\n\"\n 7&\"77Z/\"Zaa\"a\"\n&\n\n&&:<:\n  :</ 7: /:\"7\n\"\"\"/Z/Z7:\"<a\n\"Z7 7\":<\"a\"\n\n: ",
+   "version": 12,
+   "level": "L",
+   "mask": 3,
+   "sha256": "7591fd79634d6931bd082b099be79a4f61e8d845f772bad46a1d6aadd74b6d00"
+  },
+  {
+   "text": "< €🇺🇸ж:漢7жZж&éa&€7🇺🇸ж🇺🇸\n€ж7éaZ /7&a\n\"ж:<😀/ж7€€ж\"<漢&7<\n:🇺🇸🇺🇸éa\"a7жZ漢/:7€жZ🇺🇸\":漢\"😀 7:/Z/Z7\":<:\"7€éé:😀é漢: 😀<<ж <\na://&éжa&Z\n:🇺🇸</&aZZa\nZ:жZ::Z/\naZ7<😀:\n<7\nZé& <&Z😀 é€/漢/a 🇺🇸Zж: /Z < :жé🇺🇸€€漢 é<Z\n/éZé\":<7/a/<a\n7€é€éa<\n€a:😀é🇺🇸жé&&7/ a 😀\"ж漢:7\"a \n😀\na7😀 😀\n \n\n😀€<漢é\"&aZ😀&🇺🇸7é&7<éé< a😀🇺🇸🇺🇸€Z€aZ/&:\nжé€漢😀7🇺🇸€éж7aжZééa<ж:😀😀Z&\"a€: \"漢é🇺🇸ж<漢ж :ж7a<€Z//a\" \"/ a\néж7/\"a \"😀\n\n\"漢😀<&🇺🇸a🇺🇸Z€ ж:7:&<77 :<é7 ж<77\n \n🇺🇸aéZ::/&Z/€&😀ж //\"€:漢:Za \"\n漢7\n:€aa漢é漢€\"Z 🇺🇸</é7/é€é:€🇺🇸\n/\"aZ\n<7\n:ж€é77é/:ж//漢€7/ж\"\n 7\n€  &é漢漢:aaé\n/ ://ж:😀Z//\n& <\n7</€🇺🇸\né😀&ж:€&漢&€ж\"a\"é😀\n漢a漢🇺🇸🇺🇸7é漢<7\"\"</<€Z😀😀7&a🇺🇸&Z\n&Z€\" 🇺🇸🇺🇸 漢€漢жé\n<\n/\n\n </:&aé\na<漢Z\"7 ж/a漢:/😀🇺🇸\na&<a漢😀a<\n😀é<a<\"漢€a\"\"<漢/é:😀€ \"Z<\"é😀ж7\"7a7\"漢::🇺🇸🇺🇸a🇺🇸<:7😀&/Z€🇺🇸漢\n<\"€ 😀\n/a🇺🇸<ж🇺🇸😀漢 /漢/€<漢&€/\"a Zé漢<€:<🇺🇸 Z/\n  \"Z\nZ🇺🇸🇺🇸:<\"€€😀\"77\"/\"\"\n:<漢\"7: \" 😀:Z aéaaZ<🇺🇸\n\":😀\n:7漢&🇺🇸\n/ж\"Zж: 🇺🇸7&/漢&Zé7:<&77€漢🇺🇸&7é77< ",
+   "version": 27,
+   "level": "L",
+   "mask": 0,
+   "sha256": "acf38e5d4146e52da8d3099f5ce4e6976617e5277c21e0e83c982a6afb55ceb6"
+  },
+  {
+   "text": "&Z::7/ aZaa7\n\"\":: \n&\n\"\n7a/a\":\"::7\n&\" :Z/<7Z/\n/:a\"a 7<a<\"7<\n:7&\"::<Z/:a <&777\":\"\"&7 \"\n<a\"// /Z:7:&\n777\"&7\"/\"7/ Z&&Z\"Z\n\n/<\n /&  </ a<\n:\n7/Z\n/\"/Z<a<\"/<&\"a7/ \n\n<  &7a&\n:< < \n Z:Z\" Z ::\n\"</\n/&/:/a\n/\n/<:ZZ/<77<\n/7\"//:7: \"\n<a7<\n\n:\n7&:Za&<:/7\n  ://:/<\"&&&: &\n\n",
+   "version": 10,
+   "level": "L",
+   "mask": 3,
+   "sha256": "5826bf3e68a433054a67c8868fa2b8f888aa9a60d41687208d1d0f12e1163e4b"
+  },
+  {
+   "text": "🇺🇸\"Z:",
+   "version": 1,
+   "level": "M",
+   "mask": 0,
+   "sha256": "01c055de9e757fa2855ea073087469c01067221235c630010e19aa00be43d3a5"
+  },
+  {
+   "text": "Z<Z\"\n< &&\n /:<\"\n<:&:Z <<&Z\n/7Z<\"&:a&&\"< aaa\"Z:/<&7: &/ZZ\n\"&::7/<\n\na/:Z&77:Z<7:&:7a\n\n777\na/&<7<\n 7/\"/<\n:&a\"<:a a\"< a< :<<\n</a<ZZ\n/<:/Z&\"& &//Z\n</\"&7&<:< / 7\":\n:Z<Z\"<7/ <7\"7\"&7ZZ\"\"<77a /aa:/&<7&a7\n&/\"a \"\" &\"& :\n\"/77<\"&7/\na\n \n\"7\"7Z  7  <:<&7<:\na\n /7<Z<\n\"&7a\"&\n</<7:&:&a\"\": 7Z\"\"& &< a Z: a\n&\n<</\"&7\" :Z< \n<<<7\"777:&: //Za7aa&\"\"  \n\n/// /a:\"7:&\n&&a7\"\"&<a :7ZaZ:a&<\n/a<<a7:Z/7:&/  Z &:aa&<:/ 7/ a<a: ZZa<a7<:/a&<&77/\"7a\nZ\"7a<<:\"/&a /<a \"7Z&&a7<::7/\na://&\"&\"&\nZZ\n:Z/ZZZ\na\"&:Z\na/\na:<<<\n&:\"",
+   "version": 15,
+   "level": "L",
+   "mask": 4,
+   "sha256": "0872303843526b325a0bc733d47d1a3309568f8db7d7d58f63605e64cc2e4047"
+  },
+  {
+   "text": "&ж€<😀\n7<€\n😀a\n\"77🇺🇸",
+   "version": 3,
+   "level": "M",
+   "mask": 0,
+   "sha256": "4079c149eba580dda0232463f1eda088055e4e0339a934d868cbdffe8311fd22"
+  },
+  {
+   "text": "\":",
+   "version": 1,
+   "level": "H",
+   "mask": 7,
+   "sha256": "6768099f3fc68daed3f7479f1fee31f174a4d5a24d0aea14e5fcd3b108cf5968"
+  },
+  {
+   "text": "漢:7aa</🇺🇸 ж<é\n:77 :漢::€&漢€жa€é<Z:<жé🇺🇸:😀&\n漢漢 🇺🇸ж🇺🇸 é\"7€ж<&é</Z€\":é€/😀<🇺🇸😀7\nZ€::漢<Z:<🇺🇸 &🇺🇸&&é\"7:😀😀\n\"<&漢\"😀:\"\": //🇺🇸a🇺🇸/ж<\n<\n\"😀ж7\n😀😀€/жaж<a/漢\":&<😀 😀<ж &/жZZ&7é7a😀€&🇺🇸:&😀ж:\"漢::7🇺🇸Z 漢77ж/<🇺🇸/\"::<Zé🇺🇸é7&€ ж&\"é 😀\"é:漢漢7漢漢€7Z<<\n:a\n🇺🇸\"é漢7😀€🇺🇸\n7Z\n <🇺🇸\"a7é😀éж:&é7\né漢7a7😀漢a< 漢a漢é\nж\"& 😀aaж€😀Za😀€:\n€漢\"7\"€Z€/🇺🇸漢<\n\n7é🇺🇸ж🇺🇸🇺🇸&ж 7<<<😀🇺🇸ж:&a7:ж ж🇺🇸Z🇺🇸🇺🇸<&😀/é\"😀a7<ж🇺🇸€\"жa🇺🇸 7&&a&😀\naZaa/ж/€aZж🇺🇸7/漢漢жa🇺🇸//  €7€</aжж:\n7\"Z7Z😀漢 Z€7:<:\n:\n\n<<:€/€😀< a&😀/🇺🇸漢\n a7😀😀&&\n\"<::é\n€€&\"\"é😀€🇺🇸a\nZ /漢:Z€🇺🇸é< Z\"a/€\nZa",
+   "version": 21,
+   "level": "L",
+   "mask": 0,
+   "sha256": "7295ab6c7254369e7e7687eb0bebe3e12710e7a3153017841e6f205000a1f706"
+  },
+  {
+   "text": "7 7\"& /\nZ:a:a \"<:&<&/ZaZ\n  7a7Z/7&//& &::\nZa/a:a&/7<\n<<Z\"a\"a<Z7Z&7Z&</aZ7:<Z 7\"\n7\"\"/  <\n\n7\":7Z a&a<a/\"a\"/7/a<\":aa \nZ\"a\n&Z&</</\"\n<Z:a7/7Z\na< \n:Z<Z7/:a7 Za/\n&/ &\n&\n\n/\"&ZZ&&  Z7\n : &\"< 7/a7a&\naZ:\n&& :\n<Z 7 &:&<&7<&:< ZZZ:<7 &7</7<<7\"a/<\"\" Za /& \n/Z7Z/Z/\"\n77\":7\n< \n\"Z&&Z/<7\":Z \n7<\":\n\"\"7a:\"Z7 <\"\"   Z/// /a a\nZ//&/Z//</:/7\n7\n</Z\n&\"/&7a&a::\"< 7\":\" <a:ZZ/<aa:\"/<: \na<&\n &&\"a/Z&7\"&a7<&Z&7//<a\nZ&Z\"\n/7Za&:/:77<<<a:7a<<Za7</<&/&\"Z\n77:\"/Z:& a::<7/&7\"a7:7&\"/\"7 <\"&Z \"ZZ<Z\na\"&Z a:/ 7a \n<:ZZ\"Z7\n/ Z \n\n7&&<&:Z :\"<a<:&a7Z:\n&a\"\n\":&  \" <a\n&a\"< Z:/ :<\"\n&7<7<:Z\"&/:\n\"a<<\na/:7\n\":a\"a\n&a\n a\nZ &a 7:\"\" /\":&\na7&&aZ<:a\"\n7 \"7 /7a:&\n:\"7\nZa&\n\n/a 7/ a/7<<\n \n:Z7&\n&<7Z/ :&/\"<:<:<: Z/&\n</\n<a< Z\"/a\n\n:\"a77\"<a/Z<:&Z&\n/7\"\":< \"Z77\n\"&Z<aaZ\"aZaZ/\"a  7 \"< \nZ/:\nZaa<<\"\"a<<<\n\"//  7 \n\"a::aZ\naZ/\"&\"\na7&a<\"<\"a7Z:/&a</aZa\nZ7/\n\na/<Z\"/::<\nZaZ7/Z/<&: :://7&\naaZ\"Z a:7/a a/&\":Z\"&\n 7:&a\"&/7\"<&a7<\n:a&:Z&<Z\"< &7Z\n<\n\n:<:/\"<\nZ7/\"<\n7\nZ /\"<\n//7&&<:a&  7:\"7\na: :< \n    Z:&Z<Z\n&\n&\n:Z\"\na:Za&Z:a&\n\n\"< :\" /&\n<&\n<//a& & /<7:<7Z7  :7:\n a\"\n\"a:7 \"/\"\"\n:\"\"/a Za\" a/&:7&&Za&&Za&Z/\"&:\"\n\n: a Za :\"Z/Za\nZ&\n\n::::\na\"\n7/7Za /a&&:/&\"7a7</\n/7 aa &a&\":  <Z77/\":a&\"/ Z 7\"\"/<&:/<\n&777:// /&:\"\"&\"\"7 :7aZ\n<7\n</a& &/7  /<7\"\n&/:7&\"\"ZZ &a\n\n:7\" aZ\n\nZ<\n:\n a\"Z\" 7Z7&/&:aa<: Z::/a\nZ :a\" & \n77a\"7/:a<Z:<aZ&\"/ a\"a<<<Z\"a &Za /\n\"Za </ZZ&/7\n&/<<: a:7\"<\"/:\"\nZ\n<\"\n&Z7<\"  a\n7\"</ \n7/7</:Z\"Z\"a&7<Z:/</::&/7:</:::<\"<\n\" /Z&Z7:Zaa<\" ZZ7Za",
+   "version": 26,
+   "level": "L",
+   "mask": 6,
+   "sha256": "ea9d8deee7b35018d04a8f6d5c2b20036be7c101214682ddcad078cdd52cbadf"
+  },
+  {
+   "text": "🇺🇸é&:é7&<漢ж/🇺🇸\"漢<€😀\n\"ж🇺🇸:\"aa€&Z🇺🇸€ ж  &:🇺🇸ж/\"a&<<😀Z<漢a<  🇺🇸ж<<</€ж<\"漢&:<<\"7é 🇺🇸\néж&漢€/7€\n漢 /😀漢漢&\n🇺🇸:é& :: 7ж€漢7🇺🇸\n 😀&:😀€7/\na漢<<éж😀éa/🇺🇸€<<7🇺🇸\"ж\n&ж&<a&漢\n &Z\n a😀 /😀ж7🇺🇸\n7aé\né/ 7\"7ж é/\n:\nZ:\n<€:<ж:\"Zж:ж&:🇺🇸/€<Z🇺🇸7ж漢/😀7/7<\na€\né\n<\"€😀é漢:é</<7&7/7<7: &a7🇺🇸\n😀é<🇺🇸€Z\n€   ж\"😀<éa 7é漢a7:😀a< \"\n é漢:7Z漢7\n<\"漢ж漢Z< 😀\"<Zж<Z7a\nжZ/&<😀€Z\n€&😀</Z  /漢é ж\n\na€a\"&🇺🇸/\n漢\n:жaé \"7😀/жZ😀Z\"жж€: 🇺🇸7 \n\naж/7éé🇺🇸\na:&<:a7é\"7:🇺🇸Zé漢é\" /漢\n 🇺🇸&:&€漢🇺🇸\"é€7 🇺🇸é&<<Zé \n: aZ🇺🇸/&\nZ<é 😀漢\"漢é&7漢ж🇺🇸\néé/\"<🇺🇸/&😀:a a 😀:🇺🇸\n:Za😀a/€a\"77/\n漢😀a漢€7:aaZ<<a< 7€😀7漢&😀éé<é/é 😀é\"€\naa\"ж\"<:Z</Z7/\nZ€&😀é&\"::😀€😀Z漢ж<€漢€& \na:a漢&€:<:<🇺🇸/&&</ж:a&\n€é漢🇺🇸:\n\"🇺🇸漢: ж€€ 🇺🇸😀/\n\"<aZ\"😀:😀🇺🇸 : \n😀😀\n &&😀&:7😀a:\n😀 /🇺🇸7\"😀a🇺🇸/жa7&🇺🇸ж7/é\"ééa🇺🇸a€Z:é<€&🇺🇸Z\n7é🇺🇸漢😀😀:aжé\"7<🇺🇸€🇺🇸&<&é\"&<7/\n🇺🇸€😀é7<aé🇺🇸\"/a&a:a€Z€漢a\n a\n</aж7:🇺🇸\n7🇺🇸\"🇺🇸\n/&\n\n\n漢€:漢Z\":€\n: a€7 é<&7\n:\"  😀/ж\"🇺🇸:é€a漢 🇺🇸\"€€漢ж€ 漢 &🇺🇸 ж/😀:/€&<Z:<<&/éa\"漢😀😀€:é/ \"7\n&€/&€é&&a7\né漢漢ж:a🇺🇸7漢 ж€😀🇺🇸漢&<🇺🇸Z éж€7</7🇺🇸é漢7жa😀漢& \n/😀😀€\"é😀ж<é7\"&\n <Z/aZ ж&\"ZéZж<漢é\n€\n7Z🇺🇸é \" 漢ж😀Z😀 <:7:7 /// €\"\"\né:é漢aéa\"\n é Zé/Za&ж/€€漢ж7\n&é<:\"a:/\né€  🇺🇸/🇺🇸<  Z7&:7/<Z /🇺🇸a&🇺🇸🇺🇸a: Z/7€Z€a €ééé&\"\"\"a&:😀\"€€漢<&漢€/é::🇺🇸漢 🇺🇸漢:\n",
+   "version": 32,
+   "level": "L",
+   "mask": 0,
+   "sha256": "a2861c1c716706453f5effb600344ec9f5bf5fa5d7722ee0bf1c76723907d706"
+  },
+  {
+   "text": "/::Za:7 Z/&a\n\"7:a& <<7Z &<7 a :a<:a7& <&\"&\"Z<7 <Z/Z//\"&&\"a 7:a \n\"<Z <7<Z7:7Z\":/\"\nZ77&/:&Z& / &Z&:</a/\"<aZ&7a\n\"Z\n:7\"/ &\"7 :&&&//:ZZ7  a Z/&a&7\na:a&/ \"a/a\"77&\"7/ &\"7::&\n<:Z\"/\nZ</\na\n77\n:7:<//&/Z<&7:<Z77&Z\"/&7\"&a\n\":\"\n77:<\"7&&7a//  &\n/ /:&Z7:a\"/::aa<<\"a\"aa\n\n\"\nZ\": </\" \nZ Z: \n7a <:&\"<\"aZ\"\"Z/:/a&\"/\nZa&&7<&a\"Z\n\"  ::\":7<\":7/\"Z\n\" a:Z&a 7< Z&7Z7//  & /\n\n:Z\n/: &Z\n7//a::7&<\"\naZ/Z&:Z /\n\"\n\"\"/\n\"\n/a\"7/  7/\"7<\nZZZ /a/7 :/a< <&<<7Z<a:\"&\n  \"\n7/ 7\"\na<&:\na//:a <Z\"\nZ::: 7a\"a:<\n\n7/Za\nZ\n7: : 7//:Zaa/:&&Z/\nZ&/\n7\n\n&&<aa\"a 7 <: Za\n\n::&a  \n\"\"7:\na&\":<Z<<<a<:\"\"7<\"Z//\n/\"<7&<Za\n77:\na7Za<aa<<:<:<7&/ZZ&\"Z/\"\"& :/7a &Z  \":  : 7&\"aa7</aa& /\"Z7<Z7:<\"7&:\na< Z7< a7 \nZZ\n\"<Z:a/7/7a&&</Z7 \n &<a7: \"\"<:7 :\"\"a7<Z aZ\n \naZ<\n&/\"/Z\"<\n\nZ7\" a<\": <<Z\"/<Z\"\" <\n\"77</\"/Z7\n/7:\n/7\"a::: aa/a::a\":\n&/:<7\"\n&&a<aa\"\na\n\nZ&Z\nZ 7/:7<\n/Z  <7/<&\na \na\n\"/aZZ \naZ\n\n7\n7  \"/Z&Za<7<a& <:a:\"\"\n7ZZ/ \"\nZ\"\"\n&\na\"\"< :a\":7a/:Za<\" \"Z<<<\"/&a Z\n\":<&<:&\n \n\"Z /&aZ\n\n&aZ\"\nZ<\na\n<:Z\"\na </Z Z:\" &</ZZ&:& /\nZ<<\"/a7 :a<Z: Z<\n   \n7Z\n<\n<a:< \n\"a </7aa\n a&&&aZ\"Z<:\naa7/7<Z<\"<\n\n :& <<a \n7/\"Z::<ZaZ7/\n/\"\":<\nZ\n\":Z7/ &  <&/&&\"\n\" 7 \"Z::/7\n7:/&::&<a<&&/\n7Z/aZZ& &/ZZ\n\n / /\nZ:/:&& \"&  <:</<&\" 7  /:&:&<ZaZ aZ&/7/\"<\"<7\n:/::\" a\"a:Z\n\"7:/77:\n7 a//a&/7</:&/7Z\"7a\n7\n7 7 a7&7 &aa\n\":\na:\n:&77/Za/&/\n\n<<Z7:\n<Z <\n\"Z\n7\n</\na  ",
+   "version": 25,
+   "level": "L",
+   "mask": 3,
+   "sha256": "4c7ac2ca63475858b871bd2c03a4ecfa2d2f7bccf9f2ebd2cbfcebd6387f7671"
+  },
+  {
+   "text": "\nжжé/&aa€</a<\"<7€/\n🇺🇸a🇺🇸Z\"7漢/🇺🇸\nZ\n&😀Zé😀жé/😀&é7:/\nж7€\n/🇺🇸\"\"é/漢<é🇺🇸🇺🇸/&€😀\n</😀😀:/漢&\n漢/:\"🇺🇸<\n:\n<&\n\":&\"<😀Z7漢:</😀7\"ж漢🇺🇸a& &/<é漢😀\n\"ж🇺🇸aééжZ< é &\"€😀7/€7😀/<ZZ\"😀Z\"/aéa🇺🇸€🇺🇸 aZ\"\n  a7ж7\nжa😀 \" \nжZ:€€😀\"aZ😀€漢\"<😀漢<aa\n/\nZ🇺🇸77:<\"7a&é\"Z\"漢<жZ😀😀\"Z<🇺🇸漢ж🇺🇸aZZé&aaж😀 7aé € €😀€/🇺🇸漢\n<:&:\":\"a<a🇺🇸 < 漢7🇺🇸:😀 aж😀a7:&:🇺🇸\n7\n\n<\"\"&/ж😀漢漢€漢é🇺🇸 Z😀\"a🇺🇸😀🇺🇸:7Z\"&😀:& \n&€&🇺🇸😀aZZZ\n😀漢é/éZ\n /aж\nжZ\n\"é🇺🇸🇺🇸ж\"éa/<<&ж/€&\"7a7 7:🇺🇸a<🇺🇸é🇺🇸<\n🇺🇸😀🇺🇸漢/7\"😀 a/ 77🇺🇸Za 🇺🇸\"é😀ж漢<&&€& ж\"/Z🇺🇸漢\n🇺🇸\"<Zж/Z🇺🇸\"\"🇺🇸\n€Z漢€:\"&aZ€漢\n🇺🇸 <&\n:漢é<ж\n \n €&\"&漢€é\na/Z< <:é\nжZa漢é€ 漢🇺🇸Z7:/😀/:/😀aéж\nZ🇺🇸€é😀éж漢漢<< \"7🇺🇸7</&<7\"😀:</é:漢 a/7< Zж:🇺🇸é\"\n//:é   7😀éZ\n\":€€é:&&<7/://& /ж漢Z:😀\"🇺🇸😀ж /漢a🇺🇸:🇺🇸\n🇺🇸7Z🇺🇸漢\"€€жa\n7 ж7 жé🇺🇸\n< \n\n\n😀7\n<😀€ж😀漢<a\n漢🇺🇸\"Z🇺🇸Zж 🇺🇸жж\nZ€&😀7😀é€a< жж<жa🇺🇸7\"7/ 漢😀😀漢😀\n€<:€🇺🇸&\n Z\"€7жééa</a\na\n&ж&7🇺🇸\"  😀7😀a漢😀\"\n\néa€€\n€<😀a€漢漢:<&жaaaéa€\"é::aa😀&& a漢🇺🇸€aa€/😀😀é\"/€<&&жé7漢жж\n:\"ж€//\n<é/<a 漢a😀€é€:/7漢/€/ &Z&:🇺🇸<a<漢漢&\"🇺🇸😀&漢&\n&жéaж😀 7<<\n/\n🇺🇸漢<7€&\n\n7€é/ <&<漢ж😀<🇺🇸漢7<a\"€ 😀:&ж😀\":\"é🇺🇸\"漢\"é< /жa€\n 🇺🇸a7&<\"&\"&😀€жa<a😀€<:/Z<é😀😀ж Z&жa7&a 🇺🇸😀\"&éZa€/€ж</ a7</a€Z77жж\"€&€\n\nж漢7漢漢</😀漢Zaéaa&<漢:Z<😀/<é € 🇺🇸Z漢::😀/:ж漢Z🇺🇸ж7🇺🇸:\néa€ж😀é\"\"漢a漢&漢€<€:😀7漢 é :&€\n \"жé<ééé\n漢\": 🇺🇸🇺🇸a&aa漢жZa/\"/€\n/ж🇺🇸 ж<漢\n7&a€é:aaa&Z漢€漢€€€Z🇺🇸&Z&\n/😀7 <😀Z€\"€漢🇺🇸",
+   "version": 34,
+   "level": "L",
+   "mask": 0,
+   "sha256": "9983f152907e17695465dbe8430b0c98533edf5dca5ba33c6e6141c1cfb7760a"
+  },
+  {
+   "text": "\"\"&a & <a : \n\"/&</&//a/&7777\"/ \n&7ZZ<Z\": :Z/ a:aaa\"a:7&:\"&<a7\"aZ//7<\n:\"<\n\":7\n&Z\n7&7&\"a a&/Z\"Z&aZZ\n:\"\" &&\"&77a\n\"/:\" a\"a7Z<</: a&ZZ &&/&/:<  &&7\":ZaZ:\" /Z&<7/ \n<<\"/Z/a\"aa::<7\n Z<\"/:a&ZZ:& &7/:\n </\n/& &7/a<a</\n<<\"\n//:\" <a/a\n\n\"\"&/:/77/ /7a:a// &a:<\"/ :&a7 :7aa7:aZZ7Z&7 \nZ7\n/:7Z <\n/ :\n &&a&<:a\"\"Z \"7:& \n: &a:Z\"</\na\n/ <\"Z&&\n/\"7</aaa:7&<ZZ::\"& aZ\n\n \n<&<:::\n \"<\"\"\"Z:a/a7\n/:a/  <&\nZ&/a\"/:Z<\n\na7\"a&a\n&&\na/a a7  Z7<< \"\"<7Z/\"\nZ:/&&Z7<Z\n::\":\n\"\"\n</\"\"Za<a7Z/\":&  <a7 77\":\na 7\n/& 7</ Z Z\n7 </aa7&:\"&<\n\"ZZ<a\"<\":Z\n\"<&a<:&Z< <::  aa&< :\"\na/:\n\n\"&7:\":Z\nZ:7:\"Z&Z\"7\"/&\"/777<a&&\n&7 /:Z&aa\n7\"&< /&  /: <a<&7:<:/:Z\n7\"< 7Z&/&\nZ77<7a/ZZ//</7Z&\n\"ZZ\n<\"Z<\"\nZ 7< &&a<:7:\n7Z::7\n7\n<Za:Z\naa< &\"a&/7  \n<</a a7\nZ\n:a <\na77\"\"<a</aa&/\n7\"://<< &Z&\"/\"/a\"\na7&&Za&&Z /Z\n\"a: a<\n:a:\n:/<\"Z77aZ :/Za:a\":<77Z//7< a&&Z7\"/\" Z\n\"&Z\"a &&/\n\"a:ZZ\naZa/ a&a&Z < / a/<Z7\naZ<\n/ //7 7 &<\" \n: <7\"<\n\":<\"\"\"/Z7\n77\"7 \na  :Za\"&&\":\"a a:/7<: 7&7Z\"&<7:ZZ7Z&\"/&< \"a/ a a<\n\"<Z< \"a:a&/:\"<&&Z\"\nZ7a a \"<7Z :aZ :&a\"<<& \"&&7\"\n<\"& &&<\" /:  &Za//7\"7\n&\"a\n/&7a\nZ&\"7\n &aZ\"&\"&Z&\"<7\":Z\"<a\n</\"7a Z/a<\n/7\"/<\"<7/&\"Z//&a :\"Z&</Z\"<<\"7/&a\"/Z:Z\n:7\"<: Z7\n\":: \n/Z7\"Z&:Z/&7<Z<//\n<\"a::&a\"7\n\n ZZZ<a\n\":<7 Z\n:Z/  \n7:/<7\"\"7a/a<7aZ\n<aZa\n\"& :aZZZ :\":</\"a7\"a\"&Z\"\"\"Z &\n7/:\" a<a/:7a<\" //:  \na&/77:Z\n/& a\n&/a<&a:\"\"Z / /& /&/<</Z 7  Z<\"//a7777aa:\n&:///\n\n\"<: 7&&7<a&:ZZ a//\na //aZ 7Z&:<\"\n&7\"::< \"\nZ &Z/\naZZ77::aaa&/a\"\n7\n Z77a:7\"a/ aZ\"7Z:7/&:a  a: \n\nZa& \n\" /Z\na :\"/&:\"Z<\nZ7<aa&<",
+   "version": 27,
+   "level": "L",
+   "mask": 3,
+   "sha256": "dcc11b455153145fddc6be663dc05f02fdaedfad098189f21b11e55c2d93878d"
+  },
+  {
+   "text": "漢aж €😀<🇺🇸жж 😀😀漢🇺🇸€/é漢&&😀Zaé漢",
+   "version": 4,
+   "level": "L",
+   "mask": 0,
+   "sha256": "14f3fc9029920c101ea1f41dbbadf06adc495e9bf7938b656d48ffb4fb8fbd58"
+  },
+  {
+   "text": "\n&Z:/7\n7:<&//Za/\"a&<7/Z7&77<\"a/a<a/\"\"\na</\n&7\n7\n:7/:7/:&:<\n7/a// /7 <7&\"::/\n:&/a: <&<77:Z\"Z//:<\"a\"/&/aZ&&/7\"\"\nZaZ \n\" Z 7&\n/77\"//&//Z/<\n\n\naZaZ\"  &\n7Z&7a</77/&/<: 7:\nZ \n7/\n\" Z\"Z/77:<\naa:/<\"7\"a&Z7::/<\"::: Za /\"/a \n&/& /&Z\n:\"< /\"/77\n\n/\"Z <<Za&</\n\"7:/7&/7Z  \n\n:\n\n77< \na/Z:7:a \naaZ\n a\" &a</ //:<: \na:\n\n::<Z/77Z:77/\n\nZa&:Z/:& :\"<&: //<&&\": a\"77/ Z/7/a\"<::\na/<//&Z\"a\"&<Z:\" /:7Z7\n\n\"7a\"aa:\"\n&\"\n::\n7 &\":/<Z &&7:&< \n\n\nZ/Z&Z\":\n &\n Z< Z&<a:/&a7&a<7Za\nZ:\"&&7\"\"<Z:a \"7a<7\n  Z\"\n\naZ\nZ &//:://&a7\na::\n/ZaZ<Za<< Z<&7Z\n / :7\nZ: & &&Z<:\"\n< 7& \"/\"\"a  \n \n</:<\" <a aZ//&\"\n:&\n\n/\n\n<Z&ZZ\"\n\"a/:Z/\"77\"&/a&\"\n/7://\"/  /&:\n<ZZZ:/<Z&77:Z//7/ ZaZ&\n7& 7<\"&  :Z\"a7Za < & /a<<Z/\n\n7& \na:</\":\n&\n:\"<\na7&\"a\n\"7a7\n<&:a&\naaa\"\na7\":&//a\na\"\":&:<Z< /:<7/\nZ:\n </:<ZZ\n7:7\"/Za\n77aa\n<7<aa:/\" a &7 Z :a\"\n7Z7<///\n7: \n 7&& 7: /aZ/&\n&&Z\n/\nZ<Z&&&:Za/:Z::/7/7\"7a&</<a/:<\":\"\" < \" \"\"Z\n:7&\n<<a\"& a7a  </:<\nZ\n :aZ 7\" </&&:\n<a<<<Z /7a\n\"Z  \"aa7/\nZ:\n\n7 : 7\"\"\n<&&: &\n \n7Z:&Z/\nZ/< /<<Z:7/\nZ<&/7<:/:&\n  : aa\n/\n \n\"Z& \n&Z  7/Z& 7Z  ZZ&\n7&\"\na <7Z  Z\n7:<Z:7Z77  <\"Z:\n7 / aaZ/::/\"a\n:/&:/\n&/7a\"Z/  7/&&&Z&\nZa\n\" \n77&<</<<:\"<::&<ZZ\"\"a / Z&/:a< ZZ<:\n&< &<Z&&/Z <\"&\nZ\"& Za\n:/</<//<\n\nZ/\n\"  \": <&/:7:<Z<a/\"Z\"< /a< aZ7Z/ <:aa\n&&:</\n/ <\" /Za& \"\n\"Z\n\n<&7Za:Z:ZZZ \"7 \n& <\"<\n& 7/<<Z&/a",
+   "version": 25,
+   "level": "L",
+   "mask": 3,
+   "sha256": "b84f1e91da07c432844ab2a7006b722f5d35978f679ea3cc72cba9eab2ee3eb5"
+  },
+  {
+   "text": "7€<€7🇺🇸漢é&</🇺🇸😀\n😀😀7€漢/🇺🇸€é\":😀漢😀漢:\n7漢/<\"<:7é/&😀  :\"<🇺🇸Za€/<Z /🇺🇸a:é🇺🇸\n7 €7 Z😀éa \n\n<ZZZ/a<\"7😀&😀aZZ::\n\"\"é:€ж🇺🇸漢\"/<   😀/<🇺🇸7€ :<Z\n🇺🇸漢& Z/\n🇺🇸é😀\"Z7Z&😀漢жéж<🇺🇸7&/<ж\" / \"\nжжa\"漢€🇺🇸Z&7éa€漢\nж \"/é/ €a🇺🇸\n🇺🇸Z\nZ😀 🇺🇸/\"/éaaZ&ж:🇺🇸漢😀Z\"\né😀 /\"😀/ Z/éé€/ : 😀a&&é<\"\"\"🇺🇸漢/&Zж\n/\n :&Z €🇺🇸😀aé/&Z&é\"<:é\n7ж&7<a\né77\"/Z 漢\"\nж\"&Z€&😀ж 7/€漢éZ🇺🇸🇺🇸:ж🇺🇸€7:aé7😀a\n€😀/\n7\"a7<🇺🇸Z\n\n7 ж😀7Z😀😀😀</<😀",
+   "version": 18,
+   "level": "L",
+   "mask": 0,
+   "sha256": "6ad38a371c85b527ec53a02ae1f26078cc32a7fb5629843878a698c316f569f0"
+  },
+  {
+   "text": ":/&:<ZZ<aZ&Z<\n\n :\"a &\"\n\"a",
+   "version": 2,
+   "level": "M",
+   "mask": 6,
+   "sha256": "0e6261aae7aedadc5d3432d9abb2307cce536a401c75953ed9554dd536eaab0f"
+  },
+  {
+   "text": "</Z😀a\né/Z&:жZ/\"<😀a&a/漢Z\"ж\"жжa/é漢😀жa🇺🇸Z🇺🇸Zaé🇺🇸\"🇺🇸ж/<€Z:Z<\n😀:a7🇺🇸 🇺🇸жééZ\"\"<Z😀🇺🇸 a7漢\n7:&🇺🇸€Z€😀7Zé€ é漢& 7\n€漢\n<7<😀<:🇺🇸ж \n🇺🇸a/<😀aж漢:&aa \n</漢 / \n\n<\"<77€\nZ🇺🇸/:漢\néa Z€ж \"漢<<🇺🇸/7ж: ZZж😀7ж7Z\"/😀Z🇺🇸7&\n\n7\":< /<\"ж:🇺🇸a😀é7Z🇺🇸é😀a/€7<😀漢/<: €\n7Z漢😀Z7ж<:€🇺🇸</&\n €<€\"😀<漢😀\"Z&漢&7:7<7漢&\nж\n\"Z:Zж<é漢漢a\"a/漢a€漢&漢&&&Z<漢:\"€\" \n7🇺🇸€é\n🇺🇸  /\"\n ж😀\n7<&Z€ж/é🇺🇸漢漢7🇺🇸7é:ж<  :&\nZZ7é€€Z🇺🇸é\n€aa/😀🇺🇸 &é::/7<🇺🇸&Z:😀aé<Za/aж/é/ <🇺🇸😀 😀ж \n\"жéZé:🇺🇸 😀7\"漢 Z漢&/<\"€aZ/ééZ:🇺🇸é\"&é7\"&é<😀7€éZ:\n🇺🇸😀:€ж/7:/éж漢漢漢&Z7漢Zжé🇺🇸🇺🇸7a \n&Z:& <\":漢a&🇺🇸жZж\n漢😀:Z😀/é漢7<😀/😀\nж\"a😀 😀/Z漢漢😀éa€😀Z🇺🇸a7&🇺🇸漢🇺🇸&7a ZZ Z 🇺🇸ж7€😀 ZZ ж🇺🇸Z\"€/a/7\nж/7€😀a€<a /😀& a:a🇺🇸 ж7🇺🇸é ж🇺🇸🇺🇸漢😀a🇺🇸7🇺🇸\"🇺🇸 ::",
+   "version": 24,
+   "level": "L",
+   "mask": 0,
+   "sha256": "871adbfa40d9e7ac743cfc3dc3f95b1b8293bbeab4d65044fd7724735f113b73"
+  },
+  {
+   "text": "7<Z\n7  Z7\"&//Z\"<:a\"/a: \n<<Z77:a&::\"Za<\nZ7:<\n a&7 7:<7\nZ&a7:Z:< Z\n \"&/7\"aZ \nZ\"ZZ/&Z\" 7 <7\n &\n/7&:&\"&Za: /<Z&\"\"\"7Z&\"\n a/<\"& /\n\n&\n&\n<a&a\"</Z:&\na: <\"Z/:/a&\"\n<7 a/Z<\n &\nZa</\n \":/Z& \":&/&<:Z /:&:a/:7Z&Z&:77<Z/< \n7a&/a\n&&7:aZ&\n  &ZZZ:<Z: :< \"\" &Z7 7<\"a7ZZaZ /7\n \"Z\" :aa:7& a/ 77<:/& <\"aZ\n:/ \n:: 7\"//\n\"&<//7 &7&7//<& \"a&7a\":7<",
+   "version": 11,
+   "level": "L",
+   "mask": 4,
+   "sha256": "bafe2df15cbaa64b91a20d5b598f82cee7a2094da7acb86d0331d4612b9b5ae0"
+  },
+  {
+   "text": "😀aжZж",
+   "version": 1,
+   "level": "Q",
+   "mask": 0,
+   "sha256": "d94d4cfa1ce47c7049f38d07fb96935d54f240390bc8f2a8d373ab4c618d7ae4"
+  }
+ ]
+}
