@@ -24,6 +24,9 @@ Live: https://wzhang40.github.io/qr-generator/
 | `tests/` | Checks for the safety rules, the limits, and every code against the reference (`vectors.json`) |
 | `tools/` | Scripts that rebuild the reference codes and read codes back with two decoders ([how to use them](tools/README.md)) |
 | `SECURITY.md` | The safety model in brief, and how to report a problem |
+| `DECISIONS.md` | Each major design decision, with the options and trade-offs |
+| `LESSONS.md` | What building this taught |
+| `CLAUDE.md` | Working notes for Claude: what must stay true, and what to run |
 | `.nojekyll` | Tells GitHub Pages to serve the files exactly as they are |
 
 ## Editing
@@ -39,6 +42,10 @@ Then run the checks with Node.js 18 or later:
 ```bash
 node --test
 ```
+
+## How it's made
+
+It follows the principles in [wzhang40/workbench](https://github.com/wzhang40/workbench/blob/main/PRINCIPLES.md): safety first, the core function and nothing more, simple enough to check, and portable.
 
 ## Licence
 
